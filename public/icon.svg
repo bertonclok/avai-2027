@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#090C10"/>
+  <path d="M12 10H52V33C52 45.2 42.6 53.5 32 57.5C21.4 53.5 12 45.2 12 33V10Z" fill="#0B5ED7" stroke="#F1F5F9" stroke-width="2.8"/>
+  <path d="M22.5 12V53M32 12V55.8M41.5 12V53" stroke="#F1F5F9" stroke-width="5.2"/>
+  <path d="M13.5 10H50.5V21H13.5V10Z" fill="#0B5ED7"/>
+  <text x="32" y="18.2" text-anchor="middle" fill="#FFFFFF" font-size="9.5" font-weight="800" font-family="system-ui, sans-serif">AVAÍ</text>
+</svg>

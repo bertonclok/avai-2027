@@ -1,0 +1,87 @@
+{
+  "portals": [
+    {
+      "name": "Google News — Avaí FC",
+      "type": "rss",
+      "channel": "portal",
+      "url": "https://news.google.com/rss/search?q=%22Ava%C3%AD%22+futebol+OR+%22Ava%C3%AD+FC%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+    },
+    {
+      "name": "Google News — Avaí Mercado e BID",
+      "type": "rss",
+      "channel": "portal",
+      "url": "https://news.google.com/rss/search?q=%22Ava%C3%AD%22+(refor%C3%A7o+OR+contrata%C3%A7%C3%A3o+OR+BID+OR+DM+OR+les%C3%A3o)&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+    },
+    {
+      "name": "Google News — ge.globo Avaí",
+      "type": "rss",
+      "channel": "portal",
+      "url": "https://news.google.com/rss/search?q=site:ge.globo.com+%22Ava%C3%AD%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+    },
+    {
+      "name": "Google News — ND Mais Avaí",
+      "type": "rss",
+      "channel": "portal",
+      "url": "https://news.google.com/rss/search?q=site:ndmais.com.br+%22Ava%C3%AD%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+    },
+    {
+      "name": "Google News — NSC Total Avaí",
+      "type": "rss",
+      "channel": "portal",
+      "url": "https://news.google.com/rss/search?q=site:nsctotal.com.br+%22Ava%C3%AD%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+    },
+    {
+      "name": "Site Oficial do Avaí",
+      "type": "rss",
+      "channel": "oficial",
+      "url": "https://www.avai.com.br/novo/feed/"
+    }
+  ],
+  "youtube": [
+    {
+      "name": "Avaí Play (Oficial)",
+      "handle": "@AvaiPlay",
+      "note": "Coletivas, treinos, apresentações e bastidores oficiais"
+    },
+    {
+      "name": "CBN Floripa",
+      "handle": "@cbnfloripa",
+      "note": "Debate Diário, Em Cima do Lance e setoristas"
+    },
+    {
+      "name": "Isto é Avaí",
+      "handle": "Isto é Avaí",
+      "note": "Análises, pós-jogo e notícias diárias"
+    },
+    {
+      "name": "Portal da Ressacada",
+      "handle": "Portal da Ressacada",
+      "note": "Cobertura independente azurra"
+    }
+  ],
+  "socialAccounts": {
+    "official": [
+      { "platform": "x", "handle": "@AvaiFC", "role": "Oficial do clube" },
+      { "platform": "instagram", "handle": "@avaifc", "role": "Oficial do clube" }
+    ],
+    "pressAndSetoristas": [
+      { "platform": "x", "handle": "@cbnfloripa", "role": "Rádio / Debate Diário" },
+      { "platform": "x", "handle": "@ND__Esportes", "role": "ND Mais / Grupo ND" },
+      { "platform": "x", "handle": "@nsctotal", "role": "NSC Total / ge SC" },
+      { "platform": "instagram", "handle": "@ndesportes", "role": "Cobertura diária Ressacada" },
+      { "platform": "instagram", "handle": "@cbnfloripa", "role": "Setoristas e entrevistas" },
+      { "platform": "x", "handle": "@RodrigoFaraco", "role": "Comentarista CBN Floripa" },
+      { "platform": "x", "handle": "@polidorojunior", "role": "Cobertura futebol SC" }
+    ],
+    "fanCommunity": [
+      { "platform": "x", "handle": "#Avaí", "role": "Timeline da torcida azurra" },
+      { "platform": "x", "handle": "#LeãoDaIlha", "role": "Repercussão e sentimento" },
+      { "platform": "x", "handle": "#TimeDaRaça", "role": "Bastidores e arquibancada" },
+      { "platform": "instagram", "handle": "@portaldaressacada", "role": "Cobertura de torcida" }
+    ]
+  },
+  "federations": [
+    { "name": "FCF — Federação Catarinense de Futebol", "url": "https://fcf.com.br", "provides": "Tabela, escalas, súmulas e borderôs do Catarinense" },
+    { "name": "CBF — BID & Competições", "url": "https://bid.cbf.com.br", "provides": "Regularização no BID, Copa do Brasil e Série C" }
+  ]
+}

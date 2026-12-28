@@ -1,0 +1,58 @@
+name: Coleta Diária Avaí 2027
+
+on:
+  schedule:
+    # 08:00 BRT (11:00 UTC) — Agenda do Dia
+    - cron: "0 11 * * *"
+    # 20:00 BRT (23:00 UTC) — Resumo da Noite
+    - cron: "0 23 * * *"
+  workflow_dispatch:
+    inputs:
+      shift:
+        description: "Turno (auto, morning, night)"
+        required: false
+        default: "auto"
+      trigger_source:
+        description: "Origem do gatilho"
+        required: false
+        default: "manual"
+      manual_entry:
+        description: "JSON opcional de captura rápida (X/Instagram)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  collect-and-commit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Executar coletor diário
+        env:
+          SHIFT_MODE: ${{ github.event.inputs.shift || (github.event.schedule == '0 11 * * *' && 'morning' || 'night') }}
+          TRIGGER_SOURCE: ${{ github.event.inputs.trigger_source || (github.event.schedule == '0 11 * * *' && '08:00' || '20:00') }}
+          MANUAL_ENTRY: ${{ github.event.inputs.manual_entry || '' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          API_FOOTBALL_KEY: ${{ secrets.API_FOOTBALL_KEY }}
+        run: node scripts/collect.mjs
+
+      - name: Salvar dados atualizados no repositório
+        run: |
+          git config user.name "avai-2027-bot"
+          git config user.email "bot@avai-2027.local"
+          git add data/season.json
+          if git diff --cached --quiet; then
+            echo "Sem alterações em data/season.json"
+          else
+            git commit -m "chore(data): atualização diária Avaí 2027"
+            git push
+          fi

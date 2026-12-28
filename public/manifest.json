@@ -1,0 +1,16 @@
+{
+  "name": "Avaí 2027 — Central da Temporada",
+  "short_name": "Avaí 2027",
+  "description": "Painel diário completo da temporada 2027 do Avaí Futebol Clube: escalação, stats, mercado, partidas e sentimento da torcida.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090C10",
+  "theme_color": "#0B5ED7",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
