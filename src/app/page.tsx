@@ -4,25 +4,14 @@ import path from "node:path";
 import { SeasonData } from "@/types/avai";
 import { DashboardClient } from "@/components/DashboardClient";
 
-// ISR: cacheado por 5 minutos na borda da Vercel (custo zero para visitantes)
-// e reflete automaticamente cada commit do GitHub Actions (08h, 20h ou botão Atualizar).
+// ISR: cacheado por 5 minutos na borda da Vercel (custo zero)
+// e reflete automaticamente cada commit do GitHub Actions (08h, 20h ou admin).
 export const revalidate = 300;
 
-interface SourcesConfig {
-  portals: { name: string; channel: string; url: string }[];
-  youtube: { name: string; handle: string; note: string }[];
-  socialAccounts: {
-    official: { platform: string; handle: string; role: string }[];
-    pressAndSetoristas: { platform: string; handle: string; role: string }[];
-    fanCommunity: { platform: string; handle: string; role: string }[];
-  };
-  federations: { name: string; url: string; provides: string }[];
-}
-
-function readLocalJson<T>(relativePath: string): T {
-  const fullPath = path.join(process.cwd(), relativePath);
+function readLocalSeason(): SeasonData {
+  const fullPath = path.join(process.cwd(), "data/season.json");
   const raw = fs.readFileSync(fullPath, "utf8");
-  return JSON.parse(raw) as T;
+  return JSON.parse(raw) as SeasonData;
 }
 
 async function loadSeasonData(): Promise<SeasonData> {
@@ -38,24 +27,21 @@ async function loadSeasonData(): Promise<SeasonData> {
   } catch {
     // fallback para arquivo local empacotado
   }
-  return readLocalJson<SeasonData>("data/season.json");
+  return readLocalSeason();
 }
 
 export default async function HomePage() {
-  const [data, sources] = await Promise.all([
-    loadSeasonData(),
-    Promise.resolve(readLocalJson<SourcesConfig>("data/sources.json")),
-  ]);
+  const data = await loadSeasonData();
 
   return (
     <Suspense
       fallback={
-        <div className="min-h-screen flex items-center justify-center text-xs text-[#7D8BA1]">
-          Carregando Avaí 2027...
+        <div className="min-h-screen flex items-center justify-center text-xs text-[#7E8796]">
+          Carregando AVAÍ stats...
         </div>
       }
     >
-      <DashboardClient data={data} sources={sources} />
+      <DashboardClient data={data} />
     </Suspense>
   );
 }

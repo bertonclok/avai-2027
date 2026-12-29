@@ -6,6 +6,11 @@ const ROOT = process.cwd();
 const SEASON_PATH = path.join(ROOT, "data", "season.json");
 const SOURCES_PATH = path.join(ROOT, "data", "sources.json");
 
+// Palavras de contexto para contas curadas do X:
+// captura Avaí + rivais diretos + campeonatos (Catarinense, Série C, Copa do Brasil) + mercado
+const CONTEXT_REGEX =
+  /(ava[ií]|ressacada|le[aã]o|azurra|bernardo franco|ari barros|pessi|catarinense|s[eé]rie c|copa do brasil|barra fc|chapecoense|crici[uú]ma|brusque|figueirense|marc[ií]lio|herc[ií]lio|cambori[uú]|conc[oó]rdia|bid|refor[cç]o|contrata|zagueiro|volante|atacante|lateral|goleiro|escal[aã]|treino|cfa|copinha)/i;
+
 function decodeXmlEntities(str) {
   return String(str || "")
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
@@ -20,7 +25,46 @@ function decodeXmlEntities(str) {
     .trim();
 }
 
-function parseRssItems(xml, defaultSource, channel) {
+function classifyCategory(text) {
+  const t = text.toLowerCase();
+  if (/(dm|lesão|lesao|departamento médico|contund|machuc|transição física|cirurgia)/.test(t)) return "dm";
+  if (/(rumor|sonda|negocia|interesse|pode contratar|especula|alvo)/.test(t)) return "rumor";
+  if (/(contrata|reforço|reforco|anuncia|apresenta|\bbid\b|acerta|fecha com|saída|rescisão|empréstimo|emprestimo)/.test(t)) return "mercado";
+  if (/(treino|pré-temporada|pre-temporada|escalação|escalacao|relacionados)/.test(t)) return "treino";
+  if (/(oficial|nota|comunicado|fcf|cbf|tabela)/.test(t)) return "oficial";
+  return "bastidores";
+}
+
+function classifyMood(text) {
+  const t = text.toLowerCase();
+  if (/(vitória|vence|reforço|aprov|elogia|confian|destaque|goleia|acerta|regularizado|libera|positivo|embal|bem-vindo)/.test(t)) return "positivo";
+  if (/(derrota|perde|crise|lesão|lesao|desfalque|polêmica|cobrança|preocupa|atraso|rebaix|crítica|dúvida)/.test(t)) return "critico";
+  return "neutro";
+}
+
+function classifyTopic(text) {
+  const t = text.toLowerCase();
+  if (/(contrata|reforço|\bbid\b|mercado|saída|anuncia|zagueiro|volante|atacante|lateral|goleiro|empréstimo)/.test(t)) return "mercado";
+  if (/(escalação|titular|treino|bernardo franco|formação|tática)/.test(t)) return "escalacao";
+  if (/(diretoria|presidente|pessi|ari barros|saf|finança|orçamento)/.test(t)) return "diretoria";
+  return "pos_jogo";
+}
+
+function formatTimeBRT(iso) {
+  try {
+    return new Intl.DateTimeFormat("pt-BR", {
+      timeZone: "America/Sao_Paulo",
+      day: "2-digit",
+      month: "2-digit",
+      hour: "2-digit",
+      minute: "2-digit",
+    }).format(new Date(iso));
+  } catch {
+    return "";
+  }
+}
+
+function parseRssItems(xml, defaultSource, channel, strictAvaiOnly = true) {
   const items = [];
   const matches = xml.match(/<item[\s\S]*?<\/item>/gi) || [];
   for (const raw of matches) {
@@ -34,24 +78,25 @@ function parseRssItems(xml, defaultSource, channel) {
     if (!title || !url) continue;
 
     let source = decodeXmlEntities(sourceMatch?.[1] || "") || defaultSource;
-    // Google News costuma anexar " - Nome do Portal" no final do título
     const dashIdx = title.lastIndexOf(" - ");
     if (dashIdx > 20 && title.slice(dashIdx + 3).length <= 45) {
       if (!sourceMatch) source = title.slice(dashIdx + 3).trim();
       title = title.slice(0, dashIdx).trim();
     }
 
-    // Filtra apenas conteúdo realmente ligado ao Avaí FC / futebol
     const low = title.toLowerCase();
-    const isAvai =
-      low.includes("avaí") ||
-      low.includes("avai") ||
-      low.includes("ressacada") ||
-      low.includes("leão da ilha");
-    if (!isAvai) continue;
-
-    // Descarta falsos positivos (ex: Havaí / ilhas / volei se não mencionar futebol/clube)
     if (low.includes("havaí") || low.includes("havai")) continue;
+
+    if (strictAvaiOnly) {
+      const isAvai =
+        low.includes("avaí") ||
+        low.includes("avai") ||
+        low.includes("ressacada") ||
+        low.includes("leão da ilha");
+      if (!isAvai) continue;
+    } else {
+      if (!CONTEXT_REGEX.test(title)) continue;
+    }
 
     const publishedDate = dateMatch ? new Date(dateMatch[1]) : new Date();
     const iso = Number.isNaN(publishedDate.getTime())
@@ -72,75 +117,14 @@ function parseRssItems(xml, defaultSource, channel) {
   return items;
 }
 
-function classifyCategory(text) {
-  const t = text.toLowerCase();
-  if (/(dm|lesão|lesao|departamento médico|contund|machuc|transição física|cirurgia)/.test(t)) {
-    return "dm";
-  }
-  if (/(rumor|sonda|negocia|interesse|pode contratar|especula|alvo)/.test(t)) {
-    return "rumor";
-  }
-  if (/(contrata|reforço|reforco|anuncia|apresenta|bid|acerta|fecha com|saída|rescisão)/.test(t)) {
-    return "mercado";
-  }
-  if (/(treino|pré-temporada|pre-temporada|escalação|escalacao|relacionados)/.test(t)) {
-    return "treino";
-  }
-  if (/(oficial|nota|comunicado|fcf|cbf|tabela)/.test(t)) {
-    return "oficial";
-  }
-  return "bastidores";
-}
-
-function classifyMood(text) {
-  const t = text.toLowerCase();
-  if (/(vitória|vence|reforço|aprov|elogia|confian|destaque|goleia|acerta|regularizado|libera|positivo|embal)/.test(t)) {
-    return "positivo";
-  }
-  if (/(derrota|perde|crise|lesão|lesao|desfalque|polêmica|cobrança|preocupa|atraso|rebaix|crítica|dúvida)/.test(t)) {
-    return "critico";
-  }
-  return "neutro";
-}
-
-function classifyTopic(text) {
-  const t = text.toLowerCase();
-  if (/(contrata|reforço|bid|mercado|saída|anuncia|zagueiro|volante|atacante|lateral|goleiro)/.test(t)) {
-    return "mercado";
-  }
-  if (/(escalação|titular|treino|bernardo franco|formação|tática)/.test(t)) {
-    return "escalacao";
-  }
-  if (/(diretoria|presidente|pessi|ari barros|saf|finança|orçamento)/.test(t)) {
-    return "diretoria";
-  }
-  return "pos_jogo";
-}
-
-function formatTimeBRT(iso) {
-  try {
-    const d = new Date(iso);
-    const fmt = new Intl.DateTimeFormat("pt-BR", {
-      timeZone: "America/Sao_Paulo",
-      day: "2-digit",
-      month: "2-digit",
-      hour: "2-digit",
-      minute: "2-digit",
-    });
-    return fmt.format(d);
-  } catch {
-    return "";
-  }
-}
-
-async function fetchTextWithTimeout(url, timeoutMs = 12000) {
+async function fetchTextWithTimeout(url, timeoutMs = 11000) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
     const res = await fetch(url, {
       signal: controller.signal,
       headers: {
-        "User-Agent": "Avai2027DashboardBot/1.0 (+https://github.com/bertonclok/avai-2027)",
+        "User-Agent": "AvaiStatsBot/1.0 (+https://avai-2027.vercel.app)",
         Accept: "application/rss+xml, application/xml, text/xml, */*",
       },
     });
@@ -164,8 +148,8 @@ async function summarizeWithGemini(newsItems, shiftMode) {
 
   const prompt =
     shiftMode === "morning"
-      ? `Você é editor do painel do Avaí FC (temporada 2027). Com base APENAS nestas manchetes reais abaixo (NÃO invente nenhum número, nome ou fato), gere um JSON estrito com {"headline": "frase curta e direta para a agenda da manhã (08h)", "bullets": ["bullet 1", "bullet 2", "bullet 3"]}.\n\nManchetes:\n${headlines}`
-      : `Você é editor do painel do Avaí FC (temporada 2027). Com base APENAS nestas manchetes reais abaixo (NÃO invente nenhum número, nome ou fato), gere um JSON estrito com {"headline": "frase curta resumindo o dia do Avaí (20h)", "bullets": ["bullet 1", "bullet 2", "bullet 3"]}.\n\nManchetes:\n${headlines}`;
+      ? `Você é editor do painel AVAÍ stats (temporada 2027). Com base APENAS nestas manchetes reais abaixo (NÃO invente nenhum número, nome ou fato), gere JSON estrito {"headline": "frase curta agenda manhã 08h", "bullets": ["item 1", "item 2", "item 3"]}.\n\nManchetes:\n${headlines}`
+      : `Você é editor do painel AVAÍ stats (temporada 2027). Com base APENAS nestas manchetes reais abaixo (NÃO invente nenhum número, nome ou fato), gere JSON estrito {"headline": "frase curta resumo 20h", "bullets": ["item 1", "item 2", "item 3"]}.\n\nManchetes:\n${headlines}`;
 
   try {
     const res = await fetch(
@@ -177,10 +161,7 @@ async function summarizeWithGemini(newsItems, shiftMode) {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           contents: [{ parts: [{ text: prompt }] }],
-          generationConfig: {
-            responseMimeType: "application/json",
-            temperature: 0.2,
-          },
+          generationConfig: { responseMimeType: "application/json", temperature: 0.2 },
         }),
       }
     );
@@ -224,54 +205,124 @@ async function main() {
 
   const triggerSource = process.env.TRIGGER_SOURCE || (shift === "morning" ? "08:00" : "20:00");
 
-  // 1. Coleta real dos feeds RSS configurados
   let sourcesChecked = 0;
-  const collected = [];
+  const collectedNews = [];
+  const collectedPosts = [];
 
+  // 1. Portais RSS
   for (const portal of sources.portals || []) {
     sourcesChecked += 1;
     const xml = await fetchTextWithTimeout(portal.url);
     if (xml) {
-      const parsed = parseRssItems(xml, portal.name, portal.channel || "portal");
-      collected.push(...parsed);
+      collectedNews.push(...parseRssItems(xml, portal.name, portal.channel || "portal", true));
     }
   }
 
-  // 2. Coleta pública focada em X/Twitter e Instagram via Google News RSS (custo zero)
-  const socialQueries = [
+  // 2. Coleta das 16 contas reais do X (em lotes para performance) + contexto amplo (Avaí, rivais, campeonatos, mercado)
+  const xAccounts = sources.xTimelineAccounts || [];
+  const batchSize = 4;
+  for (let i = 0; i < xAccounts.length; i += batchSize) {
+    const batch = xAccounts.slice(i, i + batchSize);
+    const siteQuery = batch.map((a) => `site:x.com/${a.handle}`).join(" OR ");
+    const url = `https://news.google.com/rss/search?q=(${encodeURIComponent(siteQuery)})&hl=pt-BR&gl=BR&ceid=BR:pt-419`;
+    sourcesChecked += 1;
+    const xml = await fetchTextWithTimeout(url);
+    if (!xml) continue;
+    const parsed = parseRssItems(xml, "X", "x", false);
+    for (const item of parsed) {
+      // Tenta identificar exatamente qual conta da lista publicou
+      const matchedAcc =
+        batch.find(
+          (a) =>
+            item.url.toLowerCase().includes(a.handle.toLowerCase()) ||
+            item.title.toLowerCase().includes(a.handle.toLowerCase()) ||
+            item.source.toLowerCase().includes(a.name.toLowerCase())
+        ) || batch[0];
+
+      const realHandle = `@${matchedAcc.handle}`;
+      const avatarUrl = `https://unavatar.io/x/${matchedAcc.handle}`;
+
+      collectedPosts.push({
+        id: item.id,
+        author: matchedAcc.name,
+        handle: realHandle,
+        avatarUrl,
+        platform: "x",
+        timeLabel: item.timeLabel,
+        publishedAt: item.publishedAt,
+        topic: classifyTopic(item.title),
+        mood: classifyMood(item.title),
+        text: item.title,
+        url: item.url,
+      });
+
+      // Contas jornalísticas selecionadas alimentam também o feed de Notícias
+      if (matchedAcc.feedToNews) {
+        collectedNews.push({
+          ...item,
+          source: matchedAcc.name,
+          handle: realHandle,
+          channel: "x",
+        });
+      }
+    }
+  }
+
+  // 3. Coleta complementar de X oficial (@AvaiFC) e Instagram (@avaifc)
+  const officialSocial = [
     {
-      name: "X — Avaí",
+      name: "Avaí FC",
+      handle: "@AvaiFC",
+      avatarUrl: "https://unavatar.io/x/AvaiFC",
       platform: "x",
-      url: "https://news.google.com/rss/search?q=(site:x.com+OR+site:twitter.com)+%22Ava%C3%AD%22&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      url: "https://news.google.com/rss/search?q=(site:x.com/AvaiFC+OR+site:x.com/Avaioficial)&hl=pt-BR&gl=BR&ceid=BR:pt-419",
     },
     {
-      name: "Instagram — Avaí",
+      name: "Avaí FC",
+      handle: "@avaifc",
+      avatarUrl: "/crests/avai.png",
       platform: "instagram",
       url: "https://news.google.com/rss/search?q=site:instagram.com+%22Ava%C3%AD%22+futebol&hl=pt-BR&gl=BR&ceid=BR:pt-419",
     },
   ];
 
-  const socialCollected = [];
-  for (const sq of socialQueries) {
+  for (const os of officialSocial) {
     sourcesChecked += 1;
-    const xml = await fetchTextWithTimeout(sq.url);
-    if (xml) {
-      const parsed = parseRssItems(xml, sq.name, sq.platform);
-      socialCollected.push(...parsed);
+    const xml = await fetchTextWithTimeout(os.url);
+    if (!xml) continue;
+    const parsed = parseRssItems(xml, os.name, os.platform, true);
+    for (const item of parsed) {
+      collectedPosts.push({
+        id: item.id,
+        author: os.name,
+        handle: os.handle,
+        avatarUrl: os.avatarUrl,
+        platform: os.platform,
+        timeLabel: item.timeLabel,
+        publishedAt: item.publishedAt,
+        topic: classifyTopic(item.title),
+        mood: classifyMood(item.title),
+        text: item.title,
+        url: item.url,
+      });
     }
   }
 
-  // 3. Processa entrada manual (se enviada via Captura Rápida com PIN)
+  // 4. Captura manual via Admin
   const manualRaw = process.env.MANUAL_ENTRY;
   if (manualRaw) {
     try {
       const manual = JSON.parse(manualRaw);
       if (manual?.title) {
+        const handleClean = manual.source?.startsWith("@")
+          ? manual.source
+          : `@${String(manual.source || "avaifc").replace(/\s+/g, "")}`;
         if (manual.target === "torcida") {
-          season.fanPulse.posts.unshift({
+          collectedPosts.unshift({
             id: `manual-${Date.now()}`,
-            author: manual.source || "Torcedor Azurra",
-            handle: manual.source?.startsWith("@") ? manual.source : "@torcida_avai",
+            author: manual.source || "Torcida Azurra",
+            handle: handleClean,
+            avatarUrl: `https://unavatar.io/x/${handleClean.replace(/^@/, "")}`,
             platform: (manual.url || "").includes("instagram") ? "instagram" : "x",
             timeLabel: formatTimeBRT(nowIso),
             publishedAt: nowIso,
@@ -281,10 +332,11 @@ async function main() {
             url: manual.url || "https://x.com/search?q=Avai",
           });
         } else {
-          collected.unshift({
+          collectedNews.unshift({
             id: `manual-${Date.now()}`,
             title: manual.title,
-            source: manual.source || "Captura Manual",
+            source: manual.source || "Admin",
+            handle: handleClean,
             channel: (manual.url || "").includes("instagram") ? "instagram" : "x",
             category: classifyCategory(manual.title),
             publishedAt: nowIso,
@@ -294,69 +346,58 @@ async function main() {
         }
       }
     } catch {
-      // ignora payload malformado
+      // ignora payload inválido
     }
   }
 
-  // 4. Deduplicação e ordenação cronológica real das notícias
-  const seen = new Set();
-  const mergedNews = [...collected, ...(season.news || [])]
+  // 5. Deduplicação de notícias
+  const seenNews = new Set();
+  const mergedNews = [...collectedNews, ...(season.news || [])]
     .filter((item) => {
       const key = item.title.toLowerCase().replace(/[^a-z0-9à-ÿ]/gi, "").slice(0, 55);
-      if (!key || seen.has(key)) return false;
-      seen.add(key);
+      if (!key || seenNews.has(key)) return false;
+      seenNews.add(key);
+      return true;
+    })
+    .sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime())
+    .slice(0, 35);
+
+  season.news = mergedNews;
+
+  // 6. Deduplicação de posts da timeline (descarta entradas antigas com handles genéricos @x_avai/@insta_avai)
+  const existingValidPosts = (season.fanPulse?.posts || []).filter(
+    (p) => p.handle !== "@x_avai" && p.handle !== "@insta_avai"
+  );
+  const seenPosts = new Set();
+  const mergedPosts = [...collectedPosts, ...existingValidPosts]
+    .filter((p) => {
+      const key = p.text.toLowerCase().replace(/[^a-z0-9à-ÿ]/gi, "").slice(0, 55);
+      if (!key || seenPosts.has(key)) return false;
+      seenPosts.add(key);
       return true;
     })
     .sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime())
     .slice(0, 30);
 
-  const newItemsCount = collected.length;
-  season.news = mergedNews;
-
-  // 5. Atualiza Sentimento da Torcida estritamente a partir de itens reais coletados
-  const socialPosts = socialCollected.map((item) => ({
-    id: item.id,
-    author: item.source,
-    handle: item.channel === "x" ? "@x_avai" : "@insta_avai",
-    platform: item.channel === "instagram" ? "instagram" : "x",
-    timeLabel: item.timeLabel,
-    publishedAt: item.publishedAt,
-    topic: classifyTopic(item.title),
-    mood: classifyMood(item.title),
-    text: item.title,
-    url: item.url,
-  }));
-
-  const seenPosts = new Set();
-  const mergedPosts = [...socialPosts, ...(season.fanPulse.posts || [])]
-    .filter((p) => {
-      const key = p.text.toLowerCase().slice(0, 55);
-      if (seenPosts.has(key)) return false;
-      seenPosts.add(key);
-      return true;
-    })
-    .sort((a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime())
-    .slice(0, 25);
-
   season.fanPulse.posts = mergedPosts;
 
-  // Calcula termômetro real sobre as manchetes + posts coletados (zero número inventado)
-  const corpusForMood = [
+  // 7. Termômetro real sobre itens coletados
+  const corpus = [
     ...mergedPosts.map((p) => p.text),
     ...mergedNews.slice(0, 15).map((n) => n.title),
   ];
 
-  if (corpusForMood.length > 0) {
+  if (corpus.length > 0) {
     let pos = 0;
     let neu = 0;
     let cri = 0;
-    for (const txt of corpusForMood) {
+    for (const txt of corpus) {
       const m = classifyMood(txt);
       if (m === "positivo") pos += 1;
       else if (m === "critico") cri += 1;
       else neu += 1;
     }
-    const total = corpusForMood.length;
+    const total = corpus.length;
     const posPct = Math.round((pos / total) * 100);
     const criPct = Math.round((cri / total) * 100);
     const neuPct = Math.max(0, 100 - posPct - criPct);
@@ -368,25 +409,24 @@ async function main() {
       sampleSize: total,
     };
 
-    // Extrai temas reais mais mencionados nas manchetes coletadas
     const topicChecks = [
       ["Reforços e contratações", /(reforç|contrata|anuncia|apresenta)/i],
       ["Campeonato Catarinense", /(catarinense|estadual|barra)/i],
       ["Série C 2027", /(série c|serie c|acesso)/i],
       ["Bernardo Franco", /(bernardo franco|técnico|treino)/i],
       ["BID da CBF", /(\bbid\b|regulariz)/i],
-      ["Base da Ressacada", /(base|sub-20|copinha|cria)/i],
+      ["Base", /(base|sub-20|copinha)/i],
     ];
     season.fanPulse.trendingTopics = topicChecks
       .map(([label, re]) => ({
         label,
-        mentions: corpusForMood.filter((t) => re.test(t)).length,
+        mentions: corpus.filter((t) => re.test(t)).length,
       }))
       .filter((x) => x.mentions > 0)
       .sort((a, b) => b.mentions - a.mentions);
   }
 
-  // 6. Atualiza Briefing (Manhã 08h ou Noite 20h) — Gemini free tier ou fallback determinístico real
+  // 8. Briefing 08h / 20h
   const aiBrief = await summarizeWithGemini(mergedNews, shift);
   if (aiBrief) {
     season.meta.aiSummarizerActive = true;
@@ -413,14 +453,14 @@ async function main() {
     trigger: triggerSource === "08:00" || triggerSource === "20:00" ? triggerSource : "manual",
     status: "ok",
     sourcesChecked,
-    newItems: newItemsCount,
-    note: `Coleta concluída (${mergedNews.length} notícias ativas, ${mergedPosts.length} posts sociais).`,
+    newItems: collectedNews.length + collectedPosts.length,
+    note: `Coleta concluída (${mergedNews.length} notícias, ${mergedPosts.length} posts sociais).`,
   });
   season.updateLog = season.updateLog.slice(0, 20);
 
   fs.writeFileSync(SEASON_PATH, JSON.stringify(season, null, 2) + "\n", "utf8");
   console.log(
-    `[collect] OK — shift=${shift}, sources=${sourcesChecked}, collected=${newItemsCount}, activeNews=${mergedNews.length}, ai=${season.meta.aiSummarizerActive}`
+    `[collect] OK — shift=${shift}, sources=${sourcesChecked}, news=${mergedNews.length}, posts=${mergedPosts.length}`
   );
 }
 

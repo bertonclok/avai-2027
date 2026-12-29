@@ -17,6 +17,8 @@ export type PlayerException = "DM" | "Suspenso" | "Pendurado" | "Sem BID" | null
 
 export type PlayerForm = "up" | "flat" | "down" | null;
 
+export type BaseCategory = "formado_cfa" | "jovem_contratado" | null;
+
 export interface PlayerCompetitionStats {
   matches: number;
   starts: number;
@@ -58,6 +60,12 @@ export interface PlayerAttrs {
   FIS: number;
 }
 
+export interface PlayerVideoRef {
+  title: string;
+  channel: string;
+  url: string;
+}
+
 export interface Player {
   id: string;
   number: number | null;
@@ -66,20 +74,27 @@ export interface Player {
   position: PositionCode;
   compatiblePositions: PositionCode[];
   age: number | null;
+  born?: string | null;
   foot: "Destro" | "Canhoto" | "Ambidestro" | null;
   heightCm: number | null;
   contractUntil: string | null;
   previousClub: string | null;
+  photoUrl?: string | null;
+  bio?: string | null;
+  career?: string[];
+  videos?: PlayerVideoRef[];
+  socials?: {
+    instagram?: string | null;
+    x?: string | null;
+  };
   isNewSigning: boolean;
   isBase: boolean;
+  baseCategory?: BaseCategory;
   exception: PlayerException;
   exceptionNote?: string;
-  /** Derivado exclusivamente de stats reais da temporada 2027 (null antes da estreia) */
   ovr: number | null;
-  /** Nota média real da temporada 2027 (null antes da estreia) */
   rating: number | null;
   form: PlayerForm;
-  /** Atributos derivados exclusivamente de dados reais acumulados (null antes de haver amostra) */
   attrs: PlayerAttrs | null;
   stats: Record<CompetitionKey, PlayerCompetitionStats>;
   matchRatings: PlayerMatchRating[];
@@ -107,10 +122,13 @@ export interface CoachInfo {
 
 export interface TransferItem {
   id: string;
+  playerId?: string | null;
   name: string;
   position: PositionCode;
   type: "entrada" | "saida" | "renovacao" | "rumor";
   club: string | null;
+  fromClub?: string | null;
+  toClub?: string | null;
   dealType: "Definitivo" | "Empréstimo" | "Fim de contrato" | "Rescisão" | "Sondagem" | "Anunciado";
   contractUntil?: string | null;
   status: "No BID" | "Oficial" | "Aguardando BID" | "Negociando" | "Rumor" | "Encerrado";
@@ -185,6 +203,7 @@ export interface NewsItem {
   title: string;
   summary?: string;
   source: string;
+  handle?: string | null;
   channel: "oficial" | "portal" | "youtube" | "x" | "instagram";
   category: "oficial" | "mercado" | "dm" | "treino" | "bastidores" | "rumor";
   publishedAt: string;
@@ -196,6 +215,7 @@ export interface FanPost {
   id: string;
   author: string;
   handle: string;
+  avatarUrl?: string | null;
   platform: "x" | "instagram";
   timeLabel: string;
   publishedAt: string;
@@ -203,9 +223,6 @@ export interface FanPost {
   mood: "positivo" | "neutro" | "critico";
   text: string;
   url: string;
-  likes?: number | null;
-  replies?: number | null;
-  reposts?: number | null;
 }
 
 export interface ShiftBriefing {

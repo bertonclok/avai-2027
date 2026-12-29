@@ -13,19 +13,19 @@
       "url": "https://news.google.com/rss/search?q=%22Ava%C3%AD%22+(refor%C3%A7o+OR+contrata%C3%A7%C3%A3o+OR+BID+OR+DM+OR+les%C3%A3o)&hl=pt-BR&gl=BR&ceid=BR:pt-419"
     },
     {
-      "name": "Google News — ge.globo Avaí",
+      "name": "ge Santa Catarina",
       "type": "rss",
       "channel": "portal",
       "url": "https://news.google.com/rss/search?q=site:ge.globo.com+%22Ava%C3%AD%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
     },
     {
-      "name": "Google News — ND Mais Avaí",
+      "name": "ND Mais",
       "type": "rss",
       "channel": "portal",
       "url": "https://news.google.com/rss/search?q=site:ndmais.com.br+%22Ava%C3%AD%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
     },
     {
-      "name": "Google News — NSC Total Avaí",
+      "name": "NSC Total",
       "type": "rss",
       "channel": "portal",
       "url": "https://news.google.com/rss/search?q=site:nsctotal.com.br+%22Ava%C3%AD%22&hl=pt-BR&gl=BR&ceid=BR:pt-419"
@@ -37,51 +37,37 @@
       "url": "https://www.avai.com.br/novo/feed/"
     }
   ],
+  "xTimelineAccounts": [
+    { "handle": "GloboEsporteSC", "name": "ge Santa Catarina", "role": "Imprensa", "feedToNews": true },
+    { "handle": "RodrigoFaraco", "name": "Rodrigo Faraco", "role": "CBN Floripa", "feedToNews": true },
+    { "handle": "ChicoLins", "name": "Chico Lins", "role": "Jornalista", "feedToNews": true },
+    { "handle": "portaldoavaifc", "name": "Portal do Avaí FC", "role": "Mídia Azurra", "feedToNews": true },
+    { "handle": "istoeavai", "name": "Isto é Avaí", "role": "Mídia Azurra", "feedToNews": true },
+    { "handle": "LuanGilberto", "name": "Luan Gilberto", "role": "Cobertura / Opinião", "feedToNews": false },
+    { "handle": "TrofeuAvai", "name": "Troféu Avaí", "role": "Comunidade", "feedToNews": false },
+    { "handle": "AvaiLoucura", "name": "Avaí Loucura", "role": "Torcida", "feedToNews": false },
+    { "handle": "jefersonmjunior", "name": "Jeferson M. Junior", "role": "Torcida", "feedToNews": false },
+    { "handle": "CosteiraDa", "name": "Da Costeira", "role": "Torcida", "feedToNews": false },
+    { "handle": "jangaDOsantinho", "name": "Janga do Santinho", "role": "Torcida", "feedToNews": false },
+    { "handle": "kkDNAzul_AvaiFC", "name": "DNA Azul Avaí FC", "role": "Torcida", "feedToNews": false },
+    { "handle": "Miro_Avai", "name": "Miro Avaí", "role": "Torcida", "feedToNews": false },
+    { "handle": "AvaImbituba", "name": "Avaí Imbituba", "role": "Consulado", "feedToNews": false },
+    { "handle": "AvaianoBolado", "name": "Avaiano Bolado", "role": "Torcida", "feedToNews": false },
+    { "handle": "selexavaiano", "name": "Selex Avaiano", "role": "Torcida", "feedToNews": false }
+  ],
   "youtube": [
-    {
-      "name": "Avaí Play (Oficial)",
-      "handle": "@AvaiPlay",
-      "note": "Coletivas, treinos, apresentações e bastidores oficiais"
-    },
-    {
-      "name": "CBN Floripa",
-      "handle": "@cbnfloripa",
-      "note": "Debate Diário, Em Cima do Lance e setoristas"
-    },
-    {
-      "name": "Isto é Avaí",
-      "handle": "Isto é Avaí",
-      "note": "Análises, pós-jogo e notícias diárias"
-    },
-    {
-      "name": "Portal da Ressacada",
-      "handle": "Portal da Ressacada",
-      "note": "Cobertura independente azurra"
-    }
+    { "name": "Avaí Play", "handle": "@AvaiPlay", "note": "Coletivas, treinos e bastidores" },
+    { "name": "CBN Floripa", "handle": "@cbnfloripa", "note": "Debate Diário e Em Cima do Lance" },
+    { "name": "Isto é Avaí", "handle": "@istoeavai", "note": "Análises e pós-jogo" }
   ],
   "socialAccounts": {
     "official": [
-      { "platform": "x", "handle": "@AvaiFC", "role": "Oficial do clube" },
-      { "platform": "instagram", "handle": "@avaifc", "role": "Oficial do clube" }
-    ],
-    "pressAndSetoristas": [
-      { "platform": "x", "handle": "@cbnfloripa", "role": "Rádio / Debate Diário" },
-      { "platform": "x", "handle": "@ND__Esportes", "role": "ND Mais / Grupo ND" },
-      { "platform": "x", "handle": "@nsctotal", "role": "NSC Total / ge SC" },
-      { "platform": "instagram", "handle": "@ndesportes", "role": "Cobertura diária Ressacada" },
-      { "platform": "instagram", "handle": "@cbnfloripa", "role": "Setoristas e entrevistas" },
-      { "platform": "x", "handle": "@RodrigoFaraco", "role": "Comentarista CBN Floripa" },
-      { "platform": "x", "handle": "@polidorojunior", "role": "Cobertura futebol SC" }
-    ],
-    "fanCommunity": [
-      { "platform": "x", "handle": "#Avaí", "role": "Timeline da torcida azurra" },
-      { "platform": "x", "handle": "#LeãoDaIlha", "role": "Repercussão e sentimento" },
-      { "platform": "x", "handle": "#TimeDaRaça", "role": "Bastidores e arquibancada" },
-      { "platform": "instagram", "handle": "@portaldaressacada", "role": "Cobertura de torcida" }
+      { "platform": "x", "handle": "@AvaiFC", "role": "Oficial" },
+      { "platform": "instagram", "handle": "@avaifc", "role": "Oficial" }
     ]
   },
   "federations": [
-    { "name": "FCF — Federação Catarinense de Futebol", "url": "https://fcf.com.br", "provides": "Tabela, escalas, súmulas e borderôs do Catarinense" },
-    { "name": "CBF — BID & Competições", "url": "https://bid.cbf.com.br", "provides": "Regularização no BID, Copa do Brasil e Série C" }
+    { "name": "FCF", "url": "https://fcf.com.br", "provides": "Catarinense 2027" },
+    { "name": "CBF", "url": "https://bid.cbf.com.br", "provides": "BID, Copa do Brasil e Série C" }
   ]
 }

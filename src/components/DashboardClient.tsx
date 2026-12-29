@@ -1,265 +1,170 @@
 "use client";
 
-import React, { useEffect, useMemo, useState } from "react";
+import { useEffect, useState } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
-import { Lock } from "lucide-react";
-import { FormationName, Player, SeasonData } from "@/types/avai";
-import { FORMATIONS } from "@/lib/formations";
-import { AvaiCrest } from "./AvaiCrest";
-import { RefreshModal } from "./RefreshModal";
-import { CentralView } from "./views/CentralView";
-import { SquadBuilderView } from "./views/SquadBuilderView";
-import { StatsPerformanceView } from "./views/StatsPerformanceView";
-import { MatchesView } from "./views/MatchesView";
-import { MarketView } from "./views/MarketView";
-import { FanSentimentView } from "./views/FanSentimentView";
-import { SourcesView } from "./views/SourcesView";
+import { SeasonData } from "@/types/avai";
+import { AvaiCrest } from "@/components/AvaiCrest";
+import { CentralView } from "@/components/views/CentralView";
+import { NewsReaderView } from "@/components/views/NewsReaderView";
+import { ElencoView, ElencoSubView } from "@/components/views/ElencoView";
+import { TransfersView } from "@/components/views/TransfersView";
+import { NivaldinhoSimulatorView } from "@/components/views/NivaldinhoSimulatorView";
+import { FanSentimentView } from "@/components/views/FanSentimentView";
 
 type TabId =
   | "central"
-  | "builder"
-  | "stats"
-  | "matches"
-  | "market"
-  | "torcida"
-  | "sources";
+  | "news"
+  | "elenco"
+  | "transferencias"
+  | "nivaldinho"
+  | "torcida";
 
-const TABS: { id: TabId; label: string }[] = [
+const NAV_TABS: { id: Exclude<TabId, "news">; label: string }[] = [
   { id: "central", label: "Central" },
-  { id: "builder", label: "Montar Escalação" },
-  { id: "stats", label: "Desempenho" },
-  { id: "matches", label: "Partidas" },
-  { id: "market", label: "Mercado" },
-  { id: "torcida", label: "Sentimento da Torcida" },
-  { id: "sources", label: "Fontes" },
+  { id: "elenco", label: "Elenco" },
+  { id: "transferencias", label: "Transferências" },
+  { id: "nivaldinho", label: "Nivaldinho Simulator" },
+  { id: "torcida", label: "Torcida" },
 ];
 
-interface SourcesConfig {
-  portals: { name: string; channel: string; url: string }[];
-  youtube: { name: string; handle: string; note: string }[];
-  socialAccounts: {
-    official: { platform: string; handle: string; role: string }[];
-    pressAndSetoristas: { platform: string; handle: string; role: string }[];
-    fanCommunity: { platform: string; handle: string; role: string }[];
-  };
-  federations: { name: string; url: string; provides: string }[];
-}
-
-interface DashboardClientProps {
-  data: SeasonData;
-  sources: SourcesConfig;
-}
-
-export function DashboardClient({ data, sources }: DashboardClientProps) {
+export function DashboardClient({ data }: { data: SeasonData }) {
   const router = useRouter();
   const searchParams = useSearchParams();
 
-  const playersMap = useMemo(() => {
-    const map: Record<string, Player> = {};
-    data.squad.forEach((p) => {
-      map[p.id] = p;
-    });
-    return map;
-  }, [data.squad]);
-
-  const rawTab = searchParams.get("tab") as TabId | null;
-  const activeTab: TabId =
-    rawTab && TABS.some((t) => t.id === rawTab) ? rawTab : "central";
-
-  const [shift, setShift] = useState<"morning" | "night">(data.meta.lastShift);
-  const [refreshOpen, setRefreshOpen] = useState(false);
-
-  // Estado do Simulador de Escalação sincronizado na URL
-  const urlFormation = searchParams.get("form") as FormationName | null;
-  const initialFormation: FormationName =
-    urlFormation && urlFormation in FORMATIONS
-      ? urlFormation
-      : data.defaultFormation;
-
-  const urlLineupRaw = searchParams.get("xi");
-  const initialLineup = useMemo(() => {
-    if (urlLineupRaw) {
-      const parts = urlLineupRaw.split(",").filter((id) => Boolean(playersMap[id]));
-      if (parts.length === 11) return parts;
+  const parseTab = (raw: string | null): TabId => {
+    if (
+      raw === "central" ||
+      raw === "news" ||
+      raw === "elenco" ||
+      raw === "transferencias" ||
+      raw === "nivaldinho" ||
+      raw === "torcida"
+    ) {
+      return raw;
     }
-    return data.probableStarterIds;
-  }, [urlLineupRaw, playersMap, data.probableStarterIds]);
+    return "central";
+  };
 
-  const [formation, setFormation] = useState<FormationName>(initialFormation);
-  const [lineup, setLineup] = useState<string[]>(initialLineup);
-  const [builderSelectedPlayerId, setBuilderSelectedPlayerId] = useState<string>(
-    data.probableStarterIds[8] ?? data.squad[0]?.id ?? ""
+  const [activeTab, setActiveTab] = useState<TabId>(() =>
+    parseTab(searchParams.get("tab"))
   );
+  const [selectedNewsIndex, setSelectedNewsIndex] = useState<number>(0);
+  const [elencoSubView, setElencoSubView] = useState<ElencoSubView>("hub");
+  const [elencoKey, setElencoKey] = useState<number>(0);
 
-  // Define turno padrão pelo horário local do usuário ao carregar
   useEffect(() => {
-    const hour = new Date().getHours();
-    setShift(hour >= 5 && hour < 18 ? "morning" : "night");
-  }, []);
+    setActiveTab(parseTab(searchParams.get("tab")));
+  }, [searchParams]);
 
-  function updateUrl(params: Record<string, string | null>) {
-    const next = new URLSearchParams(searchParams.toString());
-    Object.entries(params).forEach(([k, v]) => {
-      if (v === null) next.delete(k);
-      else next.set(k, v);
-    });
-    const qs = next.toString();
+  const navigate = (tab: TabId) => {
+    setActiveTab(tab);
+    const params = new URLSearchParams(searchParams.toString());
+    if (tab === "central") {
+      params.delete("tab");
+    } else {
+      params.set("tab", tab);
+    }
+    const qs = params.toString();
     router.replace(qs ? `/?${qs}` : "/", { scroll: false });
-  }
+  };
 
-  function navigateTab(tab: string) {
-    updateUrl({ tab: tab === "central" ? null : tab });
-  }
+  const openElencoAt = (sub: ElencoSubView) => {
+    setElencoSubView(sub);
+    setElencoKey((k) => k + 1);
+    navigate("elenco");
+  };
 
-  function handleChangeFormation(nextForm: FormationName) {
-    setFormation(nextForm);
-    updateUrl({ tab: "builder", form: nextForm });
-  }
-
-  function handleChangeLineup(nextLineup: string[]) {
-    setLineup(nextLineup);
-    updateUrl({ tab: "builder", form: formation, xi: nextLineup.join(",") });
-  }
-
-  function handleResetBuilder() {
-    setFormation(data.defaultFormation);
-    setLineup(data.probableStarterIds);
-    updateUrl({ tab: "builder", form: null, xi: null });
-  }
-
-  function handleOpenBuilderWithPlayer(playerId: string) {
-    setBuilderSelectedPlayerId(playerId);
-    updateUrl({ tab: "builder" });
-  }
-
-  const lastTime = data.meta.lastUpdated.slice(11, 16);
+  const openNewsAt = (index = 0) => {
+    setSelectedNewsIndex(index);
+    navigate("news");
+  };
 
   return (
     <div className="min-h-screen flex flex-col">
-      {/* Topbar Estilo FIFA 12 */}
-      <header className="f12-topbar sticky top-0 z-40">
-        <div className="max-w-[1380px] mx-auto px-3 sm:px-5 flex items-center justify-between gap-3">
-          <div className="flex items-center gap-6 min-w-0">
-            <button
-              type="button"
-              onClick={() => navigateTab("central")}
-              className="py-3 flex items-center gap-2.5 shrink-0"
-            >
-              <AvaiCrest size={24} />
-              <span className="text-sm font-black tracking-tight text-white">
-                AVAÍ 2027
-              </span>
-            </button>
-
-            <nav className="hidden md:flex items-center gap-1 text-xs overflow-x-auto no-scrollbar">
-              {TABS.map((t) => {
-                const active = activeTab === t.id;
-                return (
-                  <button
-                    key={t.id}
-                    type="button"
-                    onClick={() => navigateTab(t.id)}
-                    className={`px-3 py-3.5 border-b-2 whitespace-nowrap transition-colors ${
-                      active
-                        ? "border-[#2563EB] text-white font-semibold bg-white/[0.03]"
-                        : "border-transparent text-[#94A3B8] hover:text-white"
-                    }`}
-                  >
-                    {t.label}
-                  </button>
-                );
-              })}
-            </nav>
-          </div>
-
-          <div className="flex items-center gap-3 shrink-0 py-2">
-            <span className="hidden sm:inline text-xs text-[#7D8BA1] tabular">
-              Coleta {lastTime}
+      {/* Header minimalista Berriel — APENAS Escudo Real + AVAÍ stats (sem nome do técnico!) */}
+      <header className="max-w-[1360px] w-full mx-auto px-4 sm:px-6 pt-5 pb-4">
+        <div className="flex items-center justify-between gap-4">
+          <button
+            type="button"
+            onClick={() => navigate("central")}
+            className="flex items-center gap-3 text-left group"
+          >
+            <AvaiCrest size={36} />
+            <span className="display text-2xl font-bold leading-none text-white">
+              AVAÍ{" "}
+              <span className="text-[#3B82F6] font-semibold">stats</span>
             </span>
-            <button
-              type="button"
-              onClick={() => setRefreshOpen(true)}
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-[#1D6FE2] hover:bg-[#175DC0] text-white text-xs font-semibold transition-colors"
-            >
-              <Lock className="w-3 h-3" />
-              <span>Atualizar</span>
-            </button>
-          </div>
+          </button>
         </div>
+      </header>
 
-        {/* Navegação Mobile horizontal */}
-        <nav className="md:hidden bg-[#0F141D] border-t border-white/[0.08] px-3 flex items-center gap-1 text-xs overflow-x-auto no-scrollbar">
-          {TABS.map((t) => {
-            const active = activeTab === t.id;
+      {/* Navegação FIFA 14 Trapezoidal — Unificada em todo o app */}
+      <div className="max-w-[1360px] w-full mx-auto px-4 sm:px-6">
+        <nav
+          aria-label="Navegação principal"
+          className="f14-nav px-3 flex items-center gap-1 overflow-x-auto no-scrollbar"
+        >
+          {NAV_TABS.map((t) => {
+            const isActive =
+              activeTab === t.id ||
+              (activeTab === "news" && t.id === "central");
             return (
               <button
                 key={t.id}
                 type="button"
-                onClick={() => navigateTab(t.id)}
-                className={`px-2.5 py-2.5 border-b-2 whitespace-nowrap ${
-                  active
-                    ? "border-[#2563EB] text-white font-semibold"
-                    : "border-transparent text-[#94A3B8]"
-                }`}
+                onClick={() => {
+                  if (t.id === "elenco") {
+                    openElencoAt("hub");
+                  } else {
+                    navigate(t.id);
+                  }
+                }}
+                className={`f14-tab ${
+                  isActive ? "f14-tab-active" : ""
+                } px-5 py-2.5 display text-sm font-bold whitespace-nowrap`}
               >
-                {t.label}
+                <span>{t.label}</span>
               </button>
             );
           })}
         </nav>
-      </header>
+      </div>
 
-      {/* Conteúdo Principal */}
-      <main className="flex-1 max-w-[1380px] w-full mx-auto px-3 sm:px-5 py-4">
+      {/* Conteúdo principal */}
+      <main className="max-w-[1360px] w-full mx-auto px-4 sm:px-6 py-5 flex-1">
         {activeTab === "central" && (
           <CentralView
             data={data}
-            playersMap={playersMap}
-            shift={shift}
-            onChangeShift={setShift}
-            onNavigateTab={navigateTab}
-            onOpenBuilderWithPlayer={handleOpenBuilderWithPlayer}
+            onOpenNews={openNewsAt}
+            onGoToTorcida={() => navigate("torcida")}
+            onGoToTable={() => openElencoAt("table")}
+            onGoToMatches={() => openElencoAt("fixtures")}
           />
         )}
 
-        {activeTab === "builder" && (
-          <SquadBuilderView
+        {activeTab === "news" && (
+          <NewsReaderView
+            news={data.news}
+            initialIndex={selectedNewsIndex}
+            onBack={() => navigate("central")}
+          />
+        )}
+
+        {activeTab === "elenco" && (
+          <ElencoView
+            key={elencoKey}
             data={data}
-            playersMap={playersMap}
-            formation={formation}
-            lineup={lineup}
-            selectedPlayerId={builderSelectedPlayerId}
-            onChangeFormation={handleChangeFormation}
-            onChangeLineup={handleChangeLineup}
-            onSelectPlayer={setBuilderSelectedPlayerId}
-            onReset={handleResetBuilder}
+            initialSubView={elencoSubView}
+            onGoToNivaldinho={() => navigate("nivaldinho")}
           />
         )}
 
-        {activeTab === "stats" && (
-          <StatsPerformanceView
-            data={data}
-            playersMap={playersMap}
-            onOpenBuilderWithPlayer={handleOpenBuilderWithPlayer}
-          />
-        )}
+        {activeTab === "transferencias" && <TransfersView data={data} />}
 
-        {activeTab === "matches" && <MatchesView data={data} />}
-
-        {activeTab === "market" && <MarketView data={data} />}
+        {activeTab === "nivaldinho" && <NivaldinhoSimulatorView data={data} />}
 
         {activeTab === "torcida" && <FanSentimentView data={data} />}
-
-        {activeTab === "sources" && (
-          <SourcesView data={data} sources={sources} />
-        )}
       </main>
-
-      <RefreshModal
-        open={refreshOpen}
-        onClose={() => setRefreshOpen(false)}
-        lastUpdated={data.meta.lastUpdated}
-      />
     </div>
   );
 }
