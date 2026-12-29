@@ -2,20 +2,20 @@
   "meta": {
     "season": 2027,
     "club": "Avaí Futebol Clube",
-    "lastUpdated": "2026-12-29T04:34:18.836Z",
-    "lastShift": "night",
+    "lastUpdated": "2026-12-29T18:32:37.295Z",
+    "lastShift": "morning",
     "aiSummarizerActive": false
   },
   "briefing": {
     "morning": {
       "label": "Agenda 08h",
       "scheduledTime": "08:00",
-      "updatedAt": "2026-12-28T17:39:05.453Z",
-      "headline": "Avaí intensifica reformulação do elenco e soma 14 contratações para 2027",
+      "updatedAt": "2026-12-29T18:32:37.295Z",
+      "headline": "Avaí apresenta Thiago Rodrigues e Gabriel Souza em coletiva",
       "bullets": [
-        "ND Mais: Avaí intensifica reformulação do elenco e soma 14 contratações para 2027",
-        "ND Mais: Avaí intensifica contratações e prepara elenco para a temporada de 2027",
-        "Avaí Futebol Clube: Central de Sócios - Avaí Futebol Clube"
+        "ND Mais: Avaí apresenta Thiago Rodrigues e Gabriel Souza em coletiva",
+        "ge: Ex-Vasco é apresentado no Avaí e projeta Série C: \"Criar essa identidade de time chato\"",
+        "Revista PLACAR: São José-RS Sub-20 x Avaí Sub-20"
       ]
     },
     "night": {
@@ -3362,6 +3362,66 @@
   },
   "news": [
     {
+      "id": "2a8bc102859a",
+      "title": "Avaí apresenta Thiago Rodrigues e Gabriel Souza em coletiva",
+      "source": "ND Mais",
+      "channel": "portal",
+      "category": "mercado",
+      "publishedAt": "2026-12-29T17:50:53.000Z",
+      "timeLabel": "29/12, 14:50",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU0hLa0VlNmI2SjA1ZlBtVjVoWmxiRXVZcDA2QXg3Q1c4ZkpiWThvUFhaSEJQVl9VVldfVm1ESV8tYjBxUnFDeFBXU1NXZDU5OWUzT2hHc2lOcXhCcnNBc0xwOUZWSFJqMHI1VENhR0tnSklGaHJibmhIMHNYeXU4bHJHS1ljNTZKeG43YzZhSUNDUQ?oc=5"
+    },
+    {
+      "id": "ffb42579f21a",
+      "title": "Ex-Vasco é apresentado no Avaí e projeta Série C: \"Criar essa identidade de time chato\"",
+      "source": "ge",
+      "channel": "portal",
+      "category": "mercado",
+      "publishedAt": "2026-12-29T17:41:32.000Z",
+      "timeLabel": "29/12, 14:41",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc3JLM0I3a2VzVUVaNjFIYURTZ2tGa2MyX1ZkYWNObVRHMnJkU1pMOXVHcy1IcVhYRlUzaXpGTUNwZ3JOWTMzU25Cb1RFSTR0TnhuRGRUVVBxckxLaGUzcGJsWXdQaFowRXRIY19Xa2pDN0xiTm1xX2dWYmIwX1ZJWXNqOWtaS2dtSFRrVkRhaEp6WHNrcU5kVFpiUDdhNkF0XzcxRTdFVHgzNXp5d1RacVNQVTlFeHlBTjl3TDcteXA3dTJmN2dneWdidmwtU094akluc3pLWUdiSjRDS1d2bzdwaHRYcG8?oc=5"
+    },
+    {
+      "id": "2dc2f85edbf6",
+      "title": "São José-RS Sub-20 x Avaí Sub-20",
+      "source": "Revista PLACAR",
+      "channel": "portal",
+      "category": "bastidores",
+      "publishedAt": "2026-12-29T16:41:32.000Z",
+      "timeLabel": "29/12, 13:41",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWDFmZW9DQUQ2S0ZPOWZBbEFwdlNPM2VMby1ReDdfQ0otVm9VQkJBNmhYRmV0LTFuejdzZUJkcm1ncWIyN2hFUER5LWpDLWpldm9wVkpwYjBwTFVvbE5xVVZDczNTV3drQ0w3blVnbE02a25wLVR5RFhsUkkwR1o0WXJ5VlF3bUJ3X0lEM0Z5dzJ4ZURYbzkxVGFNNkd0MEJFM2lqdEh5cXdHYWFSMU9oZ3ZFZHZDY3ZCamVaSzdDSjJiZWFUUjJaUUptWF9qWFVtd0xoeGJlSQ?oc=5"
+    },
+    {
+      "id": "bc8bbd78678d",
+      "title": "Avaí Sub-20 x Noroeste Sub-20",
+      "source": "Revista PLACAR",
+      "channel": "portal",
+      "category": "bastidores",
+      "publishedAt": "2026-12-29T15:44:29.000Z",
+      "timeLabel": "29/12, 12:44",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYmxldUdwY2ozZHJ6NFRUcmhTN196X3pNOWhiTTdEOEVxOXA5ZXBsNXpTZ0gwSmRIRF9FNnVTdUw2Zk1GVFFnQUZHZExOcGtwdlJNWVJBVkdOWGF3SVN0djFnX1F4LVNTa05qelR2MFppOUwxaXpLbU02X21BVWdTR2lvb2lXaXp1elo2c3ZHVDVIczZEZ19XRl96aUZseG5VaktVOUYzSDg5bWRfWkhTVzY3b0tNcmZvdVRLNHl2RGtKa183Q3JwRFJFUzJ5Sk43OTJZ?oc=5"
+    },
+    {
+      "id": "6cae06f0a7cf",
+      "title": "Náutico vai ceder o atacante Kayon por empréstimo ao Avaí",
+      "source": "ge",
+      "channel": "portal",
+      "category": "mercado",
+      "publishedAt": "2026-12-29T14:15:40.000Z",
+      "timeLabel": "29/12, 11:15",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVmxuVTFqVC14R1lZV0hzV3h1WktMdG5Iam1qbUpJb3VUSFhyNTRzdHJrY3VyUVl1NEFPTEpJeWg3Z0JjVmxrYm5aemhtM2c3b3QzeWNZeEFJNWNlZmtQUWpfNzZOTnQ2LXRoUzdGSnU5M2Y5MHJHdTR1RGJ5bkpYVWNxWHkzZFZqVjI2OHE1X1hNZ2VhZ09OeDI5RUVnUWxzclNhbUVubTBrMkc0bXlYNi1vU3FobC1y0gHHAUFVX3lxTE1xZVhFLWQ4OHc1NDU0YVdtcHZDZERaZUgzU3hwSVdqMzZHelJBRW5HalZOSW8wMkE3VlM4UVIwZDQxZXYxQVB4ZFpPVzhnSkxRYnBkM0FwX0RtUEJSQ1V1T2p1Q0JHeUllWTFtNlpzQnBrUXk0aGRfTkVjVG1UZ2J0WVhMS2ZzX2otRUszNXRvWnVtN2hEQ3pzQ29lSTZLbXFaY29PeC1NaWtyQTdKa2hNN0F4c1ljRE9WNDdDSENRWmQ0cVhDbkE?oc=5"
+    },
+    {
+      "id": "8057f14ef439",
+      "title": "Avaí oficializa a contratação de zagueiro ex-Náutico",
+      "source": "Jornal Opinião",
+      "channel": "portal",
+      "category": "mercado",
+      "publishedAt": "2026-12-29T02:02:43.000Z",
+      "timeLabel": "28/12, 23:02",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMjJCeENvVTRnS2tkWWVRWGJMaVBlbDNHY2ZpeWQ1UG9nWGg4WkJBcGRCeUlSeUNSYkxEeU9oeE80XzRUaFgtemIxQi10MGJ4ekNSMDhjT2h6N1otZnpuSzhBQVVwNHNwSDZReDVoWFduci1IcUVpb0lQRWM5T3M0YVBuVmtjQQ?oc=5"
+    },
+    {
       "id": "99c5721ffac4",
       "title": "Avaí terá a maior quantidade de estrangeiros em uma temporada neste século; confira a lista",
       "source": "ND Mais",
@@ -3403,16 +3463,6 @@
       "handle": "@GloboEsporteSC"
     },
     {
-      "id": "8057f14ef439",
-      "title": "Avaí oficializa a contratação de zagueiro ex-Náutico",
-      "source": "ge",
-      "channel": "portal",
-      "category": "mercado",
-      "publishedAt": "2026-12-28T17:59:14.000Z",
-      "timeLabel": "28/12, 14:59",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTHJzb1RpdXpYMVRpSkgySWxhZk90dmtZeVJRZ1BBeE9Ga2NmZDB1SnFsN3oxa1JLb2ozUk9OR0pZZmxsc0twSkhocFZOeVhOZUNoMlZHY0RXZWZSV3RpNUlpUmZGTFRiaUF3UVR3cWpZWjV1N2FZQUg1R3ZhdmJkR29EZXE5NFRvNWFKMjJXWnMteHBPRGZYcWk2UUpvM3A1anBfeEdRVm9DWDZRRV9nVEZGTVAyWGdSTm1aetIBywFBVV95cUxOUFVScU80dnpIR1pONUl0eTBwVjNPUG9wUDBDQXBKSUVWQWYybWZrRHJUN0lOYnIzRk15RTlkX29iR28wdUhWTVFFeEs0SEp4V05KM0g5cXRzc0xLOW4xNV8xNlYyWkNQc004czdneFp3WFpabnlnRVM5X2NKS251cXdrNHRHcDZiZFdxV0doWGU3NXBzYUg3aTBuaDNzM0o3ZFhzLV9nNUpTTDhwVTN1QXNyLTdiRFo4NXZfNWhJS2pfd3huS24zVUJNUQ?oc=5"
-    },
-    {
       "id": "773590ff7aa7",
       "title": "Avaí intensifica reformulação do elenco e soma 14 contratações para 2027",
       "source": "ND Mais",
@@ -3441,6 +3491,17 @@
       "publishedAt": "2026-12-28T13:44:16.000Z",
       "timeLabel": "28/12, 10:44",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHZVVnYmFLTWkzaFZxWHFrd3RWNEhCUmRmd2tkS3RCbWhHWmRUdG40bV9YSVZiNEtJenNFUzF5N0ZxZ0VLaTZkb25SNHIzV0E?oc=5"
+    },
+    {
+      "id": "47b922ef8fd5",
+      "title": "Concórdia anuncia dupla de laterais para a temporada 2027 https://t.co/rT6uDhS0IO",
+      "source": "ge Santa Catarina",
+      "channel": "x",
+      "category": "mercado",
+      "publishedAt": "2026-12-28T12:53:33.000Z",
+      "timeLabel": "28/12, 09:53",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01MDZGTk5CcGZXLWhTSlA4enVsamViTFVMSEtWam9PWnlSZmlfX2FfdTlOV3RBWFdhQjd4NEo4b2tCcW04MFB0WjlCZjVTUHRlSDMtWVdfdTBBbE4yTjl6YVloOXhaUQ?oc=5",
+      "handle": "@GloboEsporteSC"
     },
     {
       "id": "0b7fe9390e90",
@@ -3663,87 +3724,22 @@
       "timeLabel": "23/12, 10:20",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DelpJakpwbDYyZFd0UUo2ejM5SjEyMGtoOXdqX1JMME9ldXVqSlBybEZhZjR0d3FIN2VCNTdpQ3BFY1JWcFpaMHpUZDNrNF8yZE9HUXAwV1NIWTdNa2V2N3dadEdlZw?oc=5",
       "handle": "@GloboEsporteSC"
-    },
-    {
-      "id": "93630cfa6cc6",
-      "title": "Após um ano parado, Nathan chega ao Avaí apto fisicamente para o retorno aos gramados: \"Não deixei de treinar, me sinto bem\" | Ge",
-      "source": "ge",
-      "channel": "portal",
-      "category": "bastidores",
-      "publishedAt": "2026-12-22T23:05:18.000Z",
-      "timeLabel": "22/12, 20:05",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQT0RVUHNhbDFCS1lBQWJEWGZuQWFJUEx6N3YtUEo4V0x0WkVwd2ttbXdpbHZhRDl3THBzZ1QxSzNheUN0MTBGV01FbW5qS0k1TmMtb3pYRV91ajdvQS1vaUJZcXdNSzVEQjVQYkRQNVRqbVNycWFHenBDMlVhWGRqenpZVGtBYzFsOWswNGtjbVJYcEpyNXBNUHVpTW01UzRTTVd0bzl3bDROMjhDTW9mZkNaSDVfZUxOWG5ZTUNPcmV6OHY3MXU2ZzhSR2JhbTZmR1VXVjZQeVpHVTZOVXpvU1pqemRVUkJzTDN4cF9JS1BYWnY4R0NLY2lOcU43WWpFaVRvbUFPNGVpTzVKUHY2dEJwQkpqSW8?oc=5"
-    },
-    {
-      "id": "0e4c748ab0a4",
-      "title": "Reforço do Avaí já teve multa rescisória maior que a de Neymar no Santos e foi interesse de Barcelona",
-      "source": "Jornal Opinião",
-      "channel": "portal",
-      "category": "rumor",
-      "publishedAt": "2026-12-22T23:05:12.000Z",
-      "timeLabel": "22/12, 20:05",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcU12ZTR6WWJ4bC1lQXNObVlDajhJdVA5MlJTWGhBanN1WVE4VjZjUHJNYVNRU0VLQzRHTzJ0aUNQemt1eUQwZEJKRlpSdlFrVVYyWnFWZXpVejd2MDZpNFo2TVR2d1VfMXhVSm9qM09yRG92aTdDUTZGWWx6S1dWcmpZMXBtX29NWHlpQWlLM1RnU3BYR09BLVZsTDBPNU1ndTRlSG5kTjRVRDQ1VHZyTjhoNWtIRzI1ajZJOUhuRVpMNTU5T3dZ?oc=5"
-    },
-    {
-      "id": "09038ba49a1c",
-      "title": "Avaí apresenta Nathan e Valdir Júnior como reforços para 2027",
-      "source": "ND Mais",
-      "channel": "portal",
-      "category": "mercado",
-      "publishedAt": "2026-12-22T16:22:00.000Z",
-      "timeLabel": "22/12, 13:22",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONGJHYk54NTRMd2NNajNNb2Q4TFEzSEE4TWQ2N1dyX1hkcXJGc09na2JuVE56dTNJSy1Qd3cwLUJyZzhoWWpGU2FKbDJQSi1YMmNVaTd3QWRUUXctTGtjTHF6SlBZTF81NTVjcDQzeUFRODc2Zm1JY0JNQ0RVU19fUWJjU0szNnN6YnNON0lQdG55bUNM?oc=5"
-    },
-    {
-      "id": "7adf535f6863",
-      "title": "Reforços do Avaí falam sobre expectativas para a temporada 2027",
-      "source": "ND Mais",
-      "channel": "portal",
-      "category": "mercado",
-      "publishedAt": "2026-12-22T15:35:00.000Z",
-      "timeLabel": "22/12, 12:35",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWI0MjNrNFFySVJQLUdReXg0bllianFRXzl4YU5fOUxzV3VjSzZEQjY3WmtXdGlpZVM2ZzZNSXVMZXNWMWRTSlh3WlA2WkgzakRiZ1ZWZ1hJcVVCQy1Zek9ublJxaHVHeUpOUmpaTkhpU0dfTFFRdDdtcWVQdTNkQkRndUJUNjhQbzliTzRDWnhxd3U5WFRv?oc=5"
-    },
-    {
-      "id": "a2add4c30f46",
-      "title": "Lateral-esquerdo DG chega ao Criciúma por empréstimo e já treina com o elenco https://t.co/LMbZKrOh4n",
-      "source": "ge Santa Catarina",
-      "channel": "x",
-      "category": "mercado",
-      "publishedAt": "2026-12-22T11:49:21.000Z",
-      "timeLabel": "22/12, 08:49",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0QUVxNWo2bHVJcWZpa0ZiZjIxV05hS0k2UzBHd1MzY0dya1Y4dlB5bEZUcnRhRHJPOERBN0YyUncwZ09lT1RkMXlORmVUaFFyWVRkVk9MdDR1WWZRTlBLY0szLTBGUQ?oc=5",
-      "handle": "@GloboEsporteSC"
-    },
-    {
-      "id": "30a89e7c3edc",
-      "title": "Avaí já pode montar time titular apenas com reforços e remanescentes",
-      "source": "ge",
-      "channel": "portal",
-      "category": "mercado",
-      "publishedAt": "2026-12-22T10:25:15.000Z",
-      "timeLabel": "22/12, 07:25",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZlVaWThsOHpoTk56TGpQTjkzYTI3Rnp3OEVaZUxtM29YNUl1VV9BODNCSTJqWlo5Y24wZGhhTy1pb0xTb1pqbjZEem92bmdMZnNHZjNFYkc5UEs1NlpPTXVpTnZ4Wm1ORF9vX1dmWWt3RHFRdnpUXy15N3lONTlYLXpGTmNLN0ozdlFNWV95eC1sNU5RREF3RkxtemNhSVNodnBRT1BENTFSeGIyZlFLMnBSOFBEVWozSHNnQTM2S0d0UzdqSXNKQ1E5UGpBbmVrVGfSAeABQVVfeXFMTllXRUZ5a3J4M1pDYlhqazNzTmdNd3ZZUThSa0cwM2xBYlh5UHFDdlRoUVRpd2JPdUZ6Yk5rc2lCTHpJQ3ZVS1dQb2YxT2hzV1Rjd0txRlV5OHNCQ2VKV092aTZJcU9lV2xPSF9yTFJ6blNGYnNmWXV6dFZkeHd4ZXJIeFhuNE95YjdmZzR4R3ZLVHdZdDhFVm1CVGY2R1dGOXVmTTdSQWQwZ2FXY2NRaUVhZmFhYUxub2dLWGxkOUk3MUhRRHE2UmhTTHVBWkpqRGF4ZHFGa3B0WHoxZm5xWEc?oc=5"
     }
   ],
   "fanPulse": {
     "sentiment": {
-      "positivePct": 31,
-      "neutralPct": 69,
+      "positivePct": 18,
+      "neutralPct": 82,
       "criticalPct": 0,
       "sampleSize": 45
     },
     "trendingTopics": [
       {
         "label": "Reforços e contratações",
-        "mentions": 22
+        "mentions": 20
       },
       {
         "label": "Campeonato Catarinense",
-        "mentions": 7
-      },
-      {
-        "label": "Base",
         "mentions": 6
       },
       {
@@ -3751,11 +3747,54 @@
         "mentions": 4
       },
       {
+        "label": "Base",
+        "mentions": 4
+      },
+      {
         "label": "Série C 2027",
-        "mentions": 2
+        "mentions": 3
       }
     ],
     "posts": [
+      {
+        "id": "f837aff602b2",
+        "author": "Avaí FC",
+        "handle": "@avaifc",
+        "avatarUrl": "/crests/avai.png",
+        "platform": "instagram",
+        "timeLabel": "29/12, 14:03",
+        "publishedAt": "2026-12-29T17:03:59.000Z",
+        "topic": "mercado",
+        "mood": "neutro",
+        "text": "Coletivas do dia no Avaí Thiago Rodrigues, goleiro - Venho para assumir uma liderança no grupo, assim como já assumi em outros clubes. - Penso no melhor para o clube sempre; o que importa são os resultados para o Avaí. - Eu já disputei a Série C, e sei",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NbVkwUUVtVExCVGhDSmpOWTlHVWc2c25SN2hVMmJEb3M3R1VLU0xYSTNZUHhzdjd6YlhCNmdxY0ludGVOdWFYOWJPMGRXaWsxcnc?oc=5"
+      },
+      {
+        "id": "10dd797ddc4a",
+        "author": "Avaí FC",
+        "handle": "@avaifc",
+        "avatarUrl": "/crests/avai.png",
+        "platform": "instagram",
+        "timeLabel": "29/12, 13:46",
+        "publishedAt": "2026-12-29T16:46:59.000Z",
+        "topic": "pos_jogo",
+        "mood": "neutro",
+        "text": "🦁🗣️ O @gabsouza_02 fala sobre a oportunidade de vestir a camisa do Leão. Confira a coletiva completa em: youtube.com/@AvaiPlay #ÉPovoÉGente",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaOEY2UTVVSnFFQ1R3X2tSNEM1UFVsOWlhdWFSdFNIRWpfOWY0UTQ1VTVWUHZQTHplekwwOVFhWlFfMlRLS1czaGpFU294bkRpc3FKbXRn?oc=5"
+      },
+      {
+        "id": "ef734d815634",
+        "author": "Avaí FC",
+        "handle": "@avaifc",
+        "avatarUrl": "/crests/avai.png",
+        "platform": "instagram",
+        "timeLabel": "29/12, 13:18",
+        "publishedAt": "2026-12-29T16:18:17.000Z",
+        "topic": "pos_jogo",
+        "mood": "neutro",
+        "text": "🦁🗣️ O @thiagorodrigues73oficial fala sobre a oportunidade de vestir a camisa do Leão. Confira a coletiva completa em: youtube.com/@AvaiPlay #ÉPovoÉGente",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YUzZpalhIU21PVG1BR1d3YnlFcWVOdC1OZEdGSzZJVHhMUFFNZEh0RFhrdTRPZjdKMGFGQWlmTVVvVkRnMFVuTU5IYno0RlFrUVN6SFp3?oc=5"
+      },
       {
         "id": "63d65bfb1ede",
         "author": "Avaí FC",
@@ -3783,6 +3822,19 @@
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1N3pOUHdtM0VOWE1uNFVuZlNfeDZKNG1QZXVmMlpmMDJFdElJcDhFNGtEX3JXQnMtYWI3YWVBLVpZZ2lfbnItRE1oUW1ac2ZtdmFMaFdVTjM5NVZaVkhjRg?oc=5"
       },
       {
+        "id": "4d2a25c0ff1c",
+        "author": "Avaí FC",
+        "handle": "@AvaiFC",
+        "avatarUrl": "https://unavatar.io/x/AvaiFC",
+        "platform": "x",
+        "timeLabel": "28/12, 18:19",
+        "publishedAt": "2026-12-28T21:19:06.000Z",
+        "topic": "escalacao",
+        "mood": "neutro",
+        "text": "🦁💪🏻 Mais um dia de pré-temporada do Leão no gramado do CFA, sob o comando do técnico Bernardo Franco. #ÉPovoÉGente 📷: Leandro Boeira/@avaifc",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QRk9aMWowSkd3dUx5YmhnZmZKbHZqcmJFYWFacFhVVkRHWXJLTWxFVnZYb1hZWEJJM3RWZVNtTTNlcU55Mnh2Y0NxbDVxTTBlV0t5QndpRUVHcWpsY2JWcHBKWWFDUQ?oc=5"
+      },
+      {
         "id": "f0fc3d2bdd58",
         "author": "Jeferson M. Junior",
         "handle": "@jefersonmjunior",
@@ -3807,19 +3859,6 @@
         "mood": "neutro",
         "text": "Nesta tarde, em reunião, foram discutidos nomes para substituir Mafra à frente da SAF do @FigueirenseFC, mas nada foi definido. A boa notícia é que os salários e o 13º de todo o quadro administrativo, elenco e comissão técnica foram pagos. Restam apena",
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpSnUtSkxDR3RaWVdqQTVxcnVFOWVJM0lMNGd1ZHAwWk5UUnVnRVYtWE41SXJETU83STMxOVNPNzRnTlllcndOTG9xOVNfdEpLZHFqdHN3SkpTLTU4b1lZMg?oc=5"
-      },
-      {
-        "id": "a1ff88a60b99",
-        "author": "Avaí FC",
-        "handle": "@avaifc",
-        "avatarUrl": "/crests/avai.png",
-        "platform": "instagram",
-        "timeLabel": "28/12, 17:57",
-        "publishedAt": "2026-12-28T20:57:52.000Z",
-        "topic": "pos_jogo",
-        "mood": "neutro",
-        "text": "🦁💪🏻 Mais um dia de pré-temporada do Leão no gramado do CFA, sob o comando do técnico @treinador_bernardo_franco. ÉPovoÉGente 📷: Leandro Boeira/@avaifc",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MUm5vV1dlOFYwM0t5SFJ5dUdnNDNZeFRXLTYtVmRETVNSZWNjN0ZUWVk4eUdrX1dZSDYzMGZmU053MlJDMkdQRnh4TGN3SDRIanc?oc=5"
       },
       {
         "id": "90a6bc6117c0",
@@ -3872,6 +3911,19 @@
         "mood": "neutro",
         "text": "*Coluna Filipe Costeira* _Sem folga no feriadão, Avaí acelera reconstrução e aguarda Nicolas_ > *Leia no TVBV Online:* https://t.co/rhstoZ4ari",
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qZTNVaHNCeWVJV0dBblkwcEpvWjhnanI3TnZHdloxMm0tZ29Hd0JmWnJjVmVINjdKVjVqRXRfdjZvVjNCUU13a1hXNVRvZjlSYlBjenNTNjkxZ2p5d3pYcw?oc=5"
+      },
+      {
+        "id": "47b922ef8fd5",
+        "author": "ge Santa Catarina",
+        "handle": "@GloboEsporteSC",
+        "avatarUrl": "https://unavatar.io/x/GloboEsporteSC",
+        "platform": "x",
+        "timeLabel": "28/12, 09:53",
+        "publishedAt": "2026-12-28T12:53:33.000Z",
+        "topic": "mercado",
+        "mood": "neutro",
+        "text": "Concórdia anuncia dupla de laterais para a temporada 2027 https://t.co/rT6uDhS0IO",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01MDZGTk5CcGZXLWhTSlA4enVsamViTFVMSEtWam9PWnlSZmlfX2FfdTlOV3RBWFdhQjd4NEo4b2tCcW04MFB0WjlCZjVTUHRlSDMtWVdfdTBBbE4yTjl6YVloOXhaUQ?oc=5"
       },
       {
         "id": "36f84cfd8b02",
@@ -3949,7 +4001,7 @@
         "topic": "pos_jogo",
         "mood": "neutro",
         "text": "Estreias Avaí, Chapecoense, Criciúma e Barra FC, com foco nos seus adversários de estreia na Copinha São Paulo. 3 de janeiro 08h45min União Mogi x Barra FC 15h Avaí x Noroeste Criciúma x São Bernardo Chapecoense x Bangu Foto: Leandro Boeira/A",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Oa0VkN0lDRUdsQW84Qmhicy15d1Z1b0NxUHo5ejdSckVZSzVCYk5ZT2FhdV9Hd2VjZzRvT0hHbWcwdUhnUFd5LWxNWmFBaWRfMVZmbno0UEhfRmlHR2R5U3puMDZQQQ?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GYWVyY0EyMkdYeXRmRkVOMXZIRG9IYW9sdVN3SS00MUlxN3YtNDlxbGktYXRKbWstVVFLSk5td2tiSjNSUWpUYk9ibmR3Y0VLdVE?oc=5"
       },
       {
         "id": "e941299c3b42",
@@ -4004,19 +4056,6 @@
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBteXZVTUVEMGljNHE2ZU43THpyMXlWYmhha01TMmVWZjVSajFuV2NnN3l5ejdua2NYMV9RLU11ZmtTX1Y3eUN0dURVY2xXSE9Jd3dxdkFneWh6S1VrR3NIX3dwbHVLdw?oc=5"
       },
       {
-        "id": "b560f4e7f26e",
-        "author": "Avaí FC",
-        "handle": "@avaifc",
-        "avatarUrl": "/crests/avai.png",
-        "platform": "instagram",
-        "timeLabel": "27/12, 12:05",
-        "publishedAt": "2026-12-27T15:05:12.000Z",
-        "topic": "pos_jogo",
-        "mood": "neutro",
-        "text": "Ja estão disponíveis as datas dos primeiros compromissos que teremos em 2027! Iniciamos o ano com o campeonato catarinense e esses são os nossos primeiros jogos: Barra x AVAÍ, 10/01 às 16:00 - Fora AVAÍ x Chapecoense, 13/01 às 20:00 - Ressacada",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2cUhCdmlxajhmNEdySjV2RkR6VEctNFRrRlR0dWptYjJoT1c4TlRIX1hyNnIyLXZHM3hGQlNBd1Q3QkdtdDBVVmFYU0RRR1MwNEE?oc=5"
-      },
-      {
         "id": "2bf66e9e6ce7",
         "author": "Avaí FC",
         "handle": "@avaifc",
@@ -4069,6 +4108,19 @@
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02NVZkZzJqWW9MSDBtLU5MeWpqZXV0TjVPRGpZRzY3NHFma1lxSGcyYUxBR0VyQVl4MGc1VG05SjlsVWVSaVEzSzVhclFNNnNyZ29DTk53?oc=5"
       },
       {
+        "id": "b560f4e7f26e",
+        "author": "Avaí FC",
+        "handle": "@avaifc",
+        "avatarUrl": "/crests/avai.png",
+        "platform": "instagram",
+        "timeLabel": "27/12, 10:26",
+        "publishedAt": "2026-12-27T13:26:38.000Z",
+        "topic": "pos_jogo",
+        "mood": "neutro",
+        "text": "Ja estão disponíveis as datas dos primeiros compromissos que teremos em 2027! Iniciamos o ano com o campeonato catarinense e esses são os nossos primeiros jogos: Barra x AVAÍ, 10/01 às 16:00 - Fora AVAÍ x Chapecoense, 13/01 às 20:00 - Ressacada",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2cUhCdmlxajhmNEdySjV2RkR6VEctNFRrRlR0dWptYjJoT1c4TlRIX1hyNnIyLXZHM3hGQlNBd1Q3QkdtdDBVVmFYU0RRR1MwNEE?oc=5"
+      },
+      {
         "id": "72e0e83f8b41",
         "author": "ge Santa Catarina",
         "handle": "@GloboEsporteSC",
@@ -4082,73 +4134,29 @@
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pTUNVT3FhdXBleFpNUDVQN1JjNnlKTzVha3Q1bHhDSng1al82Yjg3RG5iU1FRSG9wdEJsOXJocjZ5cjBhbkp1d0hoSmE0UGgzU0FKTGk0UUxQQS1VbDhCSmxvMGl4UQ?oc=5"
       },
       {
-        "id": "a7ec51accb02",
+        "id": "b889bbfdbea0",
         "author": "Avaí FC",
         "handle": "@avaifc",
         "avatarUrl": "/crests/avai.png",
         "platform": "instagram",
-        "timeLabel": "27/12, 06:37",
-        "publishedAt": "2026-12-27T09:37:28.000Z",
+        "timeLabel": "27/12, 09:15",
+        "publishedAt": "2026-12-27T12:15:23.000Z",
         "topic": "mercado",
         "mood": "positivo",
-        "text": "Volante O Avaí contratou o volante Zé Breno, de 22 anos, formado nas categorias de base do Vitória/BA, e que vem por empréstimo. O jogador, que também já atuou no Londrina, estava no Torreense, de Portugal. Fonte: Imprensa/AFC #Catarinense2027",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40ajlxOUEyc3ZKbTRHUE9oQXd1SkJIWl9HUWZZVGxqWGkzTlczT1ZXSTBzT0M3M2drR3ZXeWFNV2VzLW80RFJMa2RFM29veERsbWc?oc=5"
-      },
-      {
-        "id": "74d11cf194fe",
-        "author": "Avaí FC",
-        "handle": "@avaifc",
-        "avatarUrl": "/crests/avai.png",
-        "platform": "instagram",
-        "timeLabel": "26/12, 21:48",
-        "publishedAt": "2026-12-27T00:48:46.000Z",
-        "topic": "mercado",
-        "mood": "neutro",
-        "text": "O volante Zé Breno, formado na #FabricaDeTalentos, defenderá o Avaí na temporada 2027. O jogador retorna ao futebol brasileiro após passagem pelo Torreense, de Portugal, onde estava emprestado desde agosto e teve poucas oportunidades. O novo em",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05LTE2Z0NjT3YtcWZXRGdkeDgxUE5nMjRlWC1rVERkemZNZGo0TTBMR21yYXJlTHFWdE1NVFpLcE92c1pLcU40UVM0UTB3NjNxdlE?oc=5"
-      },
-      {
-        "id": "5e3ceff76768",
-        "author": "Avaí FC",
-        "handle": "@avaifc",
-        "avatarUrl": "/crests/avai.png",
-        "platform": "instagram",
-        "timeLabel": "26/12, 20:34",
-        "publishedAt": "2026-12-26T23:34:20.000Z",
-        "topic": "mercado",
-        "mood": "positivo",
-        "text": "O Avaí acertou a contratação do volante Zé Breno, de 22 anos, para a próxima temporada. Natural de Palhoça, o jogador foi formado na base do Vitória, onde foi campeão da Copa do Nordeste em 2026. Também atuou emprestado pelo Itabuna, pelo Londrin",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsYU9TMWRhanVDUmtHQV9ZU1I2TFE5bW0xclJ4Z0p4RzVGMWJzYmNPYTZIRE52UWtudnpMdXQxZmp4NXZZX28wMjNubTFtU0t5SWc?oc=5"
-      },
-      {
-        "id": "908f587691fc",
-        "author": "Avaí FC",
-        "handle": "@AvaiFC",
-        "avatarUrl": "https://unavatar.io/x/AvaiFC",
-        "platform": "x",
-        "timeLabel": "26/12, 20:30",
-        "publishedAt": "2026-12-26T23:30:34.000Z",
-        "topic": "mercado",
-        "mood": "positivo",
-        "text": "🦁✍🏻 O Avaí Futebol Clube anuncia a chegada do volante Zé Breno. Formado na base do Vitória, o atleta de 22 anos chega por empréstimo. Já atuou pelo Londrina e estava no Torreense, de Portugal. Seja bem-vindo ao maior de Santa Catarina! #ÉPovoÉG",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90UFFqWnh2SEs5TWZrMXZQSGV3LVRWdENCWmtyZGhlOVZ2TU1MQXVNeERmZVZhWVpaNElsNTlCa3hsMlZKUmNVNGNFX3F2VWs5Uk4wclRXWURVTjg?oc=5"
-      },
-      {
-        "id": "7de00ea1e0b6",
-        "author": "Avaí FC",
-        "handle": "@avaifc",
-        "avatarUrl": "/crests/avai.png",
-        "platform": "instagram",
-        "timeLabel": "26/12, 20:26",
-        "publishedAt": "2026-12-26T23:26:48.000Z",
-        "topic": "mercado",
-        "mood": "positivo",
-        "text": "🦁✍🏻 O Avaí Futebol Clube anuncia a chegada do volante Zé Breno. O atleta, de 22 anos, é formado nas categorias de base do Vitória, da Bahia, e vem por empréstimo. O jogador também já atuou pelo Londrina e estava no Torreense, de Portugal. Seja bem-",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GWG84MHFGTF81eXN4bzZsZjRuOXJNX25pNlJ5XzhubEM4cVBpZkNoZ2ZtUnlwWUR5ZXNqYWZBTEF1SUd0RVpDWlZOR3B2aEZGLWVOSjlB?oc=5"
+        "text": "O Avaí anunciou mais um reforço para a temporada 2027: Zé Breno. O volante pertence ao Vitória e chega a Santa Catarina com contrato de empréstimo junto ao clube baiano. Além do Leão, ele já defendeu Londrina e Torreense, de Portugal! 🦁⚽️ 📸: Victor",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE55OGxoV2c5d0lfN3NBdGE1UWpzQ1pHTU94RWxmekd6RHpUM3M5M2o1dENoNEdTUkNzSVJ5dU9KMV9GcE9MYkVZQWNVT3VYN0Q2WHc?oc=5"
       }
     ]
   },
   "updateLog": [
+    {
+      "timestamp": "2026-12-29T18:32:37.295Z",
+      "trigger": "08:00",
+      "status": "ok",
+      "sourcesChecked": 12,
+      "newItems": 537,
+      "note": "Coleta concluída (35 notícias, 30 posts sociais)."
+    },
     {
       "timestamp": "2026-12-29T04:34:18.836Z",
       "trigger": "20:00",
