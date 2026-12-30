@@ -2,20 +2,20 @@
   "meta": {
     "season": 2027,
     "club": "Avaí Futebol Clube",
-    "lastUpdated": "2026-12-30T03:17:06.885Z",
-    "lastShift": "night",
+    "lastUpdated": "2026-12-30T18:18:03.733Z",
+    "lastShift": "morning",
     "aiSummarizerActive": false
   },
   "briefing": {
     "morning": {
       "label": "Agenda 08h",
       "scheduledTime": "08:00",
-      "updatedAt": "2026-12-29T18:32:37.295Z",
-      "headline": "Avaí apresenta Thiago Rodrigues e Gabriel Souza em coletiva",
+      "updatedAt": "2026-12-30T18:18:03.733Z",
+      "headline": "\"O gol custa caro\", diz técnico Bernardo Franco sobre busca do Avaí por um camisa 9",
       "bullets": [
-        "ND Mais: Avaí apresenta Thiago Rodrigues e Gabriel Souza em coletiva",
-        "ge: Ex-Vasco é apresentado no Avaí e projeta Série C: \"Criar essa identidade de time chato\"",
-        "Revista PLACAR: São José-RS Sub-20 x Avaí Sub-20"
+        "Jornal Opinião: \"O gol custa caro\", diz técnico Bernardo Franco sobre busca do Avaí por um camisa 9",
+        "SCC10: Avaí relembra passagem de goleiro Diógenes pela base do Leão",
+        "ND Mais: Avaí apresenta Thiago Rodrigues e Gabriel Souza como reforços para 2027"
       ]
     },
     "night": {
@@ -3362,6 +3362,76 @@
   },
   "news": [
     {
+      "id": "dad2bc7184e6",
+      "title": "\"O gol custa caro\", diz técnico Bernardo Franco sobre busca do Avaí por um camisa 9",
+      "source": "Jornal Opinião",
+      "channel": "portal",
+      "category": "bastidores",
+      "publishedAt": "2026-12-30T18:05:13.000Z",
+      "timeLabel": "30/12, 15:05",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX0ZuYkh5SUlLd0Z4SWtDWVZlQmRqNDA3MFJXU25idjlOcEdocGVxRF9CVnNxLWtialVpUTJQdnRWeDlkcml1UHFjYmVxV0RST3RISVQ4R2w3OEJvRXo1dDdIOVNPQXNxNk9CTEFUQmhEX3lsTDE5OFNXWkFGMmYtZC1pNUs2bVYyOGk0UHI0YVp6VUNnQTVnSm1YMkRZU1lXaHFsdFBSbnd0ZEE?oc=5"
+    },
+    {
+      "id": "c07db8dfe43b",
+      "title": "Avaí relembra passagem de goleiro Diógenes pela base do Leão",
+      "source": "SCC10",
+      "channel": "portal",
+      "category": "bastidores",
+      "publishedAt": "2026-12-30T16:53:10.000Z",
+      "timeLabel": "30/12, 13:53",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSkxBS1AxT1BRYzFwajJPYUFHaXNOVE50RE5xdlBjWXRST3NlSFVZbnVtTzltRDltN1pvNlVzMkdsek1FR2FMa2xUT21YSVByQjlOVnN2Vm0tRjc0dlY2OVY0NEhnYktXV3VtaW9qQl81VksteXA0VlY2LXRHMUg5YnVWYWRGV2tCSVppRVpDYUo3cEZo?oc=5"
+    },
+    {
+      "id": "461a55d53f20",
+      "title": "Avaí apresenta Thiago Rodrigues e Gabriel Souza como reforços para 2027",
+      "source": "ND Mais",
+      "channel": "portal",
+      "category": "mercado",
+      "publishedAt": "2026-12-30T16:22:10.000Z",
+      "timeLabel": "30/12, 13:22",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWkNzVEwxMS0wYkpFazdyVWRnYWJKZ1VDWFlBaGNfeFVucS1fWFJGQ2IyYmVyek5lUzNGTGREb0ctMjNCTHNiLWpiYk40ekhUQWhsV2lWN21sai1HWXY5WTA5LVhHaFlrN0FTTVZNaGVWMFpVRlNiel81blRwWVdHNHl3X0VFSWhxZXlTNm1zNHl2RnhvTV9HU05aWXdrdWZtLXc?oc=5"
+    },
+    {
+      "id": "92bdebfb97ae",
+      "title": "Goleiro Diógenes teve passagem relâmpago pelo Avaí antes de se transferir para o Santos",
+      "source": "NSC Total",
+      "channel": "portal",
+      "category": "bastidores",
+      "publishedAt": "2026-12-30T15:06:15.000Z",
+      "timeLabel": "30/12, 12:06",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcThPMURiMlF5T1dnaTF0NU1hVjRMbDByN2p5QlRucXl0Z0x6Z3R1QXZYMHZpdGxhMi0zdjB3cm00SzExSFdINTRLbklBSEg2V00zRXprNXA1RHpMcGpscXc5ZWhDRElKbjF3TEtacWV0Qk5PM1NDVUhVN19NdktIcnF1bnAzb29ndlY4SlZyamN0bUtuaTE0UVR4Rjd5cTBERHoxVk5RcllmR3FNbWJQb0xYUDV3Q2dmVHlQQzVwaTlEQQ?oc=5"
+    },
+    {
+      "id": "429ee9c52826",
+      "title": "Goleiro Diógenes Vinicius jogou no Avaí antes de ser contratado pelo Santos; jogador morreu após um acidente com duas lanchas no RJ",
+      "source": "ND Mais",
+      "channel": "portal",
+      "category": "mercado",
+      "publishedAt": "2026-12-30T15:03:22.000Z",
+      "timeLabel": "30/12, 12:03",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbDBybFdLRjE4NGJObldzTGNYT21MNlBlaV9kaHlWRzc1VWs5THdjUHluMkJsYm9PZG04Y1JHUjZhRExIN2FxS2pKTE9BandDbU5HMmtEUnNidjdmUWJlajBKY202c1d6dEhCRFZvSE5LYkhlNzYxWS1rQVZDZkNaR29UZ0ZnZw?oc=5"
+    },
+    {
+      "id": "f6f070387df0",
+      "title": "Avaí lamenta morte do goleiro Diógenes, que passou no clube antes de transferência para o Santos",
+      "source": "ge",
+      "channel": "portal",
+      "category": "bastidores",
+      "publishedAt": "2026-12-30T14:07:45.000Z",
+      "timeLabel": "30/12, 11:07",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQLVFNekNDNEJwVUgtU2JfMEctejNjUUdtZGpIR2dpdE14Ym1CcVlXUjJRenA3MXZvSnZjR2lOOUF6bU1OazFqSFlVejlDa3laNVhIemlPTUZZdTRqQXRkT0RhYlhtT1JtVzFZUldLQ2hmRkJBc25wR2hIT19jWGdFcjVnRWVRd0ktY2xsa2NScWNfamxOODQ1QW1QRVlIejQ2NG4tRmgteTdxbHJFODNzbHd1elNVelpZMkRnUDR4b3lzVVFXaElyRHlSa0N4Zzg0VG5VNmN3LXZfSndIb1BDc3ZvMnJTZWVadXY1VHZPRHdSY2FNaWfSAYQCQVVfeXFMT0l4amUtNE81blV3UzZGZkFXcmJ3UnlqZl9INVdaN09QY243RDE2bnBSYmFDcHNHZDFIYXRZLUxhUGYxSGNYVUpzVXhVRmVvM2h2bjRVZUtoZzZnZXU0RVJfdjhsTm9YYnlJaXptMGtJbXh3ejBkNDBQVjB0VU1ad0FEb1pVaHJKZjYwaV9rUWVzbVpFRWxzWl9aaVFOLXZaNklBY0NtT09HVEp0Nm5yUkZlS1hlaFF6R0stVldCd0dOdGtDNUhqVjZlM2kza1JSenpUTjFJaTViem5GSDVQdkhjNDlod2JrMU1VZHBONXNRcGNsbkNXOERROEp2bG1hMy1ycDU?oc=5"
+    },
+    {
+      "id": "20b04f930b8c",
+      "title": "Antes de ascensão no Santos, Diógenes passou pela base do Avaí e vivia ano inédito na carreira; goleiro está desaparecido em Búzios",
+      "source": "ND Mais",
+      "channel": "portal",
+      "category": "bastidores",
+      "publishedAt": "2026-12-30T03:33:52.000Z",
+      "timeLabel": "30/12, 00:33",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQT0xIdG0yVWd0WlpaWUEwZkxNX3FhWFg3NG8tV1lFTzlvc1pSVUF4NWROT0R5cGJUaGlyMkhmOEp1ZENGVVhqQ0lCNGdVMUFKSHZ2TENqMkhhVG1mRkkyVGY4cjlFeGJDLUlYS3BTVlNTeUhUTGV4d2RNM05qc2w2eFJWTEZzM3R3RXhSZHBkTTlLQ01Bb0c0ZE8xTTctaThHOFhUQnlFTmFfN3hQcE1WRlRrZkZNU1kta1I4cHdFWjRvckpsY0F3aGdZZTJOZUpubC0yRW80UkVIaU5odjU5QTAxRVZQNmxYbXVoSzc0MWlHZw?oc=5"
+    },
+    {
       "id": "ba0de696c7e3",
       "title": "Avaí faz jogo-treino contra o sub-20 do Grêmio nesta quarta-feira",
       "source": "ge",
@@ -3647,113 +3717,103 @@
       "timeLabel": "26/12, 10:23",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDeGRJdEpVeWFWTkU2ZWxuMnN3RDBxaHFGYVpOVW1oOExQbGhGd2JoRXJSNlF6VmtvSTNiUmt0cUhHcFkyWnp2UGYzWW9PdTdSRC1zLU5KbW80ZWgyNTZSSlBTcUROdw?oc=5",
       "handle": "@GloboEsporteSC"
-    },
-    {
-      "id": "b29d9ae4cabe",
-      "title": "Emprestado pelo Atlético-MG, volante teve primeira passagem no Criciúma interrompida por lesão https://t.co/Ik65IJbocr",
-      "source": "ge Santa Catarina",
-      "channel": "x",
-      "category": "dm",
-      "publishedAt": "2026-12-26T13:00:40.000Z",
-      "timeLabel": "26/12, 10:00",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWeXVQQXI2bHNCblpLTDBkWU5sUG1ja29jTXRpODlmbGN1T2dSRENNOGdFeHhRbFJyLTZwRjNtZEFnNE1kc2d3QllfV0dIZWNJcll1U3prbU9FdGw0SFp3ZTQ5d0lLdw?oc=5",
-      "handle": "@GloboEsporteSC"
-    },
-    {
-      "id": "ad65c213172c",
-      "title": "Catarinense representa o Brasil em mundial de xadrez na Turquia https://t.co/W8jtvTODlL",
-      "source": "ge Santa Catarina",
-      "channel": "x",
-      "category": "bastidores",
-      "publishedAt": "2026-12-25T21:39:42.000Z",
-      "timeLabel": "25/12, 18:39",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ESGxwRE84WW9RdC1BX09MVVBtZkpvRlUtSWZUR21aOGYwTmNKejg4RWtVRFQ0Z0N3T3d3RWhua21rdUhuWE1xTkZfTXpaR29NcmhWMWE1X0g4ZDVURTd2bjR6UG9rQQ?oc=5",
-      "handle": "@GloboEsporteSC"
-    },
-    {
-      "id": "e27e9f1f33c7",
-      "title": "Papai Noel, dá uma força para o futebol de Avaí e Figueirense!",
-      "source": "ND Mais",
-      "channel": "portal",
-      "category": "bastidores",
-      "publishedAt": "2026-12-25T13:57:47.000Z",
-      "timeLabel": "25/12, 10:57",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQnRRUlJKdlJtOFE2Mk43d293UEJZcFBINmR6d3R5UUZyekwwNHlCbmtiV1hXUm1uTV9zQTdzUmhuNUVOdnY5YktIME4zV0VBeXhGME1aQXJHWmp6cmxJcnYwN3B1ejhYQnBoVklFSEM3ZzYxMVNRVXROdW5zZ3VTbGphVVdLeTFRWTd4dzFHeEh0dUdwWmc?oc=5"
-    },
-    {
-      "id": "64a9165e9fe0",
-      "title": "Presidente do Conselho Fiscal do Figueirense explica pendências com os balanços financeiros https://t.co/GvD8dIRxKf",
-      "source": "ge Santa Catarina",
-      "channel": "x",
-      "category": "bastidores",
-      "publishedAt": "2026-12-25T12:51:52.000Z",
-      "timeLabel": "25/12, 09:51",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Sem02U3RhNkJfaGZweVpYbEtCR3ROTm81aGxKNXc3dlNKckt1WWI0SHFCTXRuUW1SdWwtWm1aa0tDalJjcVR0OVNaMEUtZVR1OHk5Tl92SjhqckpOcndBMnlMbkF0Zw?oc=5",
-      "handle": "@GloboEsporteSC"
-    },
-    {
-      "id": "974ed94ef351",
-      "title": "Concórdia anuncia dois reforços para a temporada https://t.co/4mcjTJA0WR",
-      "source": "ge Santa Catarina",
-      "channel": "x",
-      "category": "mercado",
-      "publishedAt": "2026-12-24T18:12:43.000Z",
-      "timeLabel": "24/12, 15:12",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03WFI1NlFQeURsWTBNTlNyaXljMGxudk1RcDdkWEZ6WGRhMUU1Y3BtLUtTbExSLVNsdTlsVGZjS2g3cGVyNDlibElkaUN3LXNjeUVueVdDTldLUjdvSU5PMjVRM1VYZw?oc=5",
-      "handle": "@GloboEsporteSC"
-    },
-    {
-      "id": "7266a60b0c96",
-      "title": "Técnico do Avaí elogia pré-temporada e comenta busca por reforços",
-      "source": "ge",
-      "channel": "portal",
-      "category": "mercado",
-      "publishedAt": "2026-12-24T17:00:00.000Z",
-      "timeLabel": "24/12, 14:00",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT0JSSC16dDR2VzdoWWJrRnNFSDV1X25NaU5vSjNsY3k3YWlVdDlnZkozblFucmg1SVBnMndPeUhXc05kbHU1N0h3WVg2emtnVzgtZHRQSWFRV1pseGVQM3RwSnlYZUx2dGRXdEcyRjlPVFh4Q3l0c2lYMGl5RWFYM0hsbkFuUjAzTjJNOFR1T0Q1b2lGMmdheW04WlRpM21aOWZ2LVl3LTF3TXhEcDROekd2RXVrRzZ4VGhRdzZ6RUVWb2h1LUxzdWc2X045UdIB3AFBVV95cUxPRC05VExHZVJyeHZ3eGVSYXA4TkJEdm1idlpGX2RnZWtpY2RFYmhHZm82ZzJrNE9jUXJGcVVocnU5Zm8xQ3ZaOEVyOUZnYmVMVElLWXlNOWVwNHZWY1ZJbnA3d2tLeUsxejZuR0lmRkwyd3RrVjY4ZklKZzR1M1ZoUzJkTWg0NjFPeF9QWXFveDlDNzh4Vjg0aU1EcmxUYThPWk1OdmZOTlJsU0gtTUE5N3hjYzh6T3RDLXBROFlnT1JERXlrVkFYQ1R5aG5NOFFQeHZSXzMxTXQzZ0l0?oc=5"
-    },
-    {
-      "id": "7fd60e2bef0c",
-      "title": "Augusto Bauer passa por obras em setor que cedeu em jogo da Série C e deve ter novo naming rights https://t.co/4GpgofjFjh",
-      "source": "ge Santa Catarina",
-      "channel": "x",
-      "category": "bastidores",
-      "publishedAt": "2026-12-24T11:35:06.000Z",
-      "timeLabel": "24/12, 08:35",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYbUw1cWVHdng4NUpJUWttdnVDal9waGRXVEJYcENPUWV5OTVaZzR4V0dXVXNxUHZIWmFveTc5ZE0zLTRmWE5DV096TjBFTWRtRTdfQlRnZGJTWWJWdVE0eWVrdktyZw?oc=5",
-      "handle": "@GloboEsporteSC"
     }
   ],
   "fanPulse": {
     "sentiment": {
-      "positivePct": 18,
-      "neutralPct": 82,
+      "positivePct": 11,
+      "neutralPct": 89,
       "criticalPct": 0,
       "sampleSize": 45
     },
     "trendingTopics": [
       {
         "label": "Reforços e contratações",
-        "mentions": 22
-      },
-      {
-        "label": "Série C 2027",
-        "mentions": 6
-      },
-      {
-        "label": "Bernardo Franco",
-        "mentions": 5
+        "mentions": 17
       },
       {
         "label": "Base",
-        "mentions": 5
+        "mentions": 9
+      },
+      {
+        "label": "Série C 2027",
+        "mentions": 7
+      },
+      {
+        "label": "Bernardo Franco",
+        "mentions": 4
       },
       {
         "label": "Campeonato Catarinense",
-        "mentions": 4
+        "mentions": 3
       }
     ],
     "posts": [
+      {
+        "id": "6aab6f2b8498",
+        "author": "Avaí FC",
+        "handle": "@avaifc",
+        "avatarUrl": "/crests/avai.png",
+        "platform": "instagram",
+        "timeLabel": "30/12, 14:58",
+        "publishedAt": "2026-12-30T17:58:59.000Z",
+        "topic": "escalacao",
+        "mood": "neutro",
+        "text": "No CFA Na manhã desta quarta-feira, o Avaí enfrentou o Sub-20 do Grêmio, jogo-treino disputado no CFA da Ressacada. A atividade foi dividida em três tempos de 35 minutos, formato que permitiu maior rodagem do elenco azurra. No primeiro tempo, o Leã",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aQ0JpVzk3QU1uYkR6TFRCVmtxalVScVY3UnNtcUpYS1pBQjMxaktZdjZvLWFYdEwtb0ZkQmxpeFd5andhbGNyTm1LLXJkOGV1THc?oc=5"
+      },
+      {
+        "id": "f22f5842b4bd",
+        "author": "Avaí FC",
+        "handle": "@avaifc",
+        "avatarUrl": "/crests/avai.png",
+        "platform": "instagram",
+        "timeLabel": "30/12, 14:33",
+        "publishedAt": "2026-12-30T17:33:43.000Z",
+        "topic": "mercado",
+        "mood": "neutro",
+        "text": "🦁🙏🏻 O Avaí Futebol Clube lamenta profundamente o falecimento do goleiro Diógenes, de sua mãe, Vilma Maria Silva, de seu filho, Miguel, e da babá da criança, Kátia Regina Nunes, em tragédia ocorrida no litoral do Rio de Janeiro. O atleta teve passagem",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzSHRBOUpXaXQ5RFhUM2M5RFlodmozZ0N0TkpoWl9mdWZNSlRPUjJqZmtjMVRMTy16R2tiLWEtZ3pCZFBVYy1ZX0hFZUxRbnFBSVE?oc=5"
+      },
+      {
+        "id": "d2518a447888",
+        "author": "Avaí FC",
+        "handle": "@avaifc",
+        "avatarUrl": "/crests/avai.png",
+        "platform": "instagram",
+        "timeLabel": "30/12, 12:30",
+        "publishedAt": "2026-12-30T15:30:46.000Z",
+        "topic": "mercado",
+        "mood": "neutro",
+        "text": "O Avaí lamentou, na manhã desta quarta-feira, a morte de Diógenes, goleiro do Santos que passou pelas categorias de base do clube catarinense em 2020. O jogador, de 25 anos, foi uma das quatro vítimas fatais de um acidente de lancha em Armação dos",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oMW9WRnNmZjlCMEI1UTFvTXRrWHE1M0dXOUVtQ2k1QUhQSnZLZEZZLXk2eTZNWENqdFg5MDJhUzdDSHZqRFVlVmN2VzlFOUdKSXc?oc=5"
+      },
+      {
+        "id": "43a10eded7d2",
+        "author": "Avaí FC",
+        "handle": "@avaifc",
+        "avatarUrl": "/crests/avai.png",
+        "platform": "instagram",
+        "timeLabel": "30/12, 10:53",
+        "publishedAt": "2026-12-30T13:53:42.000Z",
+        "topic": "mercado",
+        "mood": "neutro",
+        "text": "O Avaí Futebol Clube publicou uma nota de pesar nas redes sociais nesta quarta-feira (30), lamentando a morte do goleiro Diógenes, de 25 anos, que atuava pelo Santos e teve passagem pelas categorias de base do Leão. O atleta foi vítima de um acidente",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZTFhENzIySU43Zm81MTRVYlFKRDB4VXBrMS1NVGctSFVTNnV0ZFNLNjI3VXh0aS1WN3NWVlhpUklGQVRxbW1rTlJvZ1BoOTd0OFE?oc=5"
+      },
+      {
+        "id": "71fcf3e0fa66",
+        "author": "Avaí FC",
+        "handle": "@AvaiFC",
+        "avatarUrl": "https://unavatar.io/x/AvaiFC",
+        "platform": "x",
+        "timeLabel": "30/12, 10:35",
+        "publishedAt": "2026-12-30T13:35:26.000Z",
+        "topic": "mercado",
+        "mood": "neutro",
+        "text": "O Avaí lamenta profundamente o falecimento do goleiro Diógenes e de outras três pessoas em tragédia ocorrida no litoral carioca. O atleta teve passagem pela base do Leão e atuava no Santos. Nos solidarizamos com os familiares, amigos e admiradores n",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvbF92dWM1eUVsS1hMTUJ4TWstVFN1a2hzZ0oyaTlNRjMzUjFUZ3VBX1A5NTRNdC1FTkxaczR6TkdULTVManRmdVJ0UEtxc1ExVkpsRnZLTDhFbkk?oc=5"
+      },
       {
         "id": "8cbb4b1294c6",
         "author": "Avaí FC",
@@ -3779,6 +3839,19 @@
         "mood": "neutro",
         "text": "ESSE AVAÍ FASH COISA! 🎙️💙 Comentarista vem e vai. Mas igual a ele, não vai ter mais. 🖤 Qual frase dele tu nunca esqueceu? Comenta aí e marca quem ouvia o Miguel contigo 👇 #floripamilgrau #miguellivramentomilgrau #manezinhomilgrau #avaimilgrau",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SNTJLLUxzYUozR0xhSGt6bjRiUlhfT3lfX1hNd0dVSzBGMm16LWk0WnhSdUVqcVFNZ1p5S0E0MVdDZ1JGQnQ2YmZDR3AwOXBrNlRFY1h3?oc=5"
+      },
+      {
+        "id": "c3f260ed0d9b",
+        "author": "Avaí FC",
+        "handle": "@avaifc",
+        "avatarUrl": "/crests/avai.png",
+        "platform": "instagram",
+        "timeLabel": "29/12, 18:00",
+        "publishedAt": "2026-12-29T21:00:12.000Z",
+        "topic": "mercado",
+        "mood": "neutro",
+        "text": "Não dá para recusar o Avaí! Thiago Rodrigues contou por que escolheu o Leão: “A gente não pode recusar equipes dessa magnitude e grandeza no cenário nacional.” Para o goleiro, o convite do Avaí já foi o motivo principal para ele estar aqui. Gostou da re",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pbDY4NnFNakx1NTFET01telVlM3hTdkRlSll5aG83bUlhMzJZOUE1SVh4eGlEaGdqWWZ4c01pWk1jR1BEMzJfeE5ZMUR5M3d5ZWQ3c21R?oc=5"
       },
       {
         "id": "d568943a83f4",
@@ -3885,6 +3958,19 @@
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQclA4OFFCMlcxNHRaZUQ2a0JUdm9aaVJGNTFsd2ViVUo0MG9RLTFTbmFrWTUzb3YtUlJBR1FFNkxhRzN3TEFMOE9HajB4OFppN2c?oc=5"
       },
       {
+        "id": "b2c222e266f5",
+        "author": "Avaí FC",
+        "handle": "@avaifc",
+        "avatarUrl": "/crests/avai.png",
+        "platform": "instagram",
+        "timeLabel": "28/12, 21:10",
+        "publishedAt": "2026-12-29T00:10:23.000Z",
+        "topic": "pos_jogo",
+        "mood": "neutro",
+        "text": "🚨 Camisa Avaí 1992 ℹ️ Malharia Nossa Senhora Aparecida 📐 (G) Medidas: 78x57cm 💵 R$220 . #avaifc #camisasdefutebol #camisasdetime #avaifutebolclube #colecionadordecamisasdefutebol",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QWjA0bjI2WVBTODlFTFNWTWtWQmZtQ0pvSEdZQmQ0dzRfaVZfOFJWbmxvclVyTnBHQ2MycEU5bTRjYXVaMENScFM3M2JUXzIzV0E?oc=5"
+      },
+      {
         "id": "901a111e49d5",
         "author": "Jeferson M. Junior",
         "handle": "@jefersonmjunior",
@@ -3976,6 +4062,19 @@
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lSmk0OEtMRFJDR05yZnZmUE90Ry1NRXBCdXQ0akJjZ0pjZVhsNERHM3VqZE5xa2M2UE5ib0FpYVJvVDVQS3ozNXBNY1dtR0ZuVUdfSUFLRFRxRllOd3ZCVE9oa3V2UQ?oc=5"
       },
       {
+        "id": "a62e095805ea",
+        "author": "Avaí FC",
+        "handle": "@avaifc",
+        "avatarUrl": "/crests/avai.png",
+        "platform": "instagram",
+        "timeLabel": "28/12, 14:41",
+        "publishedAt": "2026-12-28T17:41:57.000Z",
+        "topic": "mercado",
+        "mood": "neutro",
+        "text": "Avaí define contratação de Mateus Silva, ex-Náutico. Leão da Ilha assina acordo em definitivo com zagueiro até o fim da Série C do Campeonato Brasileiro. Defensor rompe vínculo de forma amigável com o Timbu e encerra ciclo de duas temporadas nos Aflit",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrUUdqUTNKUTFGUGlaYkRiek4yYW5HQXVsUWFCN0tFZmljUDdPaDU1ai1lSmIwWjFFanM3eHpyWnZ3VXUwWmJfYkpBQW1DV0RxOEE?oc=5"
+      },
+      {
         "id": "3c8a83d2d872",
         "author": "Avaí FC",
         "handle": "@AvaiFC",
@@ -4039,114 +4138,18 @@
         "mood": "neutro",
         "text": "O Avaí oficializou, neste domingo (27), a contratação do zagueiro colombiano Juan Ocampo, de 27 anos. O defensor estava no Deportes Quindío, da Colômbia, e terá sua primeira experiência no futebol brasileiro. Natural de Manizales, o atleta tem passagen",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDVjFpZG4xNVFiZXAydFJmRnAyMXRmbFhtLXpQQVAwUGVNeTZ1NVJMNnlWbUxZUjZhOW9jb3RNRGJQS2xzcGZod1dYNVlzc2dsMmc?oc=5"
-      },
-      {
-        "id": "08cc60c8e15d",
-        "author": "Avaí FC",
-        "handle": "@avaifc",
-        "avatarUrl": "/crests/avai.png",
-        "platform": "instagram",
-        "timeLabel": "28/12, 08:15",
-        "publishedAt": "2026-12-28T11:15:20.000Z",
-        "topic": "mercado",
-        "mood": "positivo",
-        "text": "O Avaí anunciou a contratação do volante Zé Breno, de 22 anos, para 2027. O jogador chega por empréstimo do Vitória após passagem pelo Torreense, de Portugal. Revelado nas categorias de base do clube baiano, o atleta também defendeu o Itabuna e o",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PRDVMTThBb3pZM0VyNGFVekFUbjdILTItcHZhREQ2cG5Xc1lMR1YySlN2UmxWNGxoVU5DUkY5Z19PaTFsTk5rYURLTEEzNlM4SHc?oc=5"
-      },
-      {
-        "id": "6fd15f31a8be",
-        "author": "Avaí FC",
-        "handle": "@avaifc",
-        "avatarUrl": "/crests/avai.png",
-        "platform": "instagram",
-        "timeLabel": "27/12, 19:57",
-        "publishedAt": "2026-12-27T22:57:06.000Z",
-        "topic": "mercado",
-        "mood": "positivo",
-        "text": "EMPRESTADO! ✈️ Vitória empresta o volante Zé Breno para o Avaí até o final de 2027. O volante possui contrato com o Vitória até dezembro de 2028. #EcVitoria #ZéBreno #Volante #PegaLeão",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBERDF6UVdBS1BnRUllSTlhOTUzYlBqWHhJQVc4enVNNy1XRUxVam1GOWY4bkMyR2hwUTN2bWJJdEtDd0o5YXhtdjlTS2V5MEJ1QlE?oc=5"
-      },
-      {
-        "id": "0b7fe9390e90",
-        "author": "Avaí FC",
-        "handle": "@avaifc",
-        "avatarUrl": "/crests/avai.png",
-        "platform": "instagram",
-        "timeLabel": "27/12, 19:00",
-        "publishedAt": "2026-12-27T22:00:07.000Z",
-        "topic": "mercado",
-        "mood": "positivo",
-        "text": "O Vitória emprestou o volante Zé Breno ao Avaí para a temporada de 2027. O jogador, de 22 anos, foi anunciado neste domingo (27) pelo clube catarinense, mas continuará vinculado ao Rubro-Negro baiano, com quem tem contrato até dezembro de 2028.",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84cTRyWVJXVkd4emJoeUNLMDg2My0zczd6R25KZkR5MDhrd29pSE9GQW9yWTFEQ204WTgyTV9vUE11Q3paZWFLd0ItTllRWlJ4WkE?oc=5"
-      },
-      {
-        "id": "fff6dba03cd4",
-        "author": "Avaí FC",
-        "handle": "@AvaiFC",
-        "avatarUrl": "https://unavatar.io/x/AvaiFC",
-        "platform": "x",
-        "timeLabel": "27/12, 17:08",
-        "publishedAt": "2026-12-27T20:08:19.000Z",
-        "topic": "escalacao",
-        "mood": "neutro",
-        "text": "🦁💪🏻 Mais um dia de pré-temporada finalizado, com treinos em dois períodos e foco total na temporada 2027. #ÉPovoÉGente 📷: Lucas Rhamon/@avaifc",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tMFk1Q0xqcXhzc213XzZURS1PdXZWeXdYZko3WTA0eGdfeHJhMHhHYlE1b2w3a2FPLUxLOUMtNVNrQ1cyUGNYQ2NfOU52aXdBUnJralBGYzJhbEcydy11MXZsczNoZw?oc=5"
-      },
-      {
-        "id": "1b2f57d8701d",
-        "author": "Avaí FC",
-        "handle": "@avaifc",
-        "avatarUrl": "/crests/avai.png",
-        "platform": "instagram",
-        "timeLabel": "27/12, 16:24",
-        "publishedAt": "2026-12-27T19:24:35.000Z",
-        "topic": "mercado",
-        "mood": "neutro",
-        "text": "Colombiano no Leão Avaí contratou o zagueiro Juan Ocampo, de 1,90 m de altura e 27 anos, que chega ao Leão da Ilha após defender equipes como Once Caldas, Unión Magdalen e Deportes Quindío, além de acumular passagens pelo futebol português.",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB6SUJJVXQtMHRLNl9KWUhyek5KVnBuYkNSXzE2dWdoTlFKTzVrY1FNWjhqYkR0cjhReFBNMkR4LUF6TWdQX1hmNV84aVNBUDhZZXc?oc=5"
-      },
-      {
-        "id": "84f427261544",
-        "author": "Avaí FC",
-        "handle": "@avaifc",
-        "avatarUrl": "/crests/avai.png",
-        "platform": "instagram",
-        "timeLabel": "27/12, 14:26",
-        "publishedAt": "2026-12-27T17:26:38.000Z",
-        "topic": "pos_jogo",
-        "mood": "neutro",
-        "text": "Estreias Avaí, Chapecoense, Criciúma e Barra FC, com foco nos seus adversários de estreia na Copinha São Paulo. 3 de janeiro 08h45min União Mogi x Barra FC 15h Avaí x Noroeste Criciúma x São Bernardo Chapecoense x Bangu Foto: Leandro Boeira/A",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GYWVyY0EyMkdYeXRmRkVOMXZIRG9IYW9sdVN3SS00MUlxN3YtNDlxbGktYXRKbWstVVFLSk5td2tiSjNSUWpUYk9ibmR3Y0VLdVE?oc=5"
-      },
-      {
-        "id": "e941299c3b42",
-        "author": "Avaí FC",
-        "handle": "@AvaiFC",
-        "avatarUrl": "https://unavatar.io/x/AvaiFC",
-        "platform": "x",
-        "timeLabel": "27/12, 13:44",
-        "publishedAt": "2026-12-27T16:44:47.000Z",
-        "topic": "escalacao",
-        "mood": "neutro",
-        "text": "🦁💪🏻 Manhã de muito trabalho sob o comando do técnico Bernardo Franco. Os atletas voltam ao gramado do CFA no período da tarde. #ÉPovoÉGente 📷: Lucas Rhamon/@avaifc",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MNXdXdEpYbWk5QjdaTG80MlZVVlpJUklYQXRPOFhRWTJCdkRvQXVLN0RGblRXWFEyaWwzVTNobnpheVJjQkxmVzVaamhEZ0dCcWFHWUpIaGlfdXc?oc=5"
-      },
-      {
-        "id": "026f652e3cda",
-        "author": "Avaí FC",
-        "handle": "@avaifc",
-        "avatarUrl": "/crests/avai.png",
-        "platform": "instagram",
-        "timeLabel": "27/12, 13:41",
-        "publishedAt": "2026-12-27T16:41:05.000Z",
-        "topic": "pos_jogo",
-        "mood": "neutro",
-        "text": "🦁💪🏻 Manhã de muito trabalho sob o comando do técnico @treinador_bernardo_franco. Os atletas voltam ao gramado do CFA no período da tarde. #ÉPovoÉGente 📷: Lucas Rhamon/@avaifc",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xOTEyTkZ6QUtlOHZoT2dlN3FSTVN4eVo5em82ajdYNE9ucFczSEFna1N2MnNwMVRrU3FGUDlMa1d2N1doX0JLcE1KYmY1d0JWSkE?oc=5"
       }
     ]
   },
   "updateLog": [
+    {
+      "timestamp": "2026-12-30T18:18:03.733Z",
+      "trigger": "08:00",
+      "status": "ok",
+      "sourcesChecked": 12,
+      "newItems": 521,
+      "note": "Coleta concluída (35 notícias, 30 posts sociais)."
+    },
     {
       "timestamp": "2026-12-30T03:17:06.885Z",
       "trigger": "20:00",
