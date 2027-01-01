@@ -11,6 +11,26 @@ const SOURCES_PATH = path.join(ROOT, "data", "sources.json");
 const CONTEXT_REGEX =
   /(ava[ií]|ressacada|le[aã]o|azurra|bernardo franco|ari barros|pessi|catarinense|s[eé]rie c|copa do brasil|barra fc|chapecoense|crici[uú]ma|brusque|figueirense|marc[ií]lio|herc[ií]lio|cambori[uú]|conc[oó]rdia|bid|refor[cç]o|contrata|zagueiro|volante|atacante|lateral|goleiro|escal[aã]|treino|cfa|copinha)/i;
 
+const EXCLUDE_NOISE_REGEX =
+  /(hava[ií]|xadrez|superliga|v[oô]lei|basquete|nata[cç][aã]o|surfe|t[eê]nis|f[oó]rmula 1|casa de praia|central de s[oó]cios|papai noel|hist[oó]ricas transfer[eê]ncias)/i;
+
+const RECAP_AVAI_RE =
+  /(ava[ií]|ressacada|le[aã]o da ilha|azurra|bernardo franco|ari barros|j[uú]lio heerdt|pessi|\bcfa\b)/i;
+const RECAP_SERIE_C_RE = /(s[eé]rie c|brasileir[aã]o c|terceira divis[aã]o)/i;
+const RECAP_COPA_RE = /(copa do brasil)/i;
+const RECAP_CATARINENSE_RE =
+  /(catarinense|estadual|\bfcf\b|barra fc|chapecoense|crici[uú]ma|brusque|figueirense|marc[ií]lio|herc[ií]lio|cambori[uú]|conc[oó]rdia|joinville|carlos renaux|augusto bauer)/i;
+const RECAP_FOOTBALL_RE =
+  /(futebol|clube|time|elenco|t[eé]cnico|zagueiro|volante|atacante|lateral|goleiro|meia|refor[cç]o|contrata|empr[eé]stimo|est[aá]dio|rodada|campeonato|estadual|s[eé]rie c|copa do brasil|balan[cç]o|conselho|torcida|jogo|partida|treino|les[aã]o|bid)/i;
+const RECAP_BROAD_NEWS_RE =
+  /(maior quantidade de estrangeiros|da coer[eê]ncia nas contrata[cç][oõ]es|soma \d+ contrata[cç][oõ]es|intensifica contrata[cç][oõ]es|prepara elenco|elogia pr[eé]-temporada|comenta busca por refor[cç]os|j[aá] pode montar time titular|falam sobre expectativas|fala sobre expectativas|apto fisicamente|multa rescis[oó]ria maior)/i;
+const RECAP_TRANSFER_RE =
+  /(oficializa|anuncia a contrata[cç][aã]o|anuncia dois refor[cç]os|anuncia duas contrata[cç][oõ]es|novo refor[cç]o|contrata |empresta |emprestou |por empr[eé]stimo|apresenta .+ como refor[cç]|se despede .+ e encaminha|encaminha acerto|negocia com|sonda |interesse em|alvo do |rescis[aã]o|renova contrato|regularizado no bid)/i;
+const RECAP_CONFIRMED_RE =
+  /(oficializa|anuncia|anunciado|contrata |contratado|empresta |emprestou |por empr[eé]stimo|novo refor[cç]o|apresenta |chega ao |assinou|fechou|regularizado|no bid|renov)/i;
+const RECAP_RUMOR_RE =
+  /(rumor|sonda|sondagem|negocia|negociando|encaminha|pode contratar|pode fechar|interesse em|especula|alvo do|pr[oó]ximo de|perto de|em conversas|monitora|consulta)/i;
+
 function decodeXmlEntities(str) {
   return String(str || "")
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
@@ -85,7 +105,7 @@ function parseRssItems(xml, defaultSource, channel, strictAvaiOnly = true) {
     }
 
     const low = title.toLowerCase();
-    if (low.includes("havaí") || low.includes("havai")) continue;
+    if (low.includes("havaí") || low.includes("havai") || EXCLUDE_NOISE_REGEX.test(title)) continue;
 
     if (strictAvaiOnly) {
       const isAvai =
@@ -180,6 +200,216 @@ async function summarizeWithGemini(newsItems, shiftMode) {
   } catch {
     return null;
   }
+}
+
+function buildSeasonRecap(news, transfers, shift, nowIso) {
+  const stopWords = new Set([
+    "para", "com", "dos", "das", "que", "por", "uma", "mais", "sobre",
+    "como", "pelo", "pela", "temporada", "2027", "avai", "novo", "nova",
+  ]);
+  const toTokens = (s) =>
+    s
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/[^a-z0-9\s]/g, " ")
+      .split(/\s+/)
+      .filter((w) => w.length > 2 && !stopWords.has(w));
+  const nearDup = (a, b) => {
+    const sa = new Set(toTokens(a));
+    const sb = new Set(toTokens(b));
+    if (!sa.size || !sb.size) return false;
+    let overlap = 0;
+    for (const w of sa) if (sb.has(w)) overlap += 1;
+    return overlap / Math.min(sa.size, sb.size) >= 0.6;
+  };
+  const dateKeyOf = (iso) => {
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return null;
+    const parts = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "America/Sao_Paulo",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+    }).formatToParts(d);
+    const y = parts.find((p) => p.type === "year")?.value;
+    const m = parts.find((p) => p.type === "month")?.value;
+    const day = parts.find((p) => p.type === "day")?.value;
+    return y && m && day ? `${y}-${m}-${day}` : null;
+  };
+  const cleanTitle = (raw) => {
+    const t = String(raw || "")
+      .replace(/https?:\/\/t\.co\/\S+/gi, "")
+      .replace(/\s*\|\s*(ge|nd mais|nsc total|globo esporte)\s*$/i, "")
+      .replace(/\s+/g, " ")
+      .trim();
+    if (t.length > 125) {
+      const m = t.match(/^(.{45,140}?[.!?])\s+(.+)$/);
+      if (m) return { title: m[1].trim(), detail: m[2].trim().slice(0, 180) };
+    }
+    return { title: t };
+  };
+  const detectScope = (t) => {
+    if (!t || EXCLUDE_NOISE_REGEX.test(t)) return null;
+    if (RECAP_AVAI_RE.test(t)) return "avai";
+    if (RECAP_SERIE_C_RE.test(t) && RECAP_FOOTBALL_RE.test(t)) return "serie_c";
+    if (RECAP_COPA_RE.test(t) && RECAP_FOOTBALL_RE.test(t)) return "copa_do_brasil";
+    if (RECAP_CATARINENSE_RE.test(t) && RECAP_FOOTBALL_RE.test(t)) return "catarinense";
+    return null;
+  };
+
+  const buckets = new Map();
+  const ensure = (k, iso) => {
+    let b = buckets.get(k);
+    if (!b) {
+      b = { rawNews: [], transfers: [], latestIso: iso };
+      buckets.set(k, b);
+    } else if (new Date(iso).getTime() > new Date(b.latestIso).getTime()) {
+      b.latestIso = iso;
+    }
+    return b;
+  };
+
+  for (const item of news || []) {
+    const { title, detail } = cleanTitle(item.title);
+    const scope = detectScope(title);
+    const dk = dateKeyOf(item.publishedAt);
+    if (!title || !scope || !dk) continue;
+    ensure(dk, item.publishedAt).rawNews.push({ item, scope, title, detail });
+  }
+
+  for (const t of transfers || []) {
+    if (!t.date || !/^\d{4}-\d{2}-\d{2}$/.test(t.date)) continue;
+    const isRumor =
+      t.type === "rumor" || t.status === "Rumor" || t.status === "Negociando" || t.dealType === "Sondagem";
+    const action =
+      t.type === "entrada"
+        ? "chega ao Avaí"
+        : t.type === "saida"
+        ? `deixa o Avaí rumo a ${t.toClub || t.club || "novo clube"}`
+        : t.type === "renovacao"
+        ? "renova permanência no Avaí"
+        : "é monitorado pelo Avaí";
+    const fromSuffix =
+      t.type === "entrada" && t.fromClub && t.fromClub !== "Reforço 2027" ? ` (ex-${t.fromClub})` : "";
+    const [, m, d] = t.date.split("-");
+    const iso = `${t.date}T12:00:00-03:00`;
+    ensure(t.date, iso).transfers.push({
+      id: `transfer-${t.id}`,
+      headline: `${t.name} (${t.position}) ${action}${fromSuffix}`,
+      detail: t.note || undefined,
+      verification: isRumor ? "rumor" : "confirmed",
+      statusLabel: isRumor ? t.status : t.status || t.dealType,
+      scope: "avai",
+      source: "Registro do Elenco",
+      publishedAt: iso,
+      timeLabel: `${d}/${m}`,
+      playerId: t.playerId || null,
+    });
+  }
+
+  const chPrio = (c) => (c === "oficial" ? 3 : c === "portal" ? 2 : 1);
+  const editions = [];
+  for (const dk of Array.from(buckets.keys()).sort((a, b) => b.localeCompare(a)).slice(0, 4)) {
+    const b = buckets.get(dk);
+    const ordered = [...b.rawNews].sort((a, c) => {
+      const av = (c.scope === "avai" ? 1 : 0) - (a.scope === "avai" ? 1 : 0);
+      if (av !== 0) return av;
+      const ch = chPrio(c.item.channel) - chPrio(a.item.channel);
+      if (ch !== 0) return ch;
+      return new Date(c.item.publishedAt).getTime() - new Date(a.item.publishedAt).getTime();
+    });
+    const newsEntries = [];
+    const transferEntries = [];
+    for (const e of ordered) {
+      const isTr =
+        !RECAP_BROAD_NEWS_RE.test(e.title) &&
+        (e.item.category === "rumor"
+          ? RECAP_RUMOR_RE.test(e.title)
+          : RECAP_TRANSFER_RE.test(e.title) ||
+            (e.item.category === "mercado" &&
+              /(refor[cç]o|contrata|empr[eé]stimo|anuncia|oficializa|apresenta|despede|rescis[aã]o|renova)/i.test(
+                e.title
+              )));
+      if (isTr) {
+        if (transferEntries.some((x) => nearDup(x.headline, e.title))) continue;
+        const hasConf = RECAP_CONFIRMED_RE.test(e.title);
+        const hasRum = e.item.category === "rumor" || RECAP_RUMOR_RE.test(e.title);
+        const isRum = hasRum && !hasConf;
+        transferEntries.push({
+          id: `rt-${e.item.id}`,
+          headline: e.title,
+          detail: e.detail || e.item.summary,
+          verification: isRum ? "rumor" : "confirmed",
+          statusLabel: isRum
+            ? /negocia|encaminha/i.test(e.title)
+              ? "Negociação"
+              : "Rumor"
+            : /empr[eé]stimo|emprest(a|ou)/i.test(e.title)
+            ? "Empréstimo"
+            : "Confirmado",
+          scope: e.scope,
+          source: e.item.source,
+          handle: e.item.handle,
+          url: e.item.url,
+          publishedAt: e.item.publishedAt,
+          timeLabel: e.item.timeLabel,
+          newsId: e.item.id,
+        });
+      } else {
+        if (newsEntries.some((x) => nearDup(x.title, e.title))) continue;
+        newsEntries.push({
+          id: `rn-${e.item.id}`,
+          title: e.title,
+          detail: e.detail || e.item.summary,
+          scope: e.scope,
+          source: e.item.source,
+          handle: e.item.handle,
+          url: e.item.url,
+          publishedAt: e.item.publishedAt,
+          timeLabel: e.item.timeLabel,
+          newsId: e.item.id,
+        });
+      }
+    }
+    for (const te of b.transfers) {
+      const playerNamePrefix = te.headline.split("(")[0].trim().toLowerCase();
+      const dup = transferEntries.find(
+        (x) =>
+          nearDup(x.headline, te.headline) ||
+          (playerNamePrefix.length >= 5 &&
+            x.headline.toLowerCase().includes(playerNamePrefix))
+      );
+      if (dup) {
+        if (!dup.detail && te.detail) dup.detail = te.detail;
+        if (!dup.playerId && te.playerId) dup.playerId = te.playerId;
+      } else {
+        transferEntries.push(te);
+      }
+    }
+    transferEntries.sort((a, c) => {
+      const vd = (a.verification === "confirmed" ? 0 : 1) - (c.verification === "confirmed" ? 0 : 1);
+      if (vd !== 0) return vd;
+      return (c.scope === "avai" ? 1 : 0) - (a.scope === "avai" ? 1 : 0);
+    });
+    if (!newsEntries.length && !transferEntries.length) continue;
+    const [y, m, d] = dk.split("-").map(Number);
+    const dateLabel = new Intl.DateTimeFormat("pt-BR", {
+      timeZone: "America/Sao_Paulo",
+      day: "2-digit",
+      month: "long",
+    }).format(new Date(Date.UTC(y, m - 1, d, 15, 0, 0)));
+    editions.push({
+      dateKey: dk,
+      dateLabel,
+      shortDateLabel: `${String(d).padStart(2, "0")}/${String(m).padStart(2, "0")}`,
+      updatedAt: b.latestIso,
+      news: newsEntries,
+      transfers: transferEntries,
+    });
+  }
+
+  return { generatedAt: nowIso, shift, editions };
 }
 
 async function main() {
@@ -445,6 +675,7 @@ async function main() {
     };
   }
 
+  season.recap = buildSeasonRecap(mergedNews, season.transfers || [], shift, nowIso);
   season.meta.lastUpdated = nowIso;
   season.meta.lastShift = shift;
 

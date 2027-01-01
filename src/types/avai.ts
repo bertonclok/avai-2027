@@ -233,6 +233,54 @@ export interface ShiftBriefing {
   bullets: string[];
 }
 
+export type RecapScope = "avai" | "catarinense" | "serie_c" | "copa_do_brasil";
+
+export type RecapVerification = "confirmed" | "rumor";
+
+export interface RecapNewsEntry {
+  id: string;
+  title: string;
+  detail?: string;
+  scope: RecapScope;
+  source: string;
+  handle?: string | null;
+  url: string;
+  publishedAt: string;
+  timeLabel: string;
+  newsId?: string;
+}
+
+export interface RecapTransferEntry {
+  id: string;
+  headline: string;
+  detail?: string;
+  verification: RecapVerification;
+  statusLabel: string;
+  scope: RecapScope;
+  source: string;
+  handle?: string | null;
+  url?: string;
+  publishedAt: string;
+  timeLabel: string;
+  newsId?: string;
+  playerId?: string | null;
+}
+
+export interface RecapEdition {
+  dateKey: string; // YYYY-MM-DD (America/Sao_Paulo)
+  dateLabel: string; // e.g. "28 de dezembro"
+  shortDateLabel: string; // e.g. "28/12"
+  updatedAt: string;
+  news: RecapNewsEntry[];
+  transfers: RecapTransferEntry[];
+}
+
+export interface DailyRecap {
+  generatedAt: string;
+  shift: "morning" | "night";
+  editions: RecapEdition[];
+}
+
 export interface UpdateLogItem {
   timestamp: string;
   trigger: "08:00" | "20:00" | "manual";
@@ -254,6 +302,7 @@ export interface SeasonData {
     morning: ShiftBriefing;
     night: ShiftBriefing;
   };
+  recap?: DailyRecap;
   coach: CoachInfo;
   defaultFormation: FormationName;
   probableStarterIds: string[];

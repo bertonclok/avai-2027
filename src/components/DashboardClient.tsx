@@ -136,9 +136,8 @@ export function DashboardClient({ data }: { data: SeasonData }) {
           <CentralView
             data={data}
             onOpenNews={openNewsAt}
-            onGoToTorcida={() => navigate("torcida")}
-            onGoToTable={() => openElencoAt("table")}
-            onGoToMatches={() => openElencoAt("fixtures")}
+            onGoToElenco={() => openElencoAt("hub")}
+            onGoToTransfers={() => navigate("transferencias")}
           />
         )}
 
