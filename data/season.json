@@ -2,20 +2,20 @@
   "meta": {
     "season": 2027,
     "club": "Avaí Futebol Clube",
-    "lastUpdated": "2027-01-01T03:34:04.515Z",
-    "lastShift": "night",
+    "lastUpdated": "2027-01-01T18:44:25.229Z",
+    "lastShift": "morning",
     "aiSummarizerActive": false
   },
   "briefing": {
     "morning": {
       "label": "Agenda 08h",
       "scheduledTime": "08:00",
-      "updatedAt": "2026-12-31T18:26:33.263Z",
-      "headline": "Paulistão: Avaí inicia jornada na Copinha contra o Noroeste e reencontra rival gaúcho",
+      "updatedAt": "2027-01-01T18:44:25.229Z",
+      "headline": "Confira alguns jogadores que já vestiram as camisas de Avaí e Figueirense",
       "bullets": [
+        "ge: Confira alguns jogadores que já vestiram as camisas de Avaí e Figueirense",
         "懂球帝: Paulistão: Avaí inicia jornada na Copinha contra o Noroeste e reencontra rival gaúcho",
-        "ge: Avaí anuncia a contratação do atacante Kayon, do Náutico",
-        "ogol.com.br: Artilheiro do Figueirense, Emerson Galego é reforço do Avaí"
+        "ge: Avaí anuncia a contratação do atacante Kayon, do Náutico"
       ]
     },
     "night": {
@@ -3362,6 +3362,16 @@
   },
   "news": [
     {
+      "id": "d5b0ae14c94d",
+      "title": "Confira alguns jogadores que já vestiram as camisas de Avaí e Figueirense",
+      "source": "ge",
+      "channel": "portal",
+      "category": "bastidores",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "timeLabel": "01/01, 10:00",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZU53OTVBODg0MmlZQkpsZ1ZEd2RReG1VZXNmSWxKZDk2ZF9lMmhzNElTZHVXTnNVRW1fZVNCdHRVWGdta3VhQ0hRSloyM2VGWXU4MGlTZXdzX215bnk4NlV1WDR4RER2X3cwOTFTZFA1ZDhUQWtJS2wzUUZLd3VxMkRLYldEZ1dYa3JrenViQXpoa1ViQzczYVFCWXI5UEFDZ3FELVhjOUxMdWJFdk93VUMtY2ZTWnBmSVF0b3Vpb0lGLUZxTjY5UGtn0gHYAUFVX3lxTE56VTI2VXJsT1NQTFM5M0JBaHUtUDJjVTNQdmR2c3cxdGx0NWcyZG82Y0RNMmQzTU9UYWpkcTRjR25oU0NCalR3bU1QT0dxTU50UHFIb0p2TktyN2VtMGp3dThMR2V1bnBTMlpDbzNkeTNibzRta2F3TkxwakJTOW5ic3BCUmwyZ1F0dzc2SjRMTlB3U21SUEpBYVJBRFJDRHdXbGhyeElJR1A3MkZBaE5lbWZ0OVlrdmtXMGhYWVpqU1BQVEc1VE5aUU54T3RkUzdhUnBCdzE4bg?oc=5"
+    },
+    {
       "id": "3e6510a76c7b",
       "title": "Paulistão: Avaí inicia jornada na Copinha contra o Noroeste e reencontra rival gaúcho",
       "source": "懂球帝",
@@ -3380,6 +3390,17 @@
       "publishedAt": "2026-12-31T15:01:52.000Z",
       "timeLabel": "31/12, 12:01",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOTF0aXlMWW9DaXlSc1dSaFltMFZYbFRkWFNPR2NraldIelRPRkp4RXlNemtTZktkN2k0bTZRR2JfRWVITmtiQ3M0SEc0ZXVIVnBMeUE0SmttdDRJNm16YlI3cTN5eDM3dFRhUzc2eUlWbXVxZjhIRUNBZFEwTkpjRzhSckpmS1l6QmZvME16RDRodWoyZUhVUjQ2Ym9Dd0FUTnVHcTJ3VDhLTHNBY19Tc2lxMExseUpqR09TUkRRbnTSAc8BQVVfeXFMT0N4UlZsanhHVnV0bGNLaUdqcTl6Z1ZaRExWWEhOcVpDWFBacWNSMWhWMFlpWDJoYmZZZzlxMnJraTh4M0lzcHhscVBTelZHcEdiOEFrTWt4SElRTW5IdXJRSG5SekdDX29Pbm1LV0xSdUFaZnU5NzF0VmpEQWNjOEpiSjFselhHNHd0TE9SSVdwODMxdzdIWHB3dmN4Wk9zV3JTRWxKdTVrUkZLOVdEVThYM1Q5ZDIzRmNNZTFQYl9mVzF6bmVCdGJucTNRVExR?oc=5"
+    },
+    {
+      "id": "129ff8aa19fe",
+      "title": "Camboriú anuncia novo patrocinador para a temporada de 2027 https://t.co/CiA67nMabK",
+      "source": "ge Santa Catarina",
+      "channel": "x",
+      "category": "mercado",
+      "publishedAt": "2026-12-31T14:29:34.000Z",
+      "timeLabel": "31/12, 11:29",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBX0NIREJ6OUZBeEx5MEFfd2w5VnlxbEZpcUgtdktlYjc4ZzlTeXVQMHdZdFJnWTAzVzc3NjlaV0lZeGNTMktRdTdhT1lHMUNQZmw3VzJzak5sVFR6M2pJQkx0T1hwZw?oc=5",
+      "handle": "@GloboEsporteSC"
     },
     {
       "id": "d33a0b4a2cca",
@@ -3692,58 +3713,47 @@
       "publishedAt": "2026-12-29T02:02:43.000Z",
       "timeLabel": "28/12, 23:02",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMjJCeENvVTRnS2tkWWVRWGJMaVBlbDNHY2ZpeWQ1UG9nWGg4WkJBcGRCeUlSeUNSYkxEeU9oeE80XzRUaFgtemIxQi10MGJ4ekNSMDhjT2h6N1otZnpuSzhBQVVwNHNwSDZReDVoWFduci1IcUVpb0lQRWM5T3M0YVBuVmtjQQ?oc=5"
-    },
-    {
-      "id": "99c5721ffac4",
-      "title": "Avaí terá a maior quantidade de estrangeiros em uma temporada neste século; confira a lista",
-      "source": "ND Mais",
-      "channel": "portal",
-      "category": "bastidores",
-      "publishedAt": "2026-12-28T19:19:29.000Z",
-      "timeLabel": "28/12, 16:19",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSHd0U21PQkxlX0dRTkpVUTBaaVVNUEQ1aWJaajk3azJDQXYxamt3MUlmU091cGVDVGM0TUxxMHZmemROcWxOSXcxMUhDRzUwZlpLVXFQZkNGbnlZZkI4X1FOVVJ6bkR2bTFFeVU0c0FqVVVIMjhEYXJiMHhybG5TZDZKOTRldGhPVWtsVFhXTDU5NlVud1RxOHllbDU1dGlnWDFhbm5udzg4OVRZbnRWUnFZc1BGLXA2aEFtUWpB?oc=5"
-    },
-    {
-      "id": "0e93f0299abd",
-      "title": "Avaí: da coerência nas contratações à competitividade em campo",
-      "source": "ND Mais",
-      "channel": "portal",
-      "category": "mercado",
-      "publishedAt": "2026-12-28T18:54:40.000Z",
-      "timeLabel": "28/12, 15:54",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbnRuR1FCZnU0V25SVHlLVXIzblk5UlQtaEc2YzVsdkpqSzNwTS1NVXhFdVBaSTdGNzNfSnc1UjluYkZqellYZWZlbW9aVzZ4Q3Rxd2gtek9ielRiNHBLQXY4NXQ2cHZ0TUlLV2dVWExzY2ItaEkxSXBNYWVJZXpGZHBfN2VtYVJLa0JoWWxkMDR1OG1JSFQ0?oc=5"
     }
   ],
   "fanPulse": {
     "sentiment": {
-      "positivePct": 24,
-      "neutralPct": 72,
+      "positivePct": 18,
+      "neutralPct": 78,
       "criticalPct": 4,
       "sampleSize": 45
     },
     "trendingTopics": [
       {
         "label": "Reforços e contratações",
-        "mentions": 16
+        "mentions": 18
       },
       {
         "label": "Base",
-        "mentions": 15
+        "mentions": 14
       },
       {
         "label": "Bernardo Franco",
-        "mentions": 8
+        "mentions": 7
       },
       {
         "label": "Campeonato Catarinense",
-        "mentions": 3
-      },
-      {
-        "label": "Série C 2027",
-        "mentions": 1
+        "mentions": 4
       }
     ],
     "posts": [
+      {
+        "id": "a29bb56cfe70",
+        "author": "Avaí FC",
+        "handle": "@avaifc",
+        "avatarUrl": "/crests/avai.png",
+        "platform": "instagram",
+        "timeLabel": "01/01, 13:32",
+        "publishedAt": "2027-01-01T16:32:11.000Z",
+        "topic": "pos_jogo",
+        "mood": "neutro",
+        "text": "⚽ SANTA CATARINA EM CAMPO NA COPINHA 2027! O futebol catarinense começa o ano marcando presença na maior vitrine do futebol de base brasileiro! Avaí, Barra, Chapecoense e Criciúma representam Santa Catarina na 57ª edição da Copa São Pau",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5wZmhmcHpNTzJDZWZpZ05YZ25IN2dPYzRkVmMxZVh5M01HQTUwcHR6bDdLNmQ0RUloUXhWdkhqY0RPYXdhUnNYQkY1bXNNNlFld0E?oc=5"
+      },
       {
         "id": "72401fce0538",
         "author": "Avaí FC",
@@ -3756,6 +3766,19 @@
         "mood": "neutro",
         "text": "O Avaí anunciou a contratação de Emerson Galego, artilheiro do Figueirense em 2026. O centroavante de 27 anos marcou oito gols em 22 partidas pelo Figueira na temporada",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBia2k5Ml9JMDE3VEZkTmZZZ1l6ckd6R2V1MmdJd2pId2FSbnVKOXkxS3A4NUk2dWpONlNFTTBrc3JjYkdldVZPbnR3T21kZE43MUE?oc=5"
+      },
+      {
+        "id": "0bb0f2b40b4f",
+        "author": "Avaí FC",
+        "handle": "@avaifc",
+        "avatarUrl": "/crests/avai.png",
+        "platform": "instagram",
+        "timeLabel": "31/12, 13:11",
+        "publishedAt": "2026-12-31T16:11:58.000Z",
+        "topic": "mercado",
+        "mood": "neutro",
+        "text": "Passou a ponte Do Continente para a Ilha de SC. O Avaí anuncia a contratação do atacante Emerson Galego, de 27 anos, que estava no Figueirense. Bom jogador, artilheiro, Emerson Galego acumula passagens por Juventude/RS, Ypiranga de Erechim/RS,",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9tODlSS3ZHOE9laDhVTWYzMTA0M1gxU2Zra1Q5M0twb2tyRzFzTUp1WG9BSmtRcEl3OEp3R2pFNFppMUEwSHJNMkVrUEpranpGeGc?oc=5"
       },
       {
         "id": "473dc1320b90",
@@ -3771,6 +3794,19 @@
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xQV83RHFaZ3VhUGh5NjFTRmRrb1NhUVc3cWloeFN3NnREVjV2V3ZfNGdTUnhMbmdQNXJjQXJuQjNuS0o2azNRbGpnaGl1VFFsSHc?oc=5"
       },
       {
+        "id": "129ff8aa19fe",
+        "author": "ge Santa Catarina",
+        "handle": "@GloboEsporteSC",
+        "avatarUrl": "https://unavatar.io/x/GloboEsporteSC",
+        "platform": "x",
+        "timeLabel": "31/12, 11:29",
+        "publishedAt": "2026-12-31T14:29:34.000Z",
+        "topic": "mercado",
+        "mood": "neutro",
+        "text": "Camboriú anuncia novo patrocinador para a temporada de 2027 https://t.co/CiA67nMabK",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBX0NIREJ6OUZBeEx5MEFfd2w5VnlxbEZpcUgtdktlYjc4ZzlTeXVQMHdZdFJnWTAzVzc3NjlaV0lZeGNTMktRdTdhT1lHMUNQZmw3VzJzak5sVFR6M2pJQkx0T1hwZw?oc=5"
+      },
+      {
         "id": "5ab5d9e7e373",
         "author": "Avaí FC",
         "handle": "@avaifc",
@@ -3782,6 +3818,19 @@
         "mood": "neutro",
         "text": "O Avaí anunciou a contratação do atacante Emerson Galego, de 27 anos, que pertence ao Juventude. Em 2026, o jogador defendeu o Figueirense por empréstimo e marcou 8 gols em 22 jogos. Na temporada anterior, fez 8 gols em 12 partidas pelo Ypiranga-",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0OE9oZ28zdFNwVjNWRENnWldxeWM0anVGbzBKUEpDMnRRNkx1U3hHbTJFSGdwYlljb0owZEkxWjVnNTExV3lXMS02VHI5UjdzN1E?oc=5"
+      },
+      {
+        "id": "65928a229388",
+        "author": "ge Santa Catarina",
+        "handle": "@GloboEsporteSC",
+        "avatarUrl": "https://unavatar.io/x/GloboEsporteSC",
+        "platform": "x",
+        "timeLabel": "31/12, 10:16",
+        "publishedAt": "2026-12-31T13:16:08.000Z",
+        "topic": "mercado",
+        "mood": "neutro",
+        "text": "Avaí anuncia a contratação de Emerson Galego, artilheiro do Figueirense em 2026 https://t.co/UyxUxmTgz1",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hdWtfcnE2clpiSi0xaHpwVFlETkQtMndLR0hvZFl0dERkMFp4NXVGYnF0VXNnMWZUblNwWU5IdTJ0ZDRaTlBUODYzbHFrNzBsTVdhS1F6aldweHJlYjVKNldTbVljdw?oc=5"
       },
       {
         "id": "3287981aad4c",
@@ -3914,6 +3963,19 @@
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95NlRmcGQ0bTk1U211ZFlpWUlPa2pGV3hZdDRsZWVvS0ZjbU1WdmJiX3A4M1ZLUmNtZV9xN3N6RC03VS1mQkxmSXd4QklIVU5mTFE?oc=5"
       },
       {
+        "id": "50e4d22e9ffc",
+        "author": "Avaí FC",
+        "handle": "@avaifc",
+        "avatarUrl": "/crests/avai.png",
+        "platform": "instagram",
+        "timeLabel": "30/12, 17:00",
+        "publishedAt": "2026-12-30T20:00:05.000Z",
+        "topic": "mercado",
+        "mood": "neutro",
+        "text": "Anderson Moreira é o novo preparador de goleiros da Ferroviária. O profissional chegou ao clube e já comanda os treinamentos específicos da posição, integrando a comissão técnica grená. Com 15 anos de trajetória no Avaí Futebol Clube, seu último trabal",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tNm5BSU0xZERyV3RGVWU5TldQTEZrVm9LdjZqeE9fMFkxNFRUNXp2WFRveE9nSkVNSG4yREdiX1JrTE9jbk51dVdYeFFNSXM4blE?oc=5"
+      },
+      {
         "id": "8b084bfd4c4a",
         "author": "ge Santa Catarina",
         "handle": "@GloboEsporteSC",
@@ -4018,19 +4080,6 @@
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1uOXRtZ3RUSmh2OFNJYXBSUlpPUUZ4VkU0LUNyUVVqZlZSY3BvREQ0ZTh3TVNMRkxiSzUtRHpJQXo3NlRadW5yVGpTRjY0bTdMSGU1ZHRmNmkyY1lNYmpNMWswUVNVQQ?oc=5"
       },
       {
-        "id": "55be37d4492c",
-        "author": "Avaí FC",
-        "handle": "@AvaiFC",
-        "avatarUrl": "https://unavatar.io/x/AvaiFC",
-        "platform": "x",
-        "timeLabel": "30/12, 05:00",
-        "publishedAt": "2026-12-30T08:00:00.000Z",
-        "topic": "pos_jogo",
-        "mood": "neutro",
-        "text": "Avaí Futebol Clube (@AvaiFC)",
-        "url": "https://news.google.com/rss/articles/CBMiN0FVX3lxTFA1ak5iX3AtQWFDekJUbDJoa2taV0lQeTUyMmtYb25vc0Q2RFBkenl4MDFsRHBvbEE?oc=5"
-      },
-      {
         "id": "8cbb4b1294c6",
         "author": "Avaí FC",
         "handle": "@avaifc",
@@ -4081,62 +4130,18 @@
         "mood": "positivo",
         "text": "O goleiro Thiago Rodrigues foi oficialmente apresentado como reforço do Avaí na manhã desta terça-feira (29). Ao lado do lateral-direito Gabriel Souza, o jogador integra a lista de novas contratações do Leão da Ilha para a temporada de 2027. Durante a col",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OUm4wUFZzS3h1Vndib1I4X0VNQThGejM3ekJXM0ZZWkp5UW51WU15MzZ3QU9qMDJDQ253SU1hOXpEN2xKcG5RVzlxYU5peEdKcHVmZzhR?oc=5"
-      },
-      {
-        "id": "de83f792b481",
-        "author": "Avaí FC",
-        "handle": "@AvaiFC",
-        "avatarUrl": "https://unavatar.io/x/AvaiFC",
-        "platform": "x",
-        "timeLabel": "29/12, 15:57",
-        "publishedAt": "2026-12-29T18:57:34.000Z",
-        "topic": "pos_jogo",
-        "mood": "neutro",
-        "text": "🦁💪🏻 Manhã de muito trabalho no gramado do CFA, dando sequência à pré-temporada do Leão. #ÉPovoÉGente 📷: Leandro Boeira/@avaifc",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WUlVtV1BSVktma0EwMFZfZXA0ZVJOU0xNalhUTmZKRFdtRVM5eUw0QkgzelVmRk9BMWREWkpMaDZxaC1aNWJ1WHpZYzlXdjNvYnlFZkdrNjJVcXc?oc=5"
-      },
-      {
-        "id": "652a4ef0c300",
-        "author": "Avaí FC",
-        "handle": "@avaifc",
-        "avatarUrl": "/crests/avai.png",
-        "platform": "instagram",
-        "timeLabel": "29/12, 15:54",
-        "publishedAt": "2026-12-29T18:54:18.000Z",
-        "topic": "mercado",
-        "mood": "positivo",
-        "text": "O Avaí apresentou, na manhã desta terça-feira (29), mais dois reforços para a temporada de 2027. O goleiro Thiago Rodrigues e o lateral-direito Gabriel Souza foram oficialmente apresentados e já integram o elenco do Leão da Ilha para os compromissos do",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfbnBDejFTYzI3RjBKOGtKMy02TFRWb3MtU2RiVHFMdFNwbFhhYlJrLXJlNy1aUjhlWDRUU3VoOWxFTE1CUFY2ZFdydGU3a0UyZ0RNTnZ5QXlteWRhWVE?oc=5"
-      },
-      {
-        "id": "798a54ca47b8",
-        "author": "Jeferson M. Junior",
-        "handle": "@jefersonmjunior",
-        "avatarUrl": "https://unavatar.io/x/jefersonmjunior",
-        "platform": "x",
-        "timeLabel": "29/12, 15:30",
-        "publishedAt": "2026-12-29T18:30:47.000Z",
-        "topic": "mercado",
-        "mood": "positivo",
-        "text": "INFORMAÇÃO! O atacante Emerson Galego, de 27 anos, que jogou a última temporada pelo @FigueirenseFC , vai ser anunciado como novo reforço do @AvaiFC para 2027! Imagem: I.A",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qYWt4VjRQcDBUR1dYaDhQV0xjOUxHUVZiNDhDUXR2dkpSOUwxakplNFZvT0xMNTBPTUV3NkZGSE50emVkaENTNHU2cmZkOGpDalowTndpMm9Vb0dMM3pZQg?oc=5"
-      },
-      {
-        "id": "f837aff602b2",
-        "author": "Avaí FC",
-        "handle": "@avaifc",
-        "avatarUrl": "/crests/avai.png",
-        "platform": "instagram",
-        "timeLabel": "29/12, 14:03",
-        "publishedAt": "2026-12-29T17:03:59.000Z",
-        "topic": "mercado",
-        "mood": "neutro",
-        "text": "Coletivas do dia no Avaí Thiago Rodrigues, goleiro - Venho para assumir uma liderança no grupo, assim como já assumi em outros clubes. - Penso no melhor para o clube sempre; o que importa são os resultados para o Avaí. - Eu já disputei a Série C, e sei",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NbVkwUUVtVExCVGhDSmpOWTlHVWc2c25SN2hVMmJEb3M3R1VLU0xYSTNZUHhzdjd6YlhCNmdxY0ludGVOdWFYOWJPMGRXaWsxcnc?oc=5"
       }
     ]
   },
   "updateLog": [
+    {
+      "timestamp": "2027-01-01T18:44:25.229Z",
+      "trigger": "08:00",
+      "status": "ok",
+      "sourcesChecked": 12,
+      "newItems": 513,
+      "note": "Coleta concluída (35 notícias, 30 posts sociais)."
+    },
     {
       "timestamp": "2027-01-01T03:34:04.515Z",
       "trigger": "20:00",
