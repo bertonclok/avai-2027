@@ -1025,7 +1025,7 @@ export function ElencoView({
 
         <RegulationPitch
           nodes={pitchNodes}
-          maxWidthClass="max-w-[350px]"
+          maxWidthClass="max-w-[390px]"
           onSelectNode={(node) => {
             setSelectedHubPlayerId(node.player.id);
             setSubView("squad_hub");

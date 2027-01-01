@@ -140,6 +140,7 @@ export function RegulationPitch({
             }}
             role="button"
             tabIndex={0}
+            aria-label={`${node.player.name} (${node.player.position})`}
             onKeyDown={(e) => {
               if (e.key === "Enter" || e.key === " ") {
                 e.preventDefault();
@@ -152,7 +153,7 @@ export function RegulationPitch({
                 : isSelected
                 ? "z-30"
                 : "z-10 hover:z-30"
-            } ${draggable ? "cursor-grab" : "cursor-pointer"} focus:outline-none`}
+            } ${draggable ? "cursor-grab" : "cursor-pointer"} focus:outline-none focus-visible:ring-2 focus-visible:ring-[#60A5FA] rounded-[3px]`}
           >
             <PlayerCard
               player={node.player}
