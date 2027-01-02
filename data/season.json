@@ -2,8 +2,8 @@
   "meta": {
     "season": 2027,
     "club": "Avaí Futebol Clube",
-    "lastUpdated": "2027-01-01T18:44:25.229Z",
-    "lastShift": "morning",
+    "lastUpdated": "2027-01-02T03:08:03.586Z",
+    "lastShift": "night",
     "aiSummarizerActive": false
   },
   "briefing": {
@@ -21,12 +21,12 @@
     "night": {
       "label": "Resumo 20h",
       "scheduledTime": "20:00",
-      "updatedAt": "2027-01-01T03:34:04.515Z",
-      "headline": "Paulistão: Avaí inicia jornada na Copinha contra o Noroeste e reencontra rival gaúcho",
+      "updatedAt": "2027-01-02T03:08:03.586Z",
+      "headline": "Avaí reforça o ataque, mas o segredo estará no conjunto",
       "bullets": [
-        "懂球帝: Paulistão: Avaí inicia jornada na Copinha contra o Noroeste e reencontra rival gaúcho",
-        "ge: Avaí anuncia a contratação do atacante Kayon, do Náutico",
-        "ogol.com.br: Artilheiro do Figueirense, Emerson Galego é reforço do Avaí"
+        "ND Mais: Avaí reforça o ataque, mas o segredo estará no conjunto",
+        "ge: Confira alguns jogadores que já vestiram as camisas de Avaí e Figueirense",
+        "ge Santa Catarina: Marcílio Dias x Primavera: onde assistir e preços dos ingressos pela Copa do Brasil https://t.co/CX2a8avpGc"
       ]
     }
   },
@@ -3362,6 +3362,16 @@
   },
   "news": [
     {
+      "id": "d005fdee627e",
+      "title": "Avaí reforça o ataque, mas o segredo estará no conjunto",
+      "source": "ND Mais",
+      "channel": "portal",
+      "category": "bastidores",
+      "publishedAt": "2027-01-01T18:10:10.000Z",
+      "timeLabel": "01/01, 15:10",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzlFel9STDE3Rno3cUNXem9Bby1xal8xZUZzSnBwNER6RW9mV3ZaRUdISnVOTUYwSHhCSkgzaEVWaGFwU0NPU0duWUF3UmJaSGs5Z1Y0QlBjbmlhcVVQRFp6Nm5aOFVkb3ROQUR6ci1aSkdUb253ZVp3UjFXc241ck5BdFJ2Z1ZXMVVEcmR3?oc=5"
+    },
+    {
       "id": "d5b0ae14c94d",
       "title": "Confira alguns jogadores que já vestiram as camisas de Avaí e Figueirense",
       "source": "ge",
@@ -3370,6 +3380,17 @@
       "publishedAt": "2027-01-01T13:00:00.000Z",
       "timeLabel": "01/01, 10:00",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZU53OTVBODg0MmlZQkpsZ1ZEd2RReG1VZXNmSWxKZDk2ZF9lMmhzNElTZHVXTnNVRW1fZVNCdHRVWGdta3VhQ0hRSloyM2VGWXU4MGlTZXdzX215bnk4NlV1WDR4RER2X3cwOTFTZFA1ZDhUQWtJS2wzUUZLd3VxMkRLYldEZ1dYa3JrenViQXpoa1ViQzczYVFCWXI5UEFDZ3FELVhjOUxMdWJFdk93VUMtY2ZTWnBmSVF0b3Vpb0lGLUZxTjY5UGtn0gHYAUFVX3lxTE56VTI2VXJsT1NQTFM5M0JBaHUtUDJjVTNQdmR2c3cxdGx0NWcyZG82Y0RNMmQzTU9UYWpkcTRjR25oU0NCalR3bU1QT0dxTU50UHFIb0p2TktyN2VtMGp3dThMR2V1bnBTMlpDbzNkeTNibzRta2F3TkxwakJTOW5ic3BCUmwyZ1F0dzc2SjRMTlB3U21SUEpBYVJBRFJDRHdXbGhyeElJR1A3MkZBaE5lbWZ0OVlrdmtXMGhYWVpqU1BQVEc1VE5aUU54T3RkUzdhUnBCdzE4bg?oc=5"
+    },
+    {
+      "id": "0c527406f281",
+      "title": "Marcílio Dias x Primavera: onde assistir e preços dos ingressos pela Copa do Brasil https://t.co/CX2a8avpGc",
+      "source": "ge Santa Catarina",
+      "channel": "x",
+      "category": "bastidores",
+      "publishedAt": "2026-12-31T18:42:20.000Z",
+      "timeLabel": "31/12, 15:42",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qVGQzMzMxN29tb1BKelg5Zmh0ejdCWGpJdEJ3LWxvTktSUV90U1E0MXgzbVctUEJhRlFEbFloMm9IM3c2RlUwMnFNZ1BGQmdBQTAwcjF3eGlwaWJpdGxUZHFqZEFCQQ?oc=5",
+      "handle": "@GloboEsporteSC"
     },
     {
       "id": "3e6510a76c7b",
@@ -3525,6 +3546,16 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObkR1ZW9Mam1EdVI2blBQaHA3UzYzaGUzcmdGWTZ2c3JhdTR4T3U3UGlHQzZiUnhLWVV4djE5RjlHbV9kRVN1Skc3UFMtVnF2eDZnMVVPVUpvcElkSWhiWEVTZExVQTZIazBDOU8yMDFuYjA0Y2cxakYtTVNBOEticXFGWS1EeDczWVFVeVphLWJOeFdUQVROb256dDJrcVYzR29qVTB4ekxvZWFTcnotS0piZ1ZPSUpkVlRJbnNfOXo1cmVEaDBIbNIB1wFBVV95cUxPUWpqeThrYlhSU1FtbnFWbHh1bkMtdXpHSEFkQ0hKZ04yVWZyMVpPd2RjM2QxZ19hSGhmUU5oOUR4ZjYwTl9pRHd2V3dmR2ZuV0VHbXdpVFdyRUNPR3JQbHdXQlZzMFVPVGMtc0tpaWdWSUNwMTVhYzJRRVFVbVdIMElKZDE3MVNxX0owaVRCRjFwdzhBaUc0SXlnS1dIaWliMFF2SXM1Q0IzcWZTdm5ZdFNvVUlxY2Q0eF9rSnZzanpGdFhOS0hCdFBKNHNXOVJDX3JzeTJMMA?oc=5"
     },
     {
+      "id": "a819eaba30d0",
+      "title": "“O gol custa caro”, diz técnico Bernardo Franco sobre busca do Avaí por um camisa 9",
+      "source": "Jornal Opinião",
+      "channel": "portal",
+      "category": "bastidores",
+      "publishedAt": "2026-12-30T18:05:13.000Z",
+      "timeLabel": "30/12, 15:05",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX0ZuYkh5SUlLd0Z4SWtDWVZlQmRqNDA3MFJXU25idjlOcEdocGVxRF9CVnNxLWtialVpUTJQdnRWeDlkcml1UHFjYmVxV0RST3RISVQ4R2w3OEJvRXo1dDdIOVNPQXNxNk9CTEFUQmhEX3lsTDE5OFNXWkFGMmYtZC1pNUs2bVYyOGk0UHI0YVp6VUNnQTVnSm1YMkRZU1lXaHFsdFBSbnd0ZEE?oc=5"
+    },
+    {
       "id": "c07db8dfe43b",
       "title": "Avaí relembra passagem de goleiro Diógenes pela base do Leão",
       "source": "SCC10",
@@ -3593,16 +3624,6 @@
       "publishedAt": "2026-12-30T14:07:45.000Z",
       "timeLabel": "30/12, 11:07",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQLVFNekNDNEJwVUgtU2JfMEctejNjUUdtZGpIR2dpdE14Ym1CcVlXUjJRenA3MXZvSnZjR2lOOUF6bU1OazFqSFlVejlDa3laNVhIemlPTUZZdTRqQXRkT0RhYlhtT1JtVzFZUldLQ2hmRkJBc25wR2hIT19jWGdFcjVnRWVRd0ktY2xsa2NScWNfamxOODQ1QW1QRVlIejQ2NG4tRmgteTdxbHJFODNzbHd1elNVelpZMkRnUDR4b3lzVVFXaElyRHlSa0N4Zzg0VG5VNmN3LXZfSndIb1BDc3ZvMnJTZWVadXY1VHZPRHdSY2FNaWfSAYQCQVVfeXFMT0l4amUtNE81blV3UzZGZkFXcmJ3UnlqZl9INVdaN09QY243RDE2bnBSYmFDcHNHZDFIYXRZLUxhUGYxSGNYVUpzVXhVRmVvM2h2bjRVZUtoZzZnZXU0RVJfdjhsTm9YYnlJaXptMGtJbXh3ejBkNDBQVjB0VU1ad0FEb1pVaHJKZjYwaV9rUWVzbVpFRWxzWl9aaVFOLXZaNklBY0NtT09HVEp0Nm5yUkZlS1hlaFF6R0stVldCd0dOdGtDNUhqVjZlM2kza1JSenpUTjFJaTViem5GSDVQdkhjNDlod2JrMU1VZHBONXNRcGNsbkNXOERROEp2bG1hMy1ycDU?oc=5"
-    },
-    {
-      "id": "dad2bc7184e6",
-      "title": "\"O gol custa caro\", diz técnico Bernardo Franco sobre busca do Avaí por um camisa 9",
-      "source": "ge",
-      "channel": "portal",
-      "category": "bastidores",
-      "publishedAt": "2026-12-30T12:00:00.000Z",
-      "timeLabel": "30/12, 09:00",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNeER3OUtEeXRFNElmYTh2N0ZkV2tQaloxTTNEN2pDOGpidU8wRkNwVWV4V2xGcXNSaDFIQTdZS2ZYRDA1UWZPTXJYRFlUYmx1S3lOSDhtZmZybzBmSm56TmJnWVZ1NU5seEdpa3QwaEp3NnRnVUU2dlF4cUdPajVEQ0EwWkVrakVHSHVad0ZlWjkzMTVJS25hRnJZQ2xWVE4wNktsZnlMSW1HcXVhQXUtMEJYMU1GY0I2TmNqZ01OcEVaZlBiak9seWRZVkl2ZEQ1amp6cU9PM1JsZy01U1pzU2x30gHwAUFVX3lxTFBKTHhsdGxhclNpejZ3c2dMc1c0Wnc3Zy1iek9VS0dCZUduYUlYeXYxejFKS1dEd0ZQU3ViNVExY2dnZ29LU0Fzb2NzMklOQmo5c1pYQnVUbDZxeENzRXpmR0hfVUpza1ZDNkxFQ1BBeGNoRmVJZ3RZQTAxTjd0N0lSZ2I5MEVudHp1aFhFci13ZEgxLTNaNWR4YllxRzE3ZXFpU21DZ0FTUjQ5c29vdGRlOEw4dmJmSE5CV3Z4bnlBLUtQdXo5Y3d5dE1xQUJSamFkQms4SlhIWDJmUzVnOTlMa3Q1c2NtYmlrUzBfenZnOQ?oc=5"
     },
     {
       "id": "2347aafc7004",
@@ -3693,33 +3714,13 @@
       "publishedAt": "2026-12-29T15:44:29.000Z",
       "timeLabel": "29/12, 12:44",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYmxldUdwY2ozZHJ6NFRUcmhTN196X3pNOWhiTTdEOEVxOXA5ZXBsNXpTZ0gwSmRIRF9FNnVTdUw2Zk1GVFFnQUZHZExOcGtwdlJNWVJBVkdOWGF3SVN0djFnX1F4LVNTa05qelR2MFppOUwxaXpLbU02X21BVWdTR2lvb2lXaXp1elo2c3ZHVDVIczZEZ19XRl96aUZseG5VaktVOUYzSDg5bWRfWkhTVzY3b0tNcmZvdVRLNHl2RGtKa183Q3JwRFJFUzJ5Sk43OTJZ?oc=5"
-    },
-    {
-      "id": "6cae06f0a7cf",
-      "title": "Náutico vai ceder o atacante Kayon por empréstimo ao Avaí",
-      "source": "ge",
-      "channel": "portal",
-      "category": "mercado",
-      "publishedAt": "2026-12-29T14:15:40.000Z",
-      "timeLabel": "29/12, 11:15",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVmxuVTFqVC14R1lZV0hzV3h1WktMdG5Iam1qbUpJb3VUSFhyNTRzdHJrY3VyUVl1NEFPTEpJeWg3Z0JjVmxrYm5aemhtM2c3b3QzeWNZeEFJNWNlZmtQUWpfNzZOTnQ2LXRoUzdGSnU5M2Y5MHJHdTR1RGJ5bkpYVWNxWHkzZFZqVjI2OHE1X1hNZ2VhZ09OeDI5RUVnUWxzclNhbUVubTBrMkc0bXlYNi1vU3FobC1y0gHHAUFVX3lxTE1xZVhFLWQ4OHc1NDU0YVdtcHZDZERaZUgzU3hwSVdqMzZHelJBRW5HalZOSW8wMkE3VlM4UVIwZDQxZXYxQVB4ZFpPVzhnSkxRYnBkM0FwX0RtUEJSQ1V1T2p1Q0JHeUllWTFtNlpzQnBrUXk0aGRfTkVjVG1UZ2J0WVhMS2ZzX2otRUszNXRvWnVtN2hEQ3pzQ29lSTZLbXFaY29PeC1NaWtyQTdKa2hNN0F4c1ljRE9WNDdDSENRWmQ0cVhDbkE?oc=5"
-    },
-    {
-      "id": "8057f14ef439",
-      "title": "Avaí oficializa a contratação de zagueiro ex-Náutico",
-      "source": "Jornal Opinião",
-      "channel": "portal",
-      "category": "mercado",
-      "publishedAt": "2026-12-29T02:02:43.000Z",
-      "timeLabel": "28/12, 23:02",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMjJCeENvVTRnS2tkWWVRWGJMaVBlbDNHY2ZpeWQ1UG9nWGg4WkJBcGRCeUlSeUNSYkxEeU9oeE80XzRUaFgtemIxQi10MGJ4ekNSMDhjT2h6N1otZnpuSzhBQVVwNHNwSDZReDVoWFduci1IcUVpb0lQRWM5T3M0YVBuVmtjQQ?oc=5"
     }
   ],
   "fanPulse": {
     "sentiment": {
-      "positivePct": 18,
-      "neutralPct": 78,
-      "criticalPct": 4,
+      "positivePct": 16,
+      "neutralPct": 82,
+      "criticalPct": 2,
       "sampleSize": 45
     },
     "trendingTopics": [
@@ -3729,11 +3730,11 @@
       },
       {
         "label": "Base",
-        "mentions": 14
+        "mentions": 15
       },
       {
         "label": "Bernardo Franco",
-        "mentions": 7
+        "mentions": 6
       },
       {
         "label": "Campeonato Catarinense",
@@ -3741,6 +3742,19 @@
       }
     ],
     "posts": [
+      {
+        "id": "843a6b3d69e2",
+        "author": "Avaí FC",
+        "handle": "@avaifc",
+        "avatarUrl": "/crests/avai.png",
+        "platform": "instagram",
+        "timeLabel": "01/01, 20:13",
+        "publishedAt": "2027-01-01T23:13:06.000Z",
+        "topic": "pos_jogo",
+        "mood": "neutro",
+        "text": "O Avaí estreia na Copinha 2027 neste domingo (3), às 15h, contra o Noroeste-SP. Os jogos do Grupo 16 serão disputados em Paulínia-SP. Na sequência da primeira fase, o Leão enfrenta o São José-RS na quarta-feira (6) e o Paulinense-SP no sábado (9), a",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91NlZvNkJOUHZOVlJnM1E2ZXoxMjh1cl96LWJ3d0Q1OXgwY1ZCMHZxTzJQSnB3dkdnR1NhdWVtWEtXdk40MVBqM0VaRHpZT3hSS0E?oc=5"
+      },
       {
         "id": "a29bb56cfe70",
         "author": "Avaí FC",
@@ -3766,6 +3780,19 @@
         "mood": "neutro",
         "text": "O Avaí anunciou a contratação de Emerson Galego, artilheiro do Figueirense em 2026. O centroavante de 27 anos marcou oito gols em 22 partidas pelo Figueira na temporada",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBia2k5Ml9JMDE3VEZkTmZZZ1l6ckd6R2V1MmdJd2pId2FSbnVKOXkxS3A4NUk2dWpONlNFTTBrc3JjYkdldVZPbnR3T21kZE43MUE?oc=5"
+      },
+      {
+        "id": "0c527406f281",
+        "author": "ge Santa Catarina",
+        "handle": "@GloboEsporteSC",
+        "avatarUrl": "https://unavatar.io/x/GloboEsporteSC",
+        "platform": "x",
+        "timeLabel": "31/12, 15:42",
+        "publishedAt": "2026-12-31T18:42:20.000Z",
+        "topic": "pos_jogo",
+        "mood": "neutro",
+        "text": "Marcílio Dias x Primavera: onde assistir e preços dos ingressos pela Copa do Brasil https://t.co/CX2a8avpGc",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qVGQzMzMxN29tb1BKelg5Zmh0ejdCWGpJdEJ3LWxvTktSUV90U1E0MXgzbVctUEJhRlFEbFloMm9IM3c2RlUwMnFNZ1BGQmdBQTAwcjF3eGlwaWJpdGxUZHFqZEFCQQ?oc=5"
       },
       {
         "id": "0bb0f2b40b4f",
@@ -4104,36 +4131,18 @@
         "mood": "neutro",
         "text": "ESSE AVAÍ FASH COISA! 🎙️💙 Comentarista vem e vai. Mas igual a ele, não vai ter mais. 🖤 Qual frase dele tu nunca esqueceu? Comenta aí e marca quem ouvia o Miguel contigo 👇 #floripamilgrau #miguellivramentomilgrau #manezinhomilgrau #avaimilgrau",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SNTJLLUxzYUozR0xhSGt6bjRiUlhfT3lfX1hNd0dVSzBGMm16LWk0WnhSdUVqcVFNZ1p5S0E0MVdDZ1JGQnQ2YmZDR3AwOXBrNlRFY1h3?oc=5"
-      },
-      {
-        "id": "c3f260ed0d9b",
-        "author": "Avaí FC",
-        "handle": "@avaifc",
-        "avatarUrl": "/crests/avai.png",
-        "platform": "instagram",
-        "timeLabel": "29/12, 18:00",
-        "publishedAt": "2026-12-29T21:00:12.000Z",
-        "topic": "mercado",
-        "mood": "neutro",
-        "text": "Não dá para recusar o Avaí! Thiago Rodrigues contou por que escolheu o Leão: “A gente não pode recusar equipes dessa magnitude e grandeza no cenário nacional.” Para o goleiro, o convite do Avaí já foi o motivo principal para ele estar aqui. Gostou da re",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pbDY4NnFNakx1NTFET01telVlM3hTdkRlSll5aG83bUlhMzJZOUE1SVh4eGlEaGdqWWZ4c01pWk1jR1BEMzJfeE5ZMUR5M3d5ZWQ3c21R?oc=5"
-      },
-      {
-        "id": "d568943a83f4",
-        "author": "Avaí FC",
-        "handle": "@avaifc",
-        "avatarUrl": "/crests/avai.png",
-        "platform": "instagram",
-        "timeLabel": "29/12, 16:22",
-        "publishedAt": "2026-12-29T19:22:18.000Z",
-        "topic": "mercado",
-        "mood": "positivo",
-        "text": "O goleiro Thiago Rodrigues foi oficialmente apresentado como reforço do Avaí na manhã desta terça-feira (29). Ao lado do lateral-direito Gabriel Souza, o jogador integra a lista de novas contratações do Leão da Ilha para a temporada de 2027. Durante a col",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OUm4wUFZzS3h1Vndib1I4X0VNQThGejM3ekJXM0ZZWkp5UW51WU15MzZ3QU9qMDJDQ253SU1hOXpEN2xKcG5RVzlxYU5peEdKcHVmZzhR?oc=5"
       }
     ]
   },
   "updateLog": [
+    {
+      "timestamp": "2027-01-02T03:08:03.586Z",
+      "trigger": "20:00",
+      "status": "ok",
+      "sourcesChecked": 12,
+      "newItems": 507,
+      "note": "Coleta concluída (35 notícias, 30 posts sociais)."
+    },
     {
       "timestamp": "2027-01-01T18:44:25.229Z",
       "trigger": "08:00",
@@ -4214,5 +4223,370 @@
       "newItems": 0,
       "note": "Base inicial da temporada 2027 criada apenas com dados reais confirmados."
     }
-  ]
+  ],
+  "recap": {
+    "generatedAt": "2027-01-02T03:08:03.586Z",
+    "shift": "night",
+    "editions": [
+      {
+        "dateKey": "2027-01-01",
+        "dateLabel": "01 de janeiro",
+        "shortDateLabel": "01/01",
+        "updatedAt": "2027-01-01T18:10:10.000Z",
+        "news": [
+          {
+            "id": "rn-d005fdee627e",
+            "title": "Avaí reforça o ataque, mas o segredo estará no conjunto",
+            "scope": "avai",
+            "source": "ND Mais",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNzlFel9STDE3Rno3cUNXem9Bby1xal8xZUZzSnBwNER6RW9mV3ZaRUdISnVOTUYwSHhCSkgzaEVWaGFwU0NPU0duWUF3UmJaSGs5Z1Y0QlBjbmlhcVVQRFp6Nm5aOFVkb3ROQUR6ci1aSkdUb253ZVp3UjFXc241ck5BdFJ2Z1ZXMVVEcmR3?oc=5",
+            "publishedAt": "2027-01-01T18:10:10.000Z",
+            "timeLabel": "01/01, 15:10",
+            "newsId": "d005fdee627e"
+          },
+          {
+            "id": "rn-d5b0ae14c94d",
+            "title": "Confira alguns jogadores que já vestiram as camisas de Avaí e Figueirense",
+            "scope": "avai",
+            "source": "ge",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZU53OTVBODg0MmlZQkpsZ1ZEd2RReG1VZXNmSWxKZDk2ZF9lMmhzNElTZHVXTnNVRW1fZVNCdHRVWGdta3VhQ0hRSloyM2VGWXU4MGlTZXdzX215bnk4NlV1WDR4RER2X3cwOTFTZFA1ZDhUQWtJS2wzUUZLd3VxMkRLYldEZ1dYa3JrenViQXpoa1ViQzczYVFCWXI5UEFDZ3FELVhjOUxMdWJFdk93VUMtY2ZTWnBmSVF0b3Vpb0lGLUZxTjY5UGtn0gHYAUFVX3lxTE56VTI2VXJsT1NQTFM5M0JBaHUtUDJjVTNQdmR2c3cxdGx0NWcyZG82Y0RNMmQzTU9UYWpkcTRjR25oU0NCalR3bU1QT0dxTU50UHFIb0p2TktyN2VtMGp3dThMR2V1bnBTMlpDbzNkeTNibzRta2F3TkxwakJTOW5ic3BCUmwyZ1F0dzc2SjRMTlB3U21SUEpBYVJBRFJDRHdXbGhyeElJR1A3MkZBaE5lbWZ0OVlrdmtXMGhYWVpqU1BQVEc1VE5aUU54T3RkUzdhUnBCdzE4bg?oc=5",
+            "publishedAt": "2027-01-01T13:00:00.000Z",
+            "timeLabel": "01/01, 10:00",
+            "newsId": "d5b0ae14c94d"
+          }
+        ],
+        "transfers": []
+      },
+      {
+        "dateKey": "2026-12-31",
+        "dateLabel": "31 de dezembro",
+        "shortDateLabel": "31/12",
+        "updatedAt": "2026-12-31T18:42:20.000Z",
+        "news": [
+          {
+            "id": "rn-3e6510a76c7b",
+            "title": "Paulistão: Avaí inicia jornada na Copinha contra o Noroeste e reencontra rival gaúcho",
+            "scope": "avai",
+            "source": "懂球帝",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE41MzRSd2xxT0lRSFJDVmNTbHpDbkRmaE9jUlBXRXZvc0Z0OUhsdDRXTkpCcmtWVVZfc01VbGktM0pLN0JLYmNDWHIxbkdtcGgzcUJ3UGV5aw?oc=5",
+            "publishedAt": "2026-12-31T17:25:41.000Z",
+            "timeLabel": "31/12, 14:25",
+            "newsId": "3e6510a76c7b"
+          },
+          {
+            "id": "rn-1506e3aad2dd",
+            "title": "Avaí estreia na Copinha neste domingo e reencontra algoz de 2026 na primeira fase",
+            "scope": "avai",
+            "source": "ge",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNN0l5WDQwZTZsUlhnVTBLazVtRGZZYWdFbkY1aXcwZzhYWnppcHVHMXRxa3dCaGdNSnBMbFg1V29BN1pDSVRrMVgwVUdnUnlIcl9qSVNuN2s0UG1jR2Y1bVhBM3ZJQU5FOTVJX1lrVVdjdjVCRm82TjdpLVVWYlNsLWwzN1ltWkJfQV9Yd3Q4QkdURGlIdmZtOTUtUTNuTVpQcUtweS01QzZkVHJma2dYR2t5YkpRdWNxUE5uUEpTWmdJX3U5YzJBYkFyQjdtdm1MWFBpRDktMGZrZTJYRExPeGFEa9IB8gFBVV95cUxNaXZWT0dGUVVQZ3ByNG1haUJFMjZGRWpyYURTU3NhZFpHSHZWWm1JQVk4eXN0eF9PVHRsakhLTXlsOXQ1c0pNSzBjbk93dUdjYlRBUDNVZTQwU2VBSkJUalQxZndIRDFkVndPMDRMSi1uRE1nVmNpRlZkTXpVbEI0MGY3TWE0Vm9qMEJnQXRaLU92cTIyZ2RfaDRFQ2lUT05oUThwVXhJSUl0bGx6cnQxR1QyY2VGMUhXNjk0ZFo5N3B4T0NoUDhWc0hRWEROa0FWOURvb3lLOGhQaVdXbEs1ZndFSmV3Sk1nXzBhcFN6WFBVdw?oc=5",
+            "publishedAt": "2026-12-31T12:00:00.000Z",
+            "timeLabel": "31/12, 09:00",
+            "newsId": "1506e3aad2dd"
+          },
+          {
+            "id": "rn-bf758f1a834c",
+            "title": "Avaí - SC - CBF",
+            "scope": "avai",
+            "source": "CBF",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ0FCYUxaUng3MGdyem1GV0wxR1puOUpVVFBDWDVRX1dOTmRzRzBYZS1vcGRMUFpZMnJDVHhlVGlYN3Etc1dOdWpHLTlROHdTQmJ5M2RzMlZQeUJSejd4cFJ0U2lCa1V2eldJa01xSGNXZmZtbFRjeHhBNXdjZWExSWlUZnQ5QlBoTHVpOWF1Z29uQVg5LWowcmtyZTZGcmdDZjZ3WHVEa096WkJjSVRjMzNsOTUxTWt0aV9iOVBKY1I?oc=5",
+            "publishedAt": "2026-12-31T03:03:54.000Z",
+            "timeLabel": "31/12, 00:03",
+            "newsId": "bf758f1a834c"
+          },
+          {
+            "id": "rn-0c527406f281",
+            "title": "Marcílio Dias x Primavera: onde assistir e preços dos ingressos pela Copa do Brasil",
+            "scope": "copa_do_brasil",
+            "source": "ge Santa Catarina",
+            "handle": "@GloboEsporteSC",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qVGQzMzMxN29tb1BKelg5Zmh0ejdCWGpJdEJ3LWxvTktSUV90U1E0MXgzbVctUEJhRlFEbFloMm9IM3c2RlUwMnFNZ1BGQmdBQTAwcjF3eGlwaWJpdGxUZHFqZEFCQQ?oc=5",
+            "publishedAt": "2026-12-31T18:42:20.000Z",
+            "timeLabel": "31/12, 15:42",
+            "newsId": "0c527406f281"
+          }
+        ],
+        "transfers": [
+          {
+            "id": "rt-ba65b0b6074e",
+            "headline": "Avaí anuncia a contratação do atacante Kayon, do Náutico",
+            "verification": "confirmed",
+            "statusLabel": "Confirmado",
+            "scope": "avai",
+            "source": "ge",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOTF0aXlMWW9DaXlSc1dSaFltMFZYbFRkWFNPR2NraldIelRPRkp4RXlNemtTZktkN2k0bTZRR2JfRWVITmtiQ3M0SEc0ZXVIVnBMeUE0SmttdDRJNm16YlI3cTN5eDM3dFRhUzc2eUlWbXVxZjhIRUNBZFEwTkpjRzhSckpmS1l6QmZvME16RDRodWoyZUhVUjQ2Ym9Dd0FUTnVHcTJ3VDhLTHNBY19Tc2lxMExseUpqR09TUkRRbnTSAc8BQVVfeXFMT0N4UlZsanhHVnV0bGNLaUdqcTl6Z1ZaRExWWEhOcVpDWFBacWNSMWhWMFlpWDJoYmZZZzlxMnJraTh4M0lzcHhscVBTelZHcEdiOEFrTWt4SElRTW5IdXJRSG5SekdDX29Pbm1LV0xSdUFaZnU5NzF0VmpEQWNjOEpiSjFselhHNHd0TE9SSVdwODMxdzdIWHB3dmN4Wk9zV3JTRWxKdTVrUkZLOVdEVThYM1Q5ZDIzRmNNZTFQYl9mVzF6bmVCdGJucTNRVExR?oc=5",
+            "publishedAt": "2026-12-31T15:01:52.000Z",
+            "timeLabel": "31/12, 12:01",
+            "newsId": "ba65b0b6074e"
+          },
+          {
+            "id": "rt-d33a0b4a2cca",
+            "headline": "Artilheiro do Figueirense, Emerson Galego é reforço do Avaí",
+            "verification": "confirmed",
+            "statusLabel": "Confirmado",
+            "scope": "avai",
+            "source": "ogol.com.br",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZDRtUFJGRVBpeDhEc2kzS2dUWGlwdEp1Qko3QUhOZHpqNTRVOTNTLTVwdnJlSDlsa2ZNQ3F1RDVRaXppa3dLckZNNldKQWtMTGozdUJXU25mNWNuQ3dPUHRITmpPaTNrQmFmbDY4VENVeFRsc0xfQlRqN1dvUFJNYmF4WnZ6NkVFX05NcEVMMGlLSFJHT1hfMWRxRFV3NjlrNWt6eGZKNA?oc=5",
+            "publishedAt": "2026-12-31T14:21:00.000Z",
+            "timeLabel": "31/12, 11:21",
+            "newsId": "d33a0b4a2cca"
+          }
+        ]
+      },
+      {
+        "dateKey": "2026-12-30",
+        "dateLabel": "30 de dezembro",
+        "shortDateLabel": "30/12",
+        "updatedAt": "2026-12-30T21:55:43.000Z",
+        "news": [
+          {
+            "id": "rn-5fadda923e97",
+            "title": "Sub-20 do Grêmio perde jogo-treino para o Avaí em preparação para o Gauchão",
+            "scope": "avai",
+            "source": "ge",
+            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOLVpvOGNLS3kxaEtsVThNVXhfYWpMVkdqblNoU09ma0tlZ3lLX0I2VTVTTWxyN0h6VFRUVjE4ekRReUxUUUc5RDc0TGFuaW9QOUtxS0FsUk95QXJuSHRtOXI0RFlQbmJpbFJSMlhmNlllVHliNFZiOWEzNTRpTW5kdkpfUGFzV0N6Y2dCbGRQbTgwMXBrc1dCTUx3OTREVWk3aTBaNVJvZXAtY3Zfcms0Y1NGbWg2UWZab1h0MUNIMTM1Z0k0RnpIQkpPZ001azU4WmpaYzh0Wm1kZmprbUHSAewBQVVfeXFMT2o2X3RrXzh5OEE5c0RCcWt3T0VDb1dxXzNTaDZvNkdJbUZiejljLXZHdjZQV01wU1JnUEV4S3FFR0h2VnlRYy1NSTZIa2djTUxvYktDV2VsUmpVWTVLMmstUTZISFY1bTJFWG5NUGZ2S0N2alpxRkQ3SmZ2UkxoUHMxYm11Q2FaX01Lck8tWE94Qnh4OVZnYTBJam1DUmFYQ1FKVlJrYWU4ZkQtVWVzb1JGX2p5RUlfal9vbElIZ0VzZjR1dGdLeDdQYUlRMkZ2VDQ1VXl5alhaV0VMVk1ZQ0Njd0NIcHN0aGYxcEY?oc=5",
+            "publishedAt": "2026-12-30T21:55:43.000Z",
+            "timeLabel": "30/12, 18:55",
+            "newsId": "5fadda923e97"
+          },
+          {
+            "id": "rn-a80f2bae5707",
+            "title": "Como chega o Avaí para o Catarinense Fort Atacadista 2027 - Federação Catarinense de Futebol",
+            "scope": "avai",
+            "source": "Federação Catarinense de Futebol - FCF",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSV9RbjByS3hMTVdZTG1DU3lnTW9CRGxkTVQzZms3emI4MmtPU1dyR1Y0Q0dsNFViVmpfcHJ5QmxZY1gtemdyREd3MDg5WThQMnVQNXRrU0ExWW9SU21vMVhsUEJJVUFTbEdEMHJCd0sxbzdjeUdoR3NLdWlsSXpWMjdKMA?oc=5",
+            "publishedAt": "2026-12-30T19:54:00.000Z",
+            "timeLabel": "30/12, 16:54",
+            "newsId": "a80f2bae5707"
+          },
+          {
+            "id": "rn-8525ccc0a503",
+            "title": "Avaí presta homenagem a goleiro Diógenes após morte em acidente no RJ",
+            "scope": "avai",
+            "source": "Jornal de Pomerode",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMlpVZkhCX2NYUjBHNWtEV2RoUDhvQXE3SXNidl9jRllCOUtoekRJYldKMmpJRXFFcmpScHVIdUEtRUdrZnZkc0RReE5meXk1SFREOUtCSVNZclRXWWZ0UGhyR21YeGJLT0Z6UWVuVGdxY2pteHZMVllxSDVkNlhPYk81S0g5bTAxSEgzcmJ2R2l6UTVtcExrQ1EwRlJQYkRQR0tzU0pPaDc4Zw?oc=5",
+            "publishedAt": "2026-12-30T19:24:57.000Z",
+            "timeLabel": "30/12, 16:24",
+            "newsId": "8525ccc0a503"
+          },
+          {
+            "id": "rn-a819eaba30d0",
+            "title": "“O gol custa caro”, diz técnico Bernardo Franco sobre busca do Avaí por um camisa 9",
+            "scope": "avai",
+            "source": "Jornal Opinião",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX0ZuYkh5SUlLd0Z4SWtDWVZlQmRqNDA3MFJXU25idjlOcEdocGVxRF9CVnNxLWtialVpUTJQdnRWeDlkcml1UHFjYmVxV0RST3RISVQ4R2w3OEJvRXo1dDdIOVNPQXNxNk9CTEFUQmhEX3lsTDE5OFNXWkFGMmYtZC1pNUs2bVYyOGk0UHI0YVp6VUNnQTVnSm1YMkRZU1lXaHFsdFBSbnd0ZEE?oc=5",
+            "publishedAt": "2026-12-30T18:05:13.000Z",
+            "timeLabel": "30/12, 15:05",
+            "newsId": "a819eaba30d0"
+          },
+          {
+            "id": "rn-c07db8dfe43b",
+            "title": "Avaí relembra passagem de goleiro Diógenes pela base do Leão",
+            "scope": "avai",
+            "source": "SCC10",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSkxBS1AxT1BRYzFwajJPYUFHaXNOVE50RE5xdlBjWXRST3NlSFVZbnVtTzltRDltN1pvNlVzMkdsek1FR2FMa2xUT21YSVByQjlOVnN2Vm0tRjc0dlY2OVY0NEhnYktXV3VtaW9qQl81VksteXA0VlY2LXRHMUg5YnVWYWRGV2tCSVppRVpDYUo3cEZo?oc=5",
+            "publishedAt": "2026-12-30T16:53:10.000Z",
+            "timeLabel": "30/12, 13:53",
+            "newsId": "c07db8dfe43b"
+          },
+          {
+            "id": "rn-8503d3b85277",
+            "title": "A trágica morte de Diógenes, goleiro do Santos, e os novos rumos de Avaí e Figueirense",
+            "scope": "avai",
+            "source": "Correio SC",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX3VBdTltV0lEeFljbFdwMldwZFVFR3IxN19GbWZhVzFjRnZ6UUhaOHFVUGlHQmp0d3pGU1hGMjVFVDhZb3o2aTFWY2FrWWxGS25lN0hBS0JvSDZMVVB4ZGJORV93eDFLLTFkblliQzZtS1BLdGJhSlhxamdxb3FxWmxuTm5GVlNFUlIyWnZPTWF1QQ?oc=5",
+            "publishedAt": "2026-12-30T16:46:18.000Z",
+            "timeLabel": "30/12, 13:46",
+            "newsId": "8503d3b85277"
+          },
+          {
+            "id": "rn-f5d2002d0677",
+            "title": "Ex-goleiro do Avaí morre em tragédia com lancha e perde mãe e filho de 11 meses",
+            "scope": "avai",
+            "source": "Agora Floripa",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOHRlcXZEc0N5RzRXbVFUczJiQXA1SzdKc1NLSEtWTkNfajZpVF9Wb3Q3SGxxQU5qVGtJWlc1bUpaSlRjSnFCbDJ1MHFGbjJiNlhmZlJMcF9JQjZqWlJfckFvOTBuZXNQR21BSHlObFpPMUNBR1psM3d4cFpqT0JLR2Z0TnhLMlRXWDQxNjJ0dERVSW9BZFNEUl9lbmVsb1duc2pwUmtPeHU5R2Uz?oc=5",
+            "publishedAt": "2026-12-30T16:44:35.000Z",
+            "timeLabel": "30/12, 13:44",
+            "newsId": "f5d2002d0677"
+          },
+          {
+            "id": "rn-92bdebfb97ae",
+            "title": "Goleiro Diógenes teve passagem relâmpago pelo Avaí antes de se transferir para o Santos",
+            "scope": "avai",
+            "source": "NSC Total",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcThPMURiMlF5T1dnaTF0NU1hVjRMbDByN2p5QlRucXl0Z0x6Z3R1QXZYMHZpdGxhMi0zdjB3cm00SzExSFdINTRLbklBSEg2V00zRXprNXA1RHpMcGpscXc5ZWhDRElKbjF3TEtacWV0Qk5PM1NDVUhVN19NdktIcnF1bnAzb29ndlY4SlZyamN0bUtuaTE0UVR4Rjd5cTBERHoxVk5RcllmR3FNbWJQb0xYUDV3Q2dmVHlQQzVwaTlEQQ?oc=5",
+            "publishedAt": "2026-12-30T15:06:15.000Z",
+            "timeLabel": "30/12, 12:06",
+            "newsId": "92bdebfb97ae"
+          },
+          {
+            "id": "rn-f6f070387df0",
+            "title": "Avaí lamenta morte do goleiro Diógenes, que passou no clube antes de transferência para o Santos",
+            "scope": "avai",
+            "source": "ge",
+            "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQLVFNekNDNEJwVUgtU2JfMEctejNjUUdtZGpIR2dpdE14Ym1CcVlXUjJRenA3MXZvSnZjR2lOOUF6bU1OazFqSFlVejlDa3laNVhIemlPTUZZdTRqQXRkT0RhYlhtT1JtVzFZUldLQ2hmRkJBc25wR2hIT19jWGdFcjVnRWVRd0ktY2xsa2NScWNfamxOODQ1QW1QRVlIejQ2NG4tRmgteTdxbHJFODNzbHd1elNVelpZMkRnUDR4b3lzVVFXaElyRHlSa0N4Zzg0VG5VNmN3LXZfSndIb1BDc3ZvMnJTZWVadXY1VHZPRHdSY2FNaWfSAYQCQVVfeXFMT0l4amUtNE81blV3UzZGZkFXcmJ3UnlqZl9INVdaN09QY243RDE2bnBSYmFDcHNHZDFIYXRZLUxhUGYxSGNYVUpzVXhVRmVvM2h2bjRVZUtoZzZnZXU0RVJfdjhsTm9YYnlJaXptMGtJbXh3ejBkNDBQVjB0VU1ad0FEb1pVaHJKZjYwaV9rUWVzbVpFRWxzWl9aaVFOLXZaNklBY0NtT09HVEp0Nm5yUkZlS1hlaFF6R0stVldCd0dOdGtDNUhqVjZlM2kza1JSenpUTjFJaTViem5GSDVQdkhjNDlod2JrMU1VZHBONXNRcGNsbkNXOERROEp2bG1hMy1ycDU?oc=5",
+            "publishedAt": "2026-12-30T14:07:45.000Z",
+            "timeLabel": "30/12, 11:07",
+            "newsId": "f6f070387df0"
+          },
+          {
+            "id": "rn-2347aafc7004",
+            "title": "Avaí termina o ano com vitória",
+            "scope": "avai",
+            "source": "ND Mais",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2N3hRYVIwd183S09XNlRpSEpZbWstY0ZpbElxVEN2bUhBUGlNWUhiMTJBbUJlQXE4TlVEd05oUTBmT3lDczNud1pocnRTYlFVZVdXQmN0UF92UXJZN2NlVWgyeDFhR1E?oc=5",
+            "publishedAt": "2026-12-30T11:00:00.000Z",
+            "timeLabel": "30/12, 08:00",
+            "newsId": "2347aafc7004"
+          },
+          {
+            "id": "rn-20b04f930b8c",
+            "title": "Antes de ascensão no Santos, Diógenes passou pela base do Avaí e vivia ano inédito na carreira; goleiro está desaparecido em Búzios",
+            "scope": "avai",
+            "source": "ND Mais",
+            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQT0xIdG0yVWd0WlpaWUEwZkxNX3FhWFg3NG8tV1lFTzlvc1pSVUF4NWROT0R5cGJUaGlyMkhmOEp1ZENGVVhqQ0lCNGdVMUFKSHZ2TENqMkhhVG1mRkkyVGY4cjlFeGJDLUlYS3BTVlNTeUhUTGV4d2RNM05qc2w2eFJWTEZzM3R3RXhSZHBkTTlLQ01Bb0c0ZE8xTTctaThHOFhUQnlFTmFfN3hQcE1WRlRrZkZNU1kta1I4cHdFWjRvckpsY0F3aGdZZTJOZUpubC0yRW80UkVIaU5odjU5QTAxRVZQNmxYbXVoSzc0MWlHZw?oc=5",
+            "publishedAt": "2026-12-30T03:33:52.000Z",
+            "timeLabel": "30/12, 00:33",
+            "newsId": "20b04f930b8c"
+          },
+          {
+            "id": "rn-8b084bfd4c4a",
+            "title": "Hercílio Luz vence Juventude em último jogo-treino do ano",
+            "scope": "catarinense",
+            "source": "ge Santa Catarina",
+            "handle": "@GloboEsporteSC",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIRDc3amRlal9PejNRNjZxR2ZjYXh1REg1bTllblpkRjQyV1pkRmE0T0R0QXZzRDFLd1RXYlNKb2t6U0ZOZ0lMdjdaM1JMbGpRdU5md2J4WkQwbW9DMmtRa0FwMzI1QQ?oc=5",
+            "publishedAt": "2026-12-30T19:56:06.000Z",
+            "timeLabel": "30/12, 16:56",
+            "newsId": "8b084bfd4c4a"
+          }
+        ],
+        "transfers": [
+          {
+            "id": "rt-508b93862753",
+            "headline": "Avaí anuncia a contratação do goleiro Kauã Moroso, ex-Criciúma",
+            "verification": "confirmed",
+            "statusLabel": "Confirmado",
+            "scope": "avai",
+            "source": "ge",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObllHRGltZXVSamZzbVYwVERuVWxnM3JOb2NjUFlCLXVkcFVlQU9xUGw0Ry1WVFZjQ2lKMXFkcHBVZ2x0a0JSRUxxTlZfTkRrU0N2S0gxR0hHaUFuZDZXaktFdEdHa21qQzljbFpXMzR2ZENYNkxBbmpBV1JxQ0NYNERETklfTjc3Q20wbGNvUUM4ZlhZX3B0U3BTUmM2N0kzV0RXRzFya2t2dDlxN3lmbU54ZGwzeG5CLUdoOVZxdC1CWFQzMEFxZNIB1wFBVV95cUxOMFllUXZheldaUUdlZERxRDNpSlA4eWJoTlBKSGRsbGNadmJ3dEdiRm9tbFdYcnhWLU1NVGFXN3VGbzFRTWF6UjU0MjZyQ182VW5LQ0duN3VSdlNGWVUwemJSMk9NVWl1Z09wRlhpcUx6WEdWSmdtdHg4Nk5XdUM1OVYzUm9xbkJWTXAydzV2bkxvN0VrNXlhSS1XVUJvSlJkNHI3SE5sRGp5MjlFQTh3RTJmSzlYeGtoVkQ2SFdYSmNEMTJtaGZOM3pBcDQyT0VWUXQ2RUhPZw?oc=5",
+            "publishedAt": "2026-12-30T20:19:43.000Z",
+            "timeLabel": "30/12, 17:19",
+            "newsId": "508b93862753"
+          },
+          {
+            "id": "rt-461a55d53f20",
+            "headline": "Avaí apresenta Thiago Rodrigues e Gabriel Souza como reforços para 2027",
+            "verification": "confirmed",
+            "statusLabel": "Confirmado",
+            "scope": "avai",
+            "source": "ND Mais",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWkNzVEwxMS0wYkpFazdyVWRnYWJKZ1VDWFlBaGNfeFVucS1fWFJGQ2IyYmVyek5lUzNGTGREb0ctMjNCTHNiLWpiYk40ekhUQWhsV2lWN21sai1HWXY5WTA5LVhHaFlrN0FTTVZNaGVWMFpVRlNiel81blRwWVdHNHl3X0VFSWhxZXlTNm1zNHl2RnhvTV9HU05aWXdrdWZtLXc?oc=5",
+            "publishedAt": "2026-12-30T16:22:10.000Z",
+            "timeLabel": "30/12, 13:22",
+            "newsId": "461a55d53f20"
+          },
+          {
+            "id": "rt-429ee9c52826",
+            "headline": "Goleiro Diógenes Vinicius jogou no Avaí antes de ser contratado pelo Santos; jogador morreu após um acidente com duas lanchas no RJ",
+            "verification": "confirmed",
+            "statusLabel": "Confirmado",
+            "scope": "avai",
+            "source": "ND Mais",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbDBybFdLRjE4NGJObldzTGNYT21MNlBlaV9kaHlWRzc1VWs5THdjUHluMkJsYm9PZG04Y1JHUjZhRExIN2FxS2pKTE9BandDbU5HMmtEUnNidjdmUWJlajBKY202c1d6dEhCRFZvSE5LYkhlNzYxWS1rQVZDZkNaR29UZ0ZnZw?oc=5",
+            "publishedAt": "2026-12-30T15:03:22.000Z",
+            "timeLabel": "30/12, 12:03",
+            "newsId": "429ee9c52826"
+          }
+        ]
+      },
+      {
+        "dateKey": "2026-12-29",
+        "dateLabel": "29 de dezembro",
+        "shortDateLabel": "29/12",
+        "updatedAt": "2026-12-29T21:23:02.000Z",
+        "news": [
+          {
+            "id": "rn-ba0de696c7e3",
+            "title": "Avaí faz jogo-treino contra o sub-20 do Grêmio nesta quarta-feira",
+            "scope": "avai",
+            "source": "ge",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLWx3X1dxb3g4NGJVYUFJcGpmcmFLcktTXzFlZnJCdHluMHN5Wi1wM05aczJwQVJ3Rm5taUlaSFlDdmpUNkRWUmEzX1ZlREdoUDRjNUF2UVVFcnRBelJrLTN4M2lBMHdmN1F1bEVzYk9QQVV0NVM3WWVsVFBSVV8wVlg1Q3RHNUhwd2h4dlVmNkxZWG9yZHNrSF9UcTR6eEFoMkpNX1FRdDR3ZW9YTW9mM0hVck9YaEtYYkZPbHhWUDhISE41WlgwVWptbUNLUdIB3AFBVV95cUxQMGhqWE9nNTJPMzU0V2tVd2lUblQxTHR4anlEaWpKOGtsZV8xbUZYWG1RTjIzTDdIVGRYMmZ6TldEckRJM2IzcTF5RzhMcWd2eW54QVA3OVQ3VW5CczVlQlBqUDJ0SThfN0hYWF9Bc05aMHFocDRoRXZOZzB6TFRBR3gwQ0dremZ1cEZoZ0lNZHV3V3phZGwyRGhmdk5FTkRXek43U3NnNTFpYkJtUVYtLUNpa2JodHhoOVRCYTRNQnl2R2lQS1FTdFB0WGYxVUhxN2I2QWJsdUxHOU1k?oc=5",
+            "publishedAt": "2026-12-29T21:23:02.000Z",
+            "timeLabel": "29/12, 18:23",
+            "newsId": "ba0de696c7e3"
+          },
+          {
+            "id": "rn-2dc2f85edbf6",
+            "title": "São José-RS Sub-20 x Avaí Sub-20",
+            "scope": "avai",
+            "source": "Revista PLACAR",
+            "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWDFmZW9DQUQ2S0ZPOWZBbEFwdlNPM2VMby1ReDdfQ0otVm9VQkJBNmhYRmV0LTFuejdzZUJkcm1ncWIyN2hFUER5LWpDLWpldm9wVkpwYjBwTFVvbE5xVVZDczNTV3drQ0w3blVnbE02a25wLVR5RFhsUkkwR1o0WXJ5VlF3bUJ3X0lEM0Z5dzJ4ZURYbzkxVGFNNkd0MEJFM2lqdEh5cXdHYWFSMU9oZ3ZFZHZDY3ZCamVaSzdDSjJiZWFUUjJaUUptWF9qWFVtd0xoeGJlSQ?oc=5",
+            "publishedAt": "2026-12-29T16:41:32.000Z",
+            "timeLabel": "29/12, 13:41",
+            "newsId": "2dc2f85edbf6"
+          },
+          {
+            "id": "rn-bc8bbd78678d",
+            "title": "Avaí Sub-20 x Noroeste Sub-20",
+            "scope": "avai",
+            "source": "Revista PLACAR",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPYmxldUdwY2ozZHJ6NFRUcmhTN196X3pNOWhiTTdEOEVxOXA5ZXBsNXpTZ0gwSmRIRF9FNnVTdUw2Zk1GVFFnQUZHZExOcGtwdlJNWVJBVkdOWGF3SVN0djFnX1F4LVNTa05qelR2MFppOUwxaXpLbU02X21BVWdTR2lvb2lXaXp1elo2c3ZHVDVIczZEZ19XRl96aUZseG5VaktVOUYzSDg5bWRfWkhTVzY3b0tNcmZvdVRLNHl2RGtKa183Q3JwRFJFUzJ5Sk43OTJZ?oc=5",
+            "publishedAt": "2026-12-29T15:44:29.000Z",
+            "timeLabel": "29/12, 12:44",
+            "newsId": "bc8bbd78678d"
+          }
+        ],
+        "transfers": [
+          {
+            "id": "rt-e5a52a5597b0",
+            "headline": "'Batman do Avaí' e lateral campeão da Série C 2026: atletas são apresentados na Ressacada e projetam a nova temporada",
+            "verification": "confirmed",
+            "statusLabel": "Confirmado",
+            "scope": "avai",
+            "source": "ND Mais",
+            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPSWVVc0lmTndvUmpFQUxyOEQ1U0dzOXBwZnpCeUFLdnZPMkFna0VBb3YxUnA0QWFJUWpDd0YxS1ZheXUxYnNaSTJvZUNFNmlkX3BSbXVuWHNJMlhIR3JnbzlKSndKcmxkSS1fdWFnN2N4TVFqVkZUMWg3aU45c3NvenUxVWQ3cmp4cWptSHRwY3lOa2NHSkxZaE8xY2ZrS05MdmE1ZWVGYVBscHlxcXhIcTNmRFNhelRKQTBjc1RRWVdDSXlrUzRkczlyX2dxZWJuTE8xNDlKN1ZBMlFtSkE?oc=5",
+            "publishedAt": "2026-12-29T18:54:43.000Z",
+            "timeLabel": "29/12, 15:54",
+            "newsId": "e5a52a5597b0"
+          },
+          {
+            "id": "rt-ffb42579f21a",
+            "headline": "Ex-Vasco é apresentado no Avaí e projeta Série C: \"Criar essa identidade de time chato\"",
+            "verification": "confirmed",
+            "statusLabel": "Confirmado",
+            "scope": "avai",
+            "source": "ge",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQc3JLM0I3a2VzVUVaNjFIYURTZ2tGa2MyX1ZkYWNObVRHMnJkU1pMOXVHcy1IcVhYRlUzaXpGTUNwZ3JOWTMzU25Cb1RFSTR0TnhuRGRUVVBxckxLaGUzcGJsWXdQaFowRXRIY19Xa2pDN0xiTm1xX2dWYmIwX1ZJWXNqOWtaS2dtSFRrVkRhaEp6WHNrcU5kVFpiUDdhNkF0XzcxRTdFVHgzNXp5d1RacVNQVTlFeHlBTjl3TDcteXA3dTJmN2dneWdidmwtU094akluc3pLWUdiSjRDS1d2bzdwaHRYcG_SAfYBQVVfeXFMTzZLRnVaZDVjYnlqMUdGUEZQakhBeWxLRjlzY3daOGtHWTBSc0xUTWEzNk1WMi1sYlUxU2lxaGtOVmFielFPTEhvenFDajEyQXBKdWd5Y3ppb1FnSHk2MEZHLVgzekhReUI3Q3ZnbmlYQ1dua2Z2ZUJjZW5EREh5end3Qkx5LUJ0OVRTajBkMEFmSmhXZDd5aE1Pcm5PcnpuaDVVRy1tVm1uR1VlaUdQdmUxcWRvRGVXMTNIaWhhR3p1YjhMSTQ5ZExUdTlkMFB0Y1lXMGRTUWtveTlockphMVVBM1pGZ2FrVVR4X19vWl9QVkNBbC1R?oc=5",
+            "publishedAt": "2026-12-29T17:41:32.000Z",
+            "timeLabel": "29/12, 14:41",
+            "newsId": "ffb42579f21a"
+          },
+          {
+            "id": "rt-2a8bc102859a",
+            "headline": "Avaí apresenta Thiago Rodrigues e Gabriel Souza em coletiva",
+            "verification": "confirmed",
+            "statusLabel": "Confirmado",
+            "scope": "avai",
+            "source": "ND Mais",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU0hLa0VlNmI2SjA1ZlBtVjVoWmxiRXVZcDA2QXg3Q1c4ZkpiWThvUFhaSEJQVl9VVldfVm1ESV8tYjBxUnFDeFBXU1NXZDU5OWUzT2hHc2lOcXhCcnNBc0xwOUZWSFJqMHI1VENhR0tnSklGaHJibmhIMHNYeXU4bHJHS1ljNTZKeG43YzZhSUNDUQ?oc=5",
+            "publishedAt": "2026-12-29T16:33:00.000Z",
+            "timeLabel": "29/12, 13:33",
+            "newsId": "2a8bc102859a"
+          },
+          {
+            "id": "rt-de71fb9b6524",
+            "headline": "Avaí encaminha contratação de atacante com passagem pela Série C",
+            "verification": "rumor",
+            "statusLabel": "Negociação",
+            "scope": "avai",
+            "source": "sctododia",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONG1EX0Zhek9RdC1HOFZfc29LN0VKRER0c3h6c2Nrd3ZuZ2ttU1c1Y3RMQnBabkZkbk82RXVMWHIxMGtIOGx5blRvc09vMDhQajZXekRxcFhRVThiVHRTY19UeV8tenJsVUZGVTNNRVQwM2dvUC1aQVYzTS1YMlNnMGNjS3NwVUtGdUxwWGNwSlpWSlVzVkRSbg?oc=5",
+            "publishedAt": "2026-12-29T18:51:45.000Z",
+            "timeLabel": "29/12, 15:51",
+            "newsId": "de71fb9b6524"
+          }
+        ]
+      }
+    ]
+  }
 }
